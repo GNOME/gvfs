@@ -1112,8 +1112,6 @@ do_mount (GTask *task)
 {
   MountData *data = g_task_get_task_data (task);
   GVariantBuilder builder;
-  GVfsUDisks2Volume *volume = g_task_get_source_object (task);
-
   g_variant_builder_init (&builder, G_VARIANT_TYPE_VARDICT);
   if (data->mount_operation == NULL)
     {
@@ -1121,8 +1119,7 @@ do_mount (GTask *task)
                              "{sv}",
                              "auth.no_user_interaction", g_variant_new_boolean (TRUE));
     }
-  if (data->readonly ||
-      gvfs_udisks2_volume_monitor_get_readonly_lockdown (volume->monitor))
+  if (data->readonly)
     {
       g_variant_builder_add (&builder,
                              "{sv}",
@@ -1598,7 +1595,8 @@ gvfs_udisks2_volume_mount (GVolume             *_volume,
 
   data = g_new0 (MountData, 1);
   data->mount_operation = mount_operation != NULL ? g_object_ref (mount_operation) : NULL;
-  data->readonly = (flags & G_MOUNT_MOUNT_READ_ONLY) != 0;
+  data->readonly = (flags & G_MOUNT_MOUNT_READ_ONLY) ||
+                   gvfs_udisks2_volume_monitor_get_readonly_lockdown (volume->monitor);
 
   g_task_set_task_data (task, data, (GDestroyNotify)mount_data_free);
 
@@ -1623,7 +1621,7 @@ gvfs_udisks2_volume_mount (GVolume             *_volume,
                                 cancellable,
                                 mount_command_cb,
                                 task,
-                                "mount %s\"%s\"",
+                                "mount %s \"%s\"",
                                 mount_options,
                                 escaped_mount_path);
       g_free (escaped_mount_path);
