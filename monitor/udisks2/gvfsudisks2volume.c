@@ -1485,7 +1485,7 @@ do_unlock (GTask *task)
 
           if (data->mount_operation == NULL)
             {
-              g_task_return_new_error (task, G_IO_ERROR, G_IO_ERROR_FAILED,
+              g_task_return_new_error (task, G_IO_ERROR, G_IO_ERROR_PERMISSION_DENIED,
                                        _("A passphrase is required to access the volume"));
               g_object_unref (task);
               goto out;
