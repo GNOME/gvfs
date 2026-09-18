@@ -99,6 +99,11 @@ g_daemon_vfs_finalize (GObject *object)
 
   vfs = G_DAEMON_VFS (object);
 
+  /* GIO discards this instance when it is not active (e.g. gvfsd could not
+   * be reached), so the static must not keep pointing at freed memory. */
+  if (the_vfs == vfs)
+    the_vfs = NULL;
+
   if (vfs->from_uri_hash)
     g_hash_table_destroy (vfs->from_uri_hash);
   
@@ -1467,7 +1472,7 @@ g_daemon_vfs_deserialize_icon (GVfs     *vfs,
 GDBusConnection *
 _g_daemon_vfs_get_async_bus (void)
 {
-  return the_vfs->async_bus;
+  return the_vfs ? the_vfs->async_bus : NULL;
 }
 
 static gboolean
