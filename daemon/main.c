@@ -84,8 +84,11 @@ on_name_acquired (GDBusConnection *connection,
       else
         fuse_path = g_build_filename (g_get_user_runtime_dir (), "gvfs", NULL);
       
-      if (!g_file_test (fuse_path, G_FILE_TEST_EXISTS))
-        g_mkdir (fuse_path, 0700);
+      /* Do not stat the mount point first: if a gvfsd-fuse instance is
+       * already mounted there and still waiting for us over D-Bus, that
+       * would block our main loop forever. mkdir () on an existing mount
+       * point fails with EEXIST without entering the filesystem. */
+      g_mkdir (fuse_path, 0700);
       
       /* The -f (foreground) option prevent libfuse to call daemon(). */
       /* First, this is not required as g_spawn_async() already       */

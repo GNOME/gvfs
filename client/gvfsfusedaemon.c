@@ -88,6 +88,7 @@ static GMainLoop      *subthread_main_loop   = NULL;
 static GVfs           *gvfs                  = NULL;
 
 static GVolumeMonitor *volume_monitor        = NULL;
+static gboolean        init_failed           = FALSE;
 
 /* Contains pointers to MountRecord */
 static GList          *mount_list            = NULL;
@@ -2468,6 +2469,18 @@ vfs_init (struct fuse_conn_info *conn, struct fuse_config *cfg)
 
   
   gvfs = g_vfs_get_default ();
+  if (!G_TYPE_CHECK_INSTANCE_TYPE (gvfs, g_type_from_name ("GDaemonVfs")))
+    {
+      /* Without gvfsd there is nothing to bridge, and GDaemonVolumeMonitor
+       * must not be created on top of an inactive GDaemonVfs. Leave the
+       * FUSE loop so that main () unmounts cleanly instead of leaving a
+       * dead mount point behind. */
+      g_printerr ("vfs_init(): The GVfs daemon is not available (default GVfs is %s), exiting\n",
+                  G_OBJECT_TYPE_NAME (gvfs));
+      init_failed = TRUE;
+      fuse_exit (fuse_get_context ()->fuse);
+      return NULL;
+    }
   
   volume_monitor = g_object_new (g_type_from_name ("GDaemonVolumeMonitor"), NULL);
   
@@ -2626,6 +2639,9 @@ main (gint argc, gchar *argv [])
   fuse_destroy (fuse);
   free (opts.mountpoint);
   fuse_opt_free_args (&args);
+
+  if (init_failed)
+    return 1;
 
   return res;
 }
