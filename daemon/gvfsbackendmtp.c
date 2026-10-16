@@ -85,6 +85,18 @@
 #define EVENT_POLL_PERIOD { 1, 0 }
 #endif
 
+/* MTP file names are PTP strings, which are limited to 255 characters
+ * including the terminating NUL character (MTP 1.1 specification, section
+ * 3.2.3).  That leaves 254 usable characters.
+ *
+ * On top of that, libmtp converts the name from UTF-8 to UTF-16 but clamps
+ * the input to 255 bytes before converting, and drops names that end up with
+ * more than 254 characters, so a name can also be unusable based on its UTF-8
+ * byte length even when it is within the character limit.
+ */
+#define MTP_MAX_FILENAME_CHARACTERS 254
+#define MTP_MAX_FILENAME_BYTES      255
+
 /************************************************
  * Private Types
  ************************************************/
@@ -603,6 +615,29 @@ fail_job (GVfsJob *job, LIBMTP_mtpdevice_t *device)
                     text);
 
   LIBMTP_Clear_Errorstack (device);
+}
+
+
+/* MTP file names are PTP strings, see section 3.2.3 of the MTP 1.1
+ * specification for the character limit, and MTP_MAX_FILENAME_* above for the
+ * additional limit imposed by libmtp.  Names that exceed either limit are not
+ * reported as errors by libmtp: they are silently truncated or dropped while
+ * the ObjectInfo dataset is packed, which leaves an object with a truncated or
+ * empty name on the device while the backend cache keeps the original name.
+ * Reject such names up front instead.
+ */
+static gboolean
+check_filename_length (GVfsJob *job, const char *name)
+{
+  if (strlen (name) <= MTP_MAX_FILENAME_BYTES &&
+      g_utf8_strlen (name, -1) <= MTP_MAX_FILENAME_CHARACTERS)
+    return TRUE;
+
+  g_vfs_job_failed_literal (job,
+                            G_IO_ERROR, G_IO_ERROR_FILENAME_TOO_LONG,
+                            _("File name too long"));
+
+  return FALSE;
 }
 
 
@@ -1746,6 +1781,9 @@ do_make_directory (GVfsBackend *backend,
     goto exit;
   }
 
+  if (!check_filename_length (G_VFS_JOB (job), base_name))
+    goto exit;
+
   LIBMTP_mtpdevice_t *device;
   device = G_VFS_BACKEND_MTP (backend)->device;
 
@@ -2118,6 +2156,9 @@ do_push (GVfsBackend *backend,
     goto exit;
   }
 
+  if (!check_filename_length (G_VFS_JOB (job), filename))
+    goto exit;
+
   LIBMTP_mtpdevice_t *device;
   device = G_VFS_BACKEND_MTP (backend)->device;
 
@@ -2295,6 +2336,9 @@ do_set_display_name (GVfsBackend *backend,
 {
   g_debug ("(I) do_set_display_name '%s' --> '%s'\n", filename, display_name);
   g_mutex_lock (&G_VFS_BACKEND_MTP (backend)->mutex);
+
+  if (!check_filename_length (G_VFS_JOB (job), display_name))
+    goto exit;
 
   CacheEntry *entry = get_cache_entry (G_VFS_BACKEND_MTP (backend), filename);
   if (entry == NULL) {
@@ -2675,6 +2719,9 @@ open_for_write (GVfsBackend *backend,
   LIBMTP_file_t *file;
 
   if (entry == NULL) {
+    if (!check_filename_length (G_VFS_JOB (job), basename))
+      goto exit;
+
     CacheEntry *parent = get_cache_entry (G_VFS_BACKEND_MTP (backend), dir_name);
     if (parent == NULL) {
       g_vfs_job_failed_literal (G_VFS_JOB (job),
@@ -3058,6 +3105,9 @@ do_move (GVfsBackend *backend,
                               _("Cannot write to this location"));
     goto exit;
   }
+
+  if (!check_filename_length (G_VFS_JOB (job), dest_name))
+    goto exit;
 
   LIBMTP_mtpdevice_t *device;
   device = G_VFS_BACKEND_MTP (backend)->device;
