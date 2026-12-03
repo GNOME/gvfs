@@ -316,6 +316,7 @@ handle_remove (GVfsMetadata *object,
                GVfsMetadata *daemon)
 {
   TreeInfo *info;
+  gboolean changed;
 
   info = tree_info_lookup (arg_treefile);
   if (info == NULL)
@@ -328,7 +329,7 @@ handle_remove (GVfsMetadata *object,
       return TRUE;
     }
 
-  if (!meta_tree_remove (info->tree, arg_path))
+  if (!meta_tree_remove (info->tree, arg_path, &changed))
     {
       g_dbus_method_invocation_return_error_literal (invocation,
                                                      G_IO_ERROR,
@@ -337,8 +338,12 @@ handle_remove (GVfsMetadata *object,
       return TRUE;
     }
 
-  emit_attribute_change (object, arg_treefile, arg_path);
-  tree_info_schedule_writeout (info);
+  if (changed)
+    {
+      emit_attribute_change (object, arg_treefile, arg_path);
+      tree_info_schedule_writeout (info);
+    }
+
   gvfs_metadata_complete_remove (object, invocation);
   
   return TRUE;
@@ -353,6 +358,8 @@ handle_move (GVfsMetadata *object,
              GVfsMetadata *daemon)
 {
   TreeInfo *info;
+  gboolean copy_changed;
+  gboolean remove_changed;
 
   info = tree_info_lookup (arg_treefile);
   if (info == NULL)
@@ -366,7 +373,7 @@ handle_move (GVfsMetadata *object,
     }
 
   /* Overwrites any dest */
-  if (!meta_tree_copy (info->tree, arg_path, arg_dest_path))
+  if (!meta_tree_copy (info->tree, arg_path, arg_dest_path, &copy_changed))
     {
       g_dbus_method_invocation_return_error_literal (invocation,
                                                      G_IO_ERROR,
@@ -376,11 +383,17 @@ handle_move (GVfsMetadata *object,
     }
 
   /* Remove source if copy succeeded (ignoring errors) */
-  meta_tree_remove (info->tree, arg_path);
+  meta_tree_remove (info->tree, arg_path, &remove_changed);
 
-  emit_attribute_change (object, arg_treefile, arg_path);
-  emit_attribute_change (object, arg_treefile, arg_dest_path);
-  tree_info_schedule_writeout (info);
+  if (copy_changed)
+    emit_attribute_change (object, arg_treefile, arg_dest_path);
+
+  if (remove_changed)
+    emit_attribute_change (object, arg_treefile, arg_path);
+
+  if (copy_changed || remove_changed)
+    tree_info_schedule_writeout (info);
+
   gvfs_metadata_complete_move (object, invocation);
   
   return TRUE;

@@ -67,6 +67,8 @@ void        meta_tree_unref          (MetaTree   *tree);
 gboolean    meta_tree_refresh        (MetaTree   *tree);
 const char *meta_tree_get_filename   (MetaTree   *tree);
 gboolean    meta_tree_exists         (MetaTree   *tree);
+gboolean    meta_tree_has_path       (MetaTree   *tree,
+                                      const char *path);
 gboolean    meta_tree_is_on_nfs      (MetaTree   *tree);
 
 MetaKeyType meta_tree_lookup_key_type  (MetaTree                         *tree,
@@ -101,10 +103,12 @@ gboolean    meta_tree_set_stringv      (MetaTree                         *tree,
 					const char                       *key,
 					char                            **value);
 gboolean    meta_tree_remove           (MetaTree                         *tree,
-					const char                       *path);
+                                        const char                       *path,
+                                        gboolean                         *changed_out);
 gboolean    meta_tree_copy             (MetaTree                         *tree,
-					const char                       *src,
-					const char                       *dest);
+                                        const char                       *src,
+                                        const char                       *dest,
+                                        gboolean                         *changed_out);
 
 GVfsMetadata *meta_tree_get_metadata_proxy (void);
 

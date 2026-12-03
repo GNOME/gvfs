@@ -1472,6 +1472,101 @@ meta_journal_reverse_map_path_and_key (MetaJournal *journal,
   return res_path;
 }
 
+static gboolean
+has_path_iter_key (MetaJournal *journal,
+                   MetaJournalEntryType entry_type,
+                   const char *path,
+                   guint64 mtime,
+                   const char *key,
+                   gpointer value,
+                   char **iter_path,
+                   gpointer user_data)
+{
+  gboolean *found = user_data;
+
+  if ((entry_type == JOURNAL_OP_SET_KEY ||
+       entry_type == JOURNAL_OP_SETV_KEY) &&
+      get_prefix_match (path, *iter_path) != NULL)
+    {
+      *found = TRUE;
+      return FALSE; /* stop iterating */
+    }
+
+  return TRUE;
+}
+
+static gboolean
+has_path_iter_path (MetaJournal *journal,
+                    MetaJournalEntryType entry_type,
+                    const char *path,
+                    guint64 mtime,
+                    const char *source_path,
+                    char **iter_path,
+                    gpointer user_data)
+{
+  gboolean *found = user_data;
+  const char *remainder;
+
+  remainder = get_prefix_match (*iter_path, path);
+  if (remainder != NULL)
+    {
+      if (entry_type == JOURNAL_OP_REMOVE_PATH)
+        {
+          *found = FALSE;
+          return FALSE; /* path (or ancestor) was removed */
+        }
+      else if (entry_type == JOURNAL_OP_COPY_PATH)
+        {
+          char *old_path = *iter_path;
+          *iter_path = g_build_filename (source_path, remainder, NULL);
+          g_free (old_path);
+          return TRUE; /* continue checking source_path */
+        }
+    }
+  else if (entry_type == JOURNAL_OP_COPY_PATH &&
+           get_prefix_match (path, *iter_path) != NULL)
+    {
+      /* A subtree was copied into a descendant of *iter_path */
+      *found = TRUE;
+      return FALSE;
+    }
+
+  return TRUE;
+}
+
+static gboolean
+meta_tree_has_path_locked (MetaTree   *tree,
+                           const char *path)
+{
+  gboolean found = FALSE;
+  char *res_path;
+
+  res_path = meta_journal_iterate (tree->journal,
+                                   path,
+                                   has_path_iter_key,
+                                   has_path_iter_path,
+                                   &found);
+  if (res_path == NULL)
+    return found;
+
+  found = (meta_tree_lookup (tree, res_path) != NULL);
+  g_free (res_path);
+  return found;
+}
+
+gboolean
+meta_tree_has_path (MetaTree   *tree,
+                    const char *path)
+{
+  gboolean res;
+
+  g_rw_lock_reader_lock (&metatree_lock);
+  res = meta_tree_has_path_locked (tree, path);
+  g_rw_lock_reader_unlock (&metatree_lock);
+
+  return res;
+}
+
 MetaKeyType
 meta_tree_lookup_key_type  (MetaTree                         *tree,
 			    const char                       *path,
@@ -2586,11 +2681,13 @@ meta_tree_set_stringv (MetaTree                         *tree,
 
 gboolean
 meta_tree_remove (MetaTree *tree,
-		  const char *path)
+                  const char *path,
+                  gboolean *changed_out)
 {
   GString *entry;
   guint64 mtime;
   gboolean res;
+  gboolean changed = FALSE;
 
   g_rw_lock_writer_lock (&metatree_lock);
 
@@ -2598,6 +2695,12 @@ meta_tree_remove (MetaTree *tree,
       !tree->journal->journal_valid)
     {
       res = FALSE;
+      goto out;
+    }
+
+  if (!meta_tree_has_path_locked (tree, path))
+    {
+      res = TRUE;
       goto out;
     }
 
@@ -2622,19 +2725,27 @@ meta_tree_remove (MetaTree *tree,
 
   g_string_free (entry, TRUE);
 
+  changed = res;
+
  out:
   g_rw_lock_writer_unlock (&metatree_lock);
+
+  if (changed_out != NULL)
+    *changed_out = changed;
+
   return res;
 }
 
 gboolean
 meta_tree_copy (MetaTree                         *tree,
-		const char                       *src,
-		const char                       *dest)
+                const char                       *src,
+                const char                       *dest,
+                gboolean                         *changed_out)
 {
   GString *entry;
   guint64 mtime;
   gboolean res;
+  gboolean changed = FALSE;
 
   g_rw_lock_writer_lock (&metatree_lock);
 
@@ -2642,6 +2753,15 @@ meta_tree_copy (MetaTree                         *tree,
       !tree->journal->journal_valid)
     {
       res = FALSE;
+      goto out;
+    }
+
+  /* Copying nothing over nothing is a no-op. Note that a copy with an empty
+   * source but a non-empty destination is not: it clears the destination. */
+  if (!meta_tree_has_path_locked (tree, src) &&
+      !meta_tree_has_path_locked (tree, dest))
+    {
+      res = TRUE;
       goto out;
     }
 
@@ -2666,8 +2786,14 @@ meta_tree_copy (MetaTree                         *tree,
 
   g_string_free (entry, TRUE);
 
+  changed = res;
+
  out:
   g_rw_lock_writer_unlock (&metatree_lock);
+
+  if (changed_out != NULL)
+    *changed_out = changed;
+
   return res;
 }
 
