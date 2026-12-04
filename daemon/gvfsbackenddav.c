@@ -3201,6 +3201,7 @@ try_close_write_sent (GObject      *source,
     {
       g_vfs_job_failed_from_error (job, error);
       g_error_free (error);
+      g_object_unref (msg);
       return;
     }
 
@@ -3210,6 +3211,8 @@ try_close_write_sent (GObject      *source,
     http_job_failed (job, msg);
   else
     g_vfs_job_succeeded (job);
+
+  g_object_unref (msg);
 }
 
 static gboolean
