@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gvfs\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gvfs/issues/\n"
 "POT-Creation-Date: 2026-11-26 13:05+0000\n"
-"PO-Revision-Date: 2026-11-30 14:49+0000\n"
+"PO-Revision-Date: 2026-12-03 18:33+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Minairó 1.16.0\n"
+"X-Generator: Minairó 1.17.0\n"
 
 #: client/gdaemonfile.c:415 client/gdaemonfile.c:707 client/gdaemonfile.c:2011
 #: daemon/gvfsftpfile.c:90 daemon/gvfsftpfile.c:125 daemon/gvfsftpfile.c:190
@@ -534,7 +534,7 @@ msgstr "No es pot canviar el nom del volum"
 
 #: daemon/gvfsafpvolume.c:1173
 msgid "Object with that name already exists"
-msgstr "Ja existeix un objecte amb aquest nom"
+msgstr "Ja existeix un objecte amb este nom"
 
 #: daemon/gvfsafpvolume.c:1177
 msgid "Target object is marked as not renameable (RenameInhibit)"
@@ -728,11 +728,11 @@ msgstr "No s'ha pogut connectar"
 
 #: daemon/gvfsbackendafc.c:240
 msgid "User refused to trust this computer"
-msgstr "L'usuari ha rebutjat confiar en aquest ordinador"
+msgstr "L'usuari ha rebutjat confiar en este ordinador"
 
 #: daemon/gvfsbackendafc.c:244
 msgid "The user has not trusted this computer"
-msgstr "L'usuari no ha confiat en aquest ordinador"
+msgstr "L'usuari no ha confiat en este ordinador"
 
 #: daemon/gvfsbackendafc.c:248
 #, c-format
@@ -1525,7 +1525,7 @@ msgstr "No es poden fusionar directoris"
 
 #: daemon/gvfsbackendmtp.c:1745
 msgid "Cannot make directory in this location"
-msgstr "No es pot crear el directori en aquesta ubicació"
+msgstr "No es pot crear el directori en esta ubicació"
 
 #: daemon/gvfsbackendmtp.c:1822 daemon/gvfsbackendmtp.c:2245
 #: daemon/gvfsbackendmtp.c:2308 daemon/gvfsbackendmtp.c:2374
@@ -1537,7 +1537,7 @@ msgstr "No és un fitxer normal"
 #: daemon/gvfsbackendmtp.c:2117 daemon/gvfsbackendmtp.c:2660
 #: daemon/gvfsbackendmtp.c:3058 daemon/gvfsbackendmtp.c:3225
 msgid "Cannot write to this location"
-msgstr "No es pot escriure en aquesta ubicació"
+msgstr "No es pot escriure en esta ubicació"
 
 #: daemon/gvfsbackendmtp.c:2461
 #, c-format
@@ -1575,8 +1575,8 @@ msgid ""
 "Permission denied: Perhaps this host is disallowed or a privileged port is "
 "needed"
 msgstr ""
-"S'ha denegat el permís: potser aquest amfitrió està prohibit o cal un port "
-"amb privilegis"
+"S'ha denegat el permís: potser este amfitrió està prohibit o cal un port amb "
+"privilegis"
 
 #: daemon/gvfsbackendnfs.c:1184 daemon/gvfsbackendnfs.c:1207
 #: daemon/gvfsbackendnfs.c:1255 daemon/gvfsbackendsftp.c:3928
@@ -1967,7 +1967,8 @@ msgstr "No es poden utilitzar comptes"
 
 #: daemon/gvfsftptask.c:408
 msgid "Cannot open data connection. Maybe your firewall prevents this?"
-msgstr "No es pot obrir una connexió de dades. Potser el tallafoc no ho permet?"
+msgstr ""
+"No es pot obrir una connexió de dades. Potser el tallafoc no ho permet?"
 
 #: daemon/gvfsftptask.c:412
 msgid "Data connection closed"
@@ -2141,8 +2142,8 @@ msgid ""
 "\"disabled\"."
 msgstr ""
 "Com es mostren els dispositius SMB a la ubicació «network:///». Els valors "
-"possibles són «merged», «separate» (la carpeta de xarxa de Windows) i «"
-"disabled»."
+"possibles són «merged», «separate» (la carpeta de xarxa de Windows) i "
+"«disabled»."
 
 #: daemon/org.gnome.system.smb.gschema.xml:10
 msgid "SMB workgroup"
