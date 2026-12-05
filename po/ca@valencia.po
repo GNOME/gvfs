@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gvfs\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gvfs/issues/\n"
-"POT-Creation-Date: 2026-11-26 13:05+0000\n"
-"PO-Revision-Date: 2026-12-03 18:33+0000\n"
+"POT-Creation-Date: 2026-12-04 15:14+0000\n"
+"PO-Revision-Date: 2026-12-04 17:45+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -450,7 +450,7 @@ msgstr "No existeix el fitxer"
 #: daemon/gvfsafpvolume.c:402 daemon/gvfsafpvolume.c:2411
 #: daemon/gvfsbackendafp.c:280 daemon/gvfsbackendafp.c:483
 #: daemon/gvfsbackendafp.c:1361 daemon/gvfsbackenddav.c:2845
-#: daemon/gvfsbackenddav.c:3806 daemon/gvfsbackenddav.c:4058
+#: daemon/gvfsbackenddav.c:3809 daemon/gvfsbackenddav.c:4061
 #: daemon/gvfsbackendftp.c:837 daemon/gvfsbackendnfs.c:2609
 #: daemon/gvfsbackendsftp.c:2768 daemon/gvfsbackendsftp.c:3485
 #: daemon/gvfsbackendsftp.c:3986 daemon/gvfsbackendsftp.c:5058
@@ -467,7 +467,7 @@ msgid "Target file is open"
 msgstr "El fitxer de destinació està obert"
 
 #: daemon/gvfsafpvolume.c:663 daemon/gvfsbackendafc.c:154
-#: daemon/gvfsbackenddav.c:3357 daemon/gvfsbackendgoogle.c:2497
+#: daemon/gvfsbackenddav.c:3360 daemon/gvfsbackendgoogle.c:2497
 #: daemon/gvfsbackendonedrive.c:970 daemon/gvfsbackendsftp.c:2249
 msgid "Directory not empty"
 msgstr "El directori no és buit"
@@ -498,9 +498,9 @@ msgstr "No hi ha prou espai en el volum"
 #: daemon/gvfsafpvolume.c:812 daemon/gvfsafpvolume.c:1356
 #: daemon/gvfsafpvolume.c:1508 daemon/gvfsbackendafp.c:287
 #: daemon/gvfsbackendafp.c:490 daemon/gvfsbackenddav.c:2916
-#: daemon/gvfsbackenddav.c:3270 daemon/gvfsbackenddav.c:3430
-#: daemon/gvfsbackenddav.c:3536 daemon/gvfsbackenddav.c:3772
-#: daemon/gvfsbackenddav.c:3816 daemon/gvfsbackenddav.c:4048
+#: daemon/gvfsbackenddav.c:3273 daemon/gvfsbackenddav.c:3433
+#: daemon/gvfsbackenddav.c:3539 daemon/gvfsbackenddav.c:3775
+#: daemon/gvfsbackenddav.c:3819 daemon/gvfsbackenddav.c:4051
 #: daemon/gvfsbackendftp.c:816 daemon/gvfsbackendftp.c:1015
 #: daemon/gvfsbackendftp.c:1640 daemon/gvfsbackendftp.c:1708
 #: daemon/gvfsbackendgoogle.c:1703 daemon/gvfsbackendgoogle.c:1780
@@ -614,8 +614,8 @@ msgstr "El fitxer no està obert en mode lectura"
 #.
 #: daemon/gvfsbackendadmin.c:104 daemon/gvfsbackendadmin.c:871
 #: daemon/gvfsbackendafc.c:2361 daemon/gvfsbackendafp.c:1743
-#: daemon/gvfsbackendcomputer.c:823 daemon/gvfsbackenddav.c:4155
-#: daemon/gvfsbackenddav.c:4187 daemon/gvfsbackenddav.c:4215
+#: daemon/gvfsbackendcomputer.c:823 daemon/gvfsbackenddav.c:4158
+#: daemon/gvfsbackenddav.c:4190 daemon/gvfsbackenddav.c:4218
 #: daemon/gvfsbackendftp.c:1268 daemon/gvfsbackendftp.c:1362
 #: daemon/gvfsbackendftp.c:1763 daemon/gvfsbackendgoogle.c:1590
 #: daemon/gvfsbackendgoogle.c:1623 daemon/gvfsbackendgoogle.c:1652
@@ -846,7 +846,7 @@ msgstr "No es pot obrir el directori"
 
 #: daemon/gvfsbackendafc.c:1273 daemon/gvfsbackendafc.c:2528
 #: daemon/gvfsbackendafp.c:1290 daemon/gvfsbackendafp.c:1379
-#: daemon/gvfsbackenddav.c:3713 daemon/gvfsbackendftp.c:1594
+#: daemon/gvfsbackenddav.c:3716 daemon/gvfsbackendftp.c:1594
 #: daemon/gvfsbackendonedrive.c:1899 daemon/gvfsbackendsftp.c:3760
 #: daemon/gvfsbackendsftp.c:4047
 msgid "Backups not supported"
@@ -900,20 +900,20 @@ msgstr "No s'ha especificat el nom de la màquina"
 msgid "Apple Filing Protocol Service"
 msgstr "Protocol de servei de fitxers d'Apple (AFP)"
 
-#: daemon/gvfsbackendafp.c:277 daemon/gvfsbackenddav.c:3801
+#: daemon/gvfsbackendafp.c:277 daemon/gvfsbackenddav.c:3804
 #: daemon/gvfsbackendftp.c:1700 daemon/gvfsbackendgoogle.c:1752
 #: daemon/gvfsbackendgoogle.c:2095 daemon/gvfsbackendgoogle.c:3141
 msgid "Can’t copy directory over directory"
 msgstr "No es pot copiar el directori al directori"
 
-#: daemon/gvfsbackendafp.c:296 daemon/gvfsbackenddav.c:3836
+#: daemon/gvfsbackendafp.c:296 daemon/gvfsbackenddav.c:3839
 #: daemon/gvfsbackendftp.c:1723 daemon/gvfsbackendgoogle.c:1814
 #: daemon/gvfsbackendgoogle.c:3168 daemon/gvfsbackendgoogle.c:3216
 #: daemon/gvfsbackendmtp.c:1704 daemon/gvfsbackendmtp.c:1719
 msgid "Can’t recursively copy directory"
 msgstr "No es pot copiar el directori de forma recursiva"
 
-#: daemon/gvfsbackendafp.c:480 daemon/gvfsbackenddav.c:3614
+#: daemon/gvfsbackendafp.c:480 daemon/gvfsbackenddav.c:3617
 #: daemon/gvfsbackendgoogle.c:2209 daemon/gvfsbackendnfs.c:2603
 #: daemon/gvfsbackendsftp.c:5053 daemon/gvfsbackendsmb.c:2198
 msgid "Can’t move directory over directory"
@@ -1171,7 +1171,7 @@ msgstr "No s'ha pogut crear la sol·licitud"
 msgid "Backup file creation failed"
 msgstr "No s'ha pogut crear el fitxer de còpia de seguretat"
 
-#: daemon/gvfsbackenddav.c:3274 daemon/gvfsbackendftp.c:857
+#: daemon/gvfsbackenddav.c:3277 daemon/gvfsbackendftp.c:857
 #: daemon/gvfsbackendgoogle.c:1097 daemon/gvfsbackendgphoto2.c:939
 #: daemon/gvfsbackendgphoto2.c:1870 daemon/gvfsbackendgphoto2.c:2589
 #: daemon/gvfsbackendonedrive.c:612 daemon/gvfsbackendrecent.c:90
@@ -1182,11 +1182,11 @@ msgstr "No s'ha pogut crear el fitxer de còpia de seguretat"
 msgid "No such file or directory"
 msgstr "No existeix el fitxer o directori"
 
-#: daemon/gvfsbackenddav.c:3619
+#: daemon/gvfsbackenddav.c:3622
 msgid "Can’t move over directory"
 msgstr "No es pot moure al directori"
 
-#: daemon/gvfsbackenddav.c:3653 daemon/gvfsbackendsftp.c:2251
+#: daemon/gvfsbackenddav.c:3656 daemon/gvfsbackendsftp.c:2251
 #: daemon/gvfsbackendsftp.c:5233
 msgid "Target file exists"
 msgstr "Ja existeix el fitxer de destinació"
