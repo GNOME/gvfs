@@ -2402,6 +2402,16 @@ register_fuse_cb (GVfsDBusMountTracker *proxy,
     }
 }
 
+/* Leaves the FUSE loop so that main () unmounts and exits with a failure code,
+ * instead of leaving a dead mount point behind. */
+static gpointer
+vfs_init_fail (void)
+{
+  init_failed = TRUE;
+  fuse_exit (fuse_get_context ()->fuse);
+  return NULL;
+}
+
 static gpointer
 vfs_init (struct fuse_conn_info *conn, struct fuse_config *cfg)
 {
@@ -2432,7 +2442,7 @@ vfs_init (struct fuse_conn_info *conn, struct fuse_config *cfg)
       g_warning ("Failed to connect to the D-BUS daemon: %s (%s, %d)",
                  error->message, g_quark_to_string (error->domain), error->code);
       g_error_free (error);
-      return NULL;
+      return vfs_init_fail ();
     }
   
   g_dbus_connection_set_exit_on_close (dbus_conn, FALSE);
@@ -2449,7 +2459,7 @@ vfs_init (struct fuse_conn_info *conn, struct fuse_config *cfg)
       g_printerr ("vfs_init(): Error creating proxy: %s (%s, %d)\n",
                   error->message, g_quark_to_string (error->domain), error->code);
       g_error_free (error);
-      return NULL;
+      return vfs_init_fail ();
     }
 
   /* Allow the gvfs daemon autostart */
@@ -2469,17 +2479,16 @@ vfs_init (struct fuse_conn_info *conn, struct fuse_config *cfg)
 
   
   gvfs = g_vfs_get_default ();
+
+  /* gvfsd-fuse is not linked against the private client library, so
+   * G_IS_DAEMON_VFS () is not available here. */
   if (!G_TYPE_CHECK_INSTANCE_TYPE (gvfs, g_type_from_name ("GDaemonVfs")))
     {
       /* Without gvfsd there is nothing to bridge, and GDaemonVolumeMonitor
-       * must not be created on top of an inactive GDaemonVfs. Leave the
-       * FUSE loop so that main () unmounts cleanly instead of leaving a
-       * dead mount point behind. */
-      g_printerr ("vfs_init(): The GVfs daemon is not available (default GVfs is %s), exiting\n",
+       * must not be created on top of an inactive GDaemonVfs. */
+      g_printerr ("vfs_init(): The gvfs D-Bus backend is not active (default GVfs is %s), exiting\n",
                   G_OBJECT_TYPE_NAME (gvfs));
-      init_failed = TRUE;
-      fuse_exit (fuse_get_context ()->fuse);
-      return NULL;
+      return vfs_init_fail ();
     }
   
   volume_monitor = g_object_new (g_type_from_name ("GDaemonVolumeMonitor"), NULL);
