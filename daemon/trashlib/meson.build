@@ -10,6 +10,7 @@ deps = [
   gio_dep,
   gio_unix_dep,
   glib_dep,
+  libmetadata_dep,
 ]
 
 libtrash = static_library(
@@ -21,6 +22,6 @@ libtrash = static_library(
 
 libtrash_dep = declare_dependency(
   include_directories: '.',
-  dependencies: gio_dep,
+  dependencies: [gio_dep, libmetadata_dep],
   link_with: libtrash,
 )

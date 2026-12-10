@@ -8,6 +8,7 @@
 
 #include "trashexpunge.h"
 #include "trashitem.h"
+#include "metatree.h"
 
 #include <glib/gstdio.h>
 
@@ -480,57 +481,14 @@ trash_root_get_n_items (TrashRoot *root)
   return size;
 }
 
-gboolean
-trash_item_delete (TrashItem  *item,
-                   GError    **error)
-{
-  gboolean success;
-  GFile *expunged;
-  guint unique;
-  guint i;
-
-  expunged = g_file_resolve_relative_path (item->file,
-                                           "../../expunged");
-  g_file_make_directory_with_parents (expunged, NULL, NULL);
-  unique = g_random_int ();
-
-  for (success = FALSE, i = 0; !success && i < 1000; i++)
-    {
-      GFile *temp_name;
-      char buffer[16];
-
-      g_sprintf (buffer, "%u", unique + i);
-      temp_name = g_file_get_child (expunged, buffer);
-
-      /* "restore" the item into the expunged folder */
-      if (trash_item_restore (item, temp_name,
-			      G_FILE_COPY_OVERWRITE | G_FILE_COPY_NOFOLLOW_SYMLINKS,
-			      NULL))
-        {
-          trash_expunge (expunged);
-          success = TRUE;
-        }
-
-      g_object_unref (temp_name);
-    }
-
-  g_object_unref (expunged);
-
-  if (!success)
-    g_set_error_literal (error, G_IO_ERROR, G_IO_ERROR_FAILED,
-                         "Failed to delete the item from the trash");
-
-  return success;
-}
-
-gboolean
-trash_item_restore (TrashItem  *item,
-                    GFile      *dest,
-		    GFileCopyFlags flags,
-                    GError    **error)
+static gboolean
+trash_item_move (TrashItem      *item,
+                 GFile          *dest,
+                 GFileCopyFlags  flags,
+                 GError        **error)
 {
   if (g_file_move (item->file, dest,
-		   flags |
+                   flags |
                    G_FILE_COPY_NO_FALLBACK_FOR_MOVE,
                    NULL, NULL, NULL, error))
     {
@@ -557,4 +515,68 @@ trash_item_restore (TrashItem  *item,
     }
 
   return FALSE;
+}
+
+gboolean
+trash_item_delete (TrashItem  *item,
+                   GError    **error)
+{
+  gboolean success;
+  GFile *expunged;
+  guint unique;
+  guint i;
+  g_autofree char *source_path = g_file_get_path (item->file);
+
+  expunged = g_file_resolve_relative_path (item->file,
+                                           "../../expunged");
+  g_file_make_directory_with_parents (expunged, NULL, NULL);
+  unique = g_random_int ();
+
+  for (success = FALSE, i = 0; !success && i < 1000; i++)
+    {
+      GFile *temp_name;
+      char buffer[16];
+
+      g_sprintf (buffer, "%u", unique + i);
+      temp_name = g_file_get_child (expunged, buffer);
+
+      if (trash_item_move (item, temp_name,
+                           G_FILE_COPY_OVERWRITE | G_FILE_COPY_NOFOLLOW_SYMLINKS,
+                           NULL))
+        {
+          if (source_path != NULL)
+            meta_client_remove_path (source_path);
+
+          trash_expunge (expunged);
+          success = TRUE;
+        }
+
+      g_object_unref (temp_name);
+    }
+
+  g_object_unref (expunged);
+
+  if (!success)
+    g_set_error_literal (error, G_IO_ERROR, G_IO_ERROR_FAILED,
+                         "Failed to delete the item from the trash");
+
+  return success;
+}
+
+gboolean
+trash_item_restore (TrashItem  *item,
+                    GFile      *dest,
+		    GFileCopyFlags flags,
+                    GError    **error)
+{
+  g_autofree char *source_path = g_file_get_path (item->file);
+  g_autofree char *dest_path = g_file_get_path (dest);
+
+  if (!trash_item_move (item, dest, flags, error))
+    return FALSE;
+
+  if (source_path != NULL && dest_path != NULL)
+    meta_client_move_path (source_path, dest_path);
+
+  return TRUE;
 }
