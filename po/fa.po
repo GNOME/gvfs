@@ -2,14 +2,14 @@
 # Copyright (C) 2012 gvfs's COPYRIGHT HOLDER
 # This file is distributed under the same license as the gvfs package.
 # Arash Mousavi <mousavi.arash@gmail.com>, 2012.
-# Danial Behzadi <dani.behzi@ubuntu.com>, 2021-2024.
+# Danial Behzadi <dani.behzi@ubuntu.com>, 2021-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gvfs master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gvfs/issues/\n"
-"POT-Creation-Date: 2024-02-15 21:48+0000\n"
-"PO-Revision-Date: 2024-02-18 18:41+0330\n"
+"POT-Creation-Date: 2026-12-10 15:19+0000\n"
+"PO-Revision-Date: 2026-12-11 01:24+0330\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Persian <>\n"
 "Language: fa\n"
@@ -18,58 +18,61 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-DamnedLies-Scope: partial\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
-#: client/gdaemonfile.c:435
+#: client/gdaemonfile.c:415 client/gdaemonfile.c:707 client/gdaemonfile.c:2011
+#: daemon/gvfsftpfile.c:90 daemon/gvfsftpfile.c:125 daemon/gvfsftpfile.c:190
+msgid "Filename contains invalid characters."
+msgstr "نام‌پرونده شامل نویسه‌های نامعتبر است."
+
+#: client/gdaemonfile.c:444
 msgid "Operation not supported, files on different mounts"
 msgstr "عملیات پشتیانی نشده. پرونده‌ها جاهای مختلفی سوار شده‌اند"
 
-#: client/gdaemonfile.c:1043 client/gdaemonfile.c:3074
-#: client/gvfsiconloadable.c:366 daemon/gvfsjobopenforread.c:183
-#: daemon/gvfsjobopenforwrite.c:333
+#: client/gdaemonfile.c:1060 client/gdaemonfile.c:3104 client/gvfsiconloadable.c:366
+#: daemon/gvfsjobopenforread.c:183 daemon/gvfsjobopenforwrite.c:356
 msgid "Couldn’t get stream file descriptor"
 msgstr "نتوانست توصیفگر پروندهٔ جریانی را بگیرد"
 
-#: client/gdaemonfile.c:1159 client/gdaemonfile.c:1231
-#: client/gvfsiconloadable.c:147
+#: client/gdaemonfile.c:1176 client/gdaemonfile.c:1248 client/gvfsiconloadable.c:147
 msgid "Didn’t get stream file descriptor"
 msgstr "توصیفگر پروندهٔ جریانی را نگرفت"
 
-#: client/gdaemonfile.c:1353
+#: client/gdaemonfile.c:1373
 #, c-format
 msgid "Invalid return value from %s"
 msgstr "مقدار برگشتی نامعتبر برای %s"
 
 #. translators: this is an error message when there is no user visible "mount" object
 #. corresponding to a particular path/uri
-#: client/gdaemonfile.c:2203 client/gdaemonfile.c:3337
+#: client/gdaemonfile.c:2233 client/gdaemonfile.c:3370
 msgid "Could not find enclosing mount"
 msgstr "نمی‌توان سوار کردن ضمیمه را پیدا کرد"
 
-#: client/gdaemonfile.c:2235
+#: client/gdaemonfile.c:2265
 #, c-format
 msgid "Invalid filename %s"
 msgstr "نام‌پرونده نامعتبر: %s"
 
-#: client/gdaemonfile.c:2549 client/gdaemonfile.c:2559 client/gdaemonfile.c:2581
-#: client/gdaemonvfs.c:1234 client/gdaemonvfs.c:1255 client/gdaemonvfs.c:1266
-#: client/gdaemonvfs.c:1298
+#: client/gdaemonfile.c:2579 client/gdaemonfile.c:2589 client/gdaemonfile.c:2611
+#: client/gdaemonvfs.c:1270 client/gdaemonvfs.c:1291 client/gdaemonvfs.c:1302
+#: client/gdaemonvfs.c:1334
 #, c-format
 msgid "Error setting file metadata: %s"
 msgstr "خطا در تنظیم فرادادهٔ پرونده: %s"
 
-#: client/gdaemonfile.c:2550 client/gdaemonvfs.c:1256
+#: client/gdaemonfile.c:2580 client/gdaemonvfs.c:1292
 msgid "can’t open metadata tree"
 msgstr "نمی‌توان درخت فراداده را گشود"
 
-#: client/gdaemonfile.c:2560 client/gdaemonvfs.c:1267
+#: client/gdaemonfile.c:2590 client/gdaemonvfs.c:1303
 msgid "can’t get metadata proxy"
 msgstr "نتوانست پیشکار فرارداده را بگیرد"
 
-#: client/gdaemonfile.c:2582 client/gdaemonvfs.c:1299
+#: client/gdaemonfile.c:2612 client/gdaemonvfs.c:1335
 msgid "values must be string or list of strings"
-msgstr "مقدارها باید رشته یا فهرستی از رشته‌ها باشند"
+msgstr "مقدارها باید رشته یا سیاهه‌ای از رشته‌ها باشند"
 
 #: client/gdaemonfileinputstream.c:544 client/gdaemonfileinputstream.c:552
 #: client/gdaemonfileinputstream.c:1686 client/gdaemonfileinputstream.c:1695
@@ -81,7 +84,7 @@ msgstr "خطا در پروتکل جریان: %s"
 
 #: client/gdaemonfileinputstream.c:552 client/gdaemonfileinputstream.c:1695
 #: client/gdaemonfileoutputstream.c:503 client/gdaemonfileoutputstream.c:1442
-#: daemon/gvfsbackendmtp.c:2501 daemon/gvfsbackendmtp.c:2892
+#: daemon/gvfsbackendmtp.c:2559 daemon/gvfsbackendmtp.c:3011
 msgid "End of stream"
 msgstr "انتهای جریان"
 
@@ -90,7 +93,7 @@ msgstr "انتهای جریان"
 #: client/gdaemonfileinputstream.c:1418 client/gdaemonfileoutputstream.c:553
 #: client/gdaemonfileoutputstream.c:731 client/gdaemonfileoutputstream.c:926
 #: client/gdaemonfileoutputstream.c:1092 client/gdaemonfileoutputstream.c:1274
-#: daemon/gvfsbackendsftp.c:5534 daemon/gvfsbackendsmb.c:1121
+#: daemon/gvfsbackendsftp.c:5569 daemon/gvfsbackendsmb.c:1175
 #: daemon/gvfsbackendtest.c:92 daemon/gvfsbackendtest.c:125
 #: daemon/gvfsbackendtest.c:188 daemon/gvfschannel.c:347 daemon/gvfsftptask.c:224
 msgid "Operation was cancelled"
@@ -104,21 +107,19 @@ msgstr "جست‌وجو در این جریان پشتیبانی نمی‌شود"
 msgid "Truncate not supported on stream"
 msgstr "هرس روی جریان پشتیبانی نمی‌شود"
 
-#: client/gdaemonvfs.c:780
+#: client/gdaemonvfs.c:816
 #, c-format
 msgid "Error while getting mount info: %s"
 msgstr "خطا درهنگام دریافت اطلاعات سوارکردن: %s"
 
-#: client/gvfsdaemondbus.c:292 client/gvfsdaemondbus.c:666
-#: daemon/gvfsafpvolume.c:394 daemon/gvfsafpvolume.c:655
-#: daemon/gvfsafpvolume.c:799 daemon/gvfsafpvolume.c:980
-#: daemon/gvfsafpvolume.c:1164 daemon/gvfsafpvolume.c:1339
-#: daemon/gvfsafpvolume.c:1491 daemon/gvfsafpvolume.c:1913
-#: daemon/gvfsafpvolume.c:2034 daemon/gvfsafpvolume.c:2189
-#: daemon/gvfsafpvolume.c:2402 daemon/gvfsbackendadmin.c:150
+#: client/gvfsdaemondbus.c:292 client/gvfsdaemondbus.c:666 daemon/gvfsafpvolume.c:394
+#: daemon/gvfsafpvolume.c:655 daemon/gvfsafpvolume.c:799 daemon/gvfsafpvolume.c:981
+#: daemon/gvfsafpvolume.c:1165 daemon/gvfsafpvolume.c:1340 daemon/gvfsafpvolume.c:1492
+#: daemon/gvfsafpvolume.c:1914 daemon/gvfsafpvolume.c:2035 daemon/gvfsafpvolume.c:2190
+#: daemon/gvfsafpvolume.c:2403 daemon/gvfsbackendadmin.c:150
 #: daemon/gvfsbackendafc.c:166 daemon/gvfsbackendgoogle.c:256
-#: daemon/gvfsbackendsftp.c:346 daemon/gvfsbackendsftp.c:1125
-#: daemon/gvfsbackendsftp.c:2215 daemon/gvfsftptask.c:438 daemon/mount.c:437
+#: daemon/gvfsbackendsftp.c:353 daemon/gvfsbackendsftp.c:1155
+#: daemon/gvfsbackendsftp.c:2255 daemon/gvfsftptask.c:444 daemon/mount.c:437
 #, c-format
 msgid "Permission denied"
 msgstr "اجازه داده نشد"
@@ -171,8 +172,7 @@ msgstr "پایان زمان یافتن خدمت «%s» «%s» روی دامنه�
 msgid "Error initializing Avahi resolver"
 msgstr "خطای راه‌اندازی نخستین یابندهٔ Avahi"
 
-#: common/gvfsdnssdutils.c:233 common/gvfsdnssdutils.c:263
-#: common/gvfsdnssdutils.c:280
+#: common/gvfsdnssdutils.c:233 common/gvfsdnssdutils.c:263 common/gvfsdnssdutils.c:280
 #, c-format
 msgid "Malformed DNS-SD encoded_triple “%s”"
 msgstr "DNS-SD encoded_triple بدریخت «%s»"
@@ -184,7 +184,7 @@ msgstr "نمی‌توان نگارش %Id از رمزگذاری GVfsIcon را م�
 
 #: common/gvfsicon.c:260
 msgid "Malformed input data for GVfsIcon"
-msgstr "داده‌ّای ورودی بدریخت برای GVfsIcon"
+msgstr "داده‌های ورودی بدریخت برای GVfsIcon"
 
 #. translators: This is the default daemon's application name,
 #. * the %s is the type of the backend, like "FTP"
@@ -209,6 +209,7 @@ msgid "Usage: %s key=value key=value …"
 msgstr "استفاده: ‪%s key=value key=value …"
 
 #: daemon/daemon-main.c:276
+#, c-format
 msgid "No mount type specified"
 msgstr "هیچ گونهٔ سوار کردنی مشخّص نشده"
 
@@ -221,28 +222,62 @@ msgstr "نقطهٔ سوار کردن برای %s از قبل در حال اجر�
 msgid "error starting mount daemon"
 msgstr "خطا درهنگام آغاز کردن شبح سوارکردن"
 
-#: daemon/gvfsafpconnection.c:787
+#: daemon/gvfsafpconnection.c:792
 msgid "The connection is not opened"
 msgstr "اتصال باز نیست"
 
-#: daemon/gvfsafpconnection.c:794
+#: daemon/gvfsafpconnection.c:799 daemon/gvfsftptask.c:280
 msgid "The connection is closed"
 msgstr "اتصال بسته شده"
 
-#: daemon/gvfsafpconnection.c:897
+#: daemon/gvfsafpconnection.c:902 daemon/gvfsafpconnection.c:1005
 msgid "Got EOS"
 msgstr "EOS دریافت شد"
 
-#: daemon/gvfsafpconnection.c:1060 daemon/gvfsafpconnection.c:1102
-#: daemon/gvfsftptask.c:398
+#: daemon/gvfsafpconnection.c:1163 daemon/gvfsafpconnection.c:1200
+#: daemon/gvfsafpconnection.c:1242 daemon/gvfsftptask.c:404
 msgid "Host closed connection"
 msgstr "میزبان اتصال را بست"
 
-#: daemon/gvfsafpconnection.c:1521
+#: daemon/gvfsafpconnection.c:1269 daemon/gvfsbackendgoogle.c:3584
+#: daemon/gvfsbackendmtp.c:2626 daemon/gvfsbackendsftp.c:745
+#: daemon/gvfsbackendsftp.c:757 daemon/gvfsbackendsftp.c:1589
+#: daemon/gvfsbackendsftp.c:2430 daemon/gvfsbackendsftp.c:2835
+#: daemon/gvfsbackendsftp.c:2899 daemon/gvfsbackendsftp.c:2907
+#: daemon/gvfsbackendsftp.c:2917 daemon/gvfsbackendsftp.c:2975
+#: daemon/gvfsbackendsftp.c:3068 daemon/gvfsbackendsftp.c:3120
+#: daemon/gvfsbackendsftp.c:3175 daemon/gvfsbackendsftp.c:3254
+#: daemon/gvfsbackendsftp.c:3371 daemon/gvfsbackendsftp.c:3531
+#: daemon/gvfsbackendsftp.c:3651 daemon/gvfsbackendsftp.c:3663
+#: daemon/gvfsbackendsftp.c:3733 daemon/gvfsbackendsftp.c:3803
+#: daemon/gvfsbackendsftp.c:3861 daemon/gvfsbackendsftp.c:3881
+#: daemon/gvfsbackendsftp.c:4073 daemon/gvfsbackendsftp.c:4107
+#: daemon/gvfsbackendsftp.c:4165 daemon/gvfsbackendsftp.c:4227
+#: daemon/gvfsbackendsftp.c:4298 daemon/gvfsbackendsftp.c:4573
+#: daemon/gvfsbackendsftp.c:4644 daemon/gvfsbackendsftp.c:4779
+#: daemon/gvfsbackendsftp.c:4892 daemon/gvfsbackendsftp.c:4954
+#: daemon/gvfsbackendsftp.c:4991 daemon/gvfsbackendsftp.c:5019
+#: daemon/gvfsbackendsftp.c:5133 daemon/gvfsbackendsftp.c:5189
+#: daemon/gvfsbackendsftp.c:5230 daemon/gvfsbackendsftp.c:5266
+#: daemon/gvfsbackendsftp.c:5302 daemon/gvfsbackendsftp.c:5317
+#: daemon/gvfsbackendsftp.c:5332 daemon/gvfsbackendsftp.c:5427
+#: daemon/gvfsbackendsftp.c:5495 daemon/gvfsbackendsftp.c:5702
+#: daemon/gvfsbackendsftp.c:5739 daemon/gvfsbackendsftp.c:5857
+#: daemon/gvfsbackendsftp.c:5943 daemon/gvfsbackendsftp.c:6027
+#: daemon/gvfsbackendsftp.c:6070 daemon/gvfsbackendsftp.c:6074
+#: daemon/gvfsbackendsftp.c:6191 daemon/gvfsbackendsftp.c:6195
+#: daemon/gvfsbackendsftp.c:6446 daemon/gvfsbackendsftp.c:6669
+#: daemon/gvfsbackendsftp.c:6689 daemon/gvfsbackendsftp.c:6827
+#: daemon/gvfsbackendsftp.c:6855
+#, c-format
+msgid "Invalid reply received"
+msgstr "بازخورد نامعتبر دریافت شد"
+
+#: daemon/gvfsafpconnection.c:1674
 msgid "Connection unexpectedly went down"
 msgstr "اتصال به‌طور غیرمنتظره‌ای قطع شد"
 
-#: daemon/gvfsafpconnection.c:1548
+#: daemon/gvfsafpconnection.c:1701
 msgid "Got unexpected end of stream"
 msgstr "انتهای غیرمنتظرهٔ جریان دریافت شد"
 
@@ -263,9 +298,8 @@ msgstr "نام‌کاربری نامعتبری ارائه شده."
 msgid "Unable to login to the server “%s” with the given password."
 msgstr "ناتوان در ورود به کارساز «%s» با گذرواژهٔ داده شده."
 
-#: daemon/gvfsafpserver.c:425 daemon/gvfsafpserver.c:647
-#: daemon/gvfsafpserver.c:823 daemon/gvfsafpserver.c:871
-#: daemon/gvfsafpserver.c:987 daemon/gvfsafpserver.c:1659
+#: daemon/gvfsafpserver.c:425 daemon/gvfsafpserver.c:647 daemon/gvfsafpserver.c:823
+#: daemon/gvfsafpserver.c:871 daemon/gvfsafpserver.c:987 daemon/gvfsafpserver.c:1659
 #, c-format
 msgid "Unable to connect to the server “%s”. A communication problem occurred."
 msgstr "ناتوان در وصل شدن به کارساز «%s». مشکلی ارتباطی رخ داد."
@@ -285,17 +319,15 @@ msgstr "کارساز «%s» از دسترسی ناشناس پشتیبانی نم
 msgid ""
 "Unable to connect to the server “%s”. No suitable authentication mechanism was "
 "found."
-msgstr ""
-"ناتوان در وصل شدن به کارساز «%s». هیچ سازوکار تأیید هویت مناسبی پیدا نشد."
+msgstr "ناتوان در وصل شدن به کارساز «%s». هیچ سازوکار تأیید هویت مناسبی پیدا نشد."
 
 #: daemon/gvfsafpserver.c:801
 #, c-format
 msgid ""
-"Unable to connect to the server “%s”. The server doesn’t support AFP version "
-"3.0 or later."
+"Unable to connect to the server “%s”. The server doesn’t support AFP version 3.0 or "
+"later."
 msgstr ""
-"ناتوان در وصل شدن به کارساز «%s». کارساز از نگارش ۳٫۰ یا بالاتر AFP پشتیبانی "
-"نمی‌کند."
+"ناتوان در وصل شدن به کارساز «%s». کارساز از نگارش ۳٫۰ یا بالاتر AFP پشتیبانی نمی‌کند."
 
 #: daemon/gvfsafpserver.c:912
 #, c-format
@@ -318,8 +350,8 @@ msgid "Your password needs to be changed."
 msgstr "لازم است گذرواژه‌تان عوض شود."
 
 #. Translators: the first %s is the username, the second the host name
-#: daemon/gvfsafpserver.c:1063 daemon/gvfsbackendftp.c:530
-#: daemon/gvfsbackendsftp.c:1167
+#: daemon/gvfsafpserver.c:1063 daemon/gvfsbackendftp.c:531
+#: daemon/gvfsbackendsftp.c:1197
 #, c-format
 msgid ""
 "Authentication Required\n"
@@ -331,8 +363,8 @@ msgstr ""
 #. Translators: %s here is the hostname
 #. Translators: %s is the hostname
 #. Translators: %s is a server name
-#: daemon/gvfsafpserver.c:1066 daemon/gvfsbackendftp.c:533
-#: daemon/gvfsbackendsftp.c:1174 daemon/gvfsbackendsmbbrowse.c:341
+#: daemon/gvfsafpserver.c:1066 daemon/gvfsbackendftp.c:534
+#: daemon/gvfsbackendsftp.c:1204 daemon/gvfsbackendsmbbrowse.c:360
 #, c-format
 msgid ""
 "Authentication Required\n"
@@ -377,48 +409,45 @@ msgstr "حجم وجود ندارد"
 msgid "Couldn’t load %s on %s"
 msgstr "نتوانست %s را روی %s بار کند"
 
-#: daemon/gvfsafpvolume.c:398 daemon/gvfsafpvolume.c:1652
-#: daemon/gvfsafpvolume.c:2406 daemon/gvfsbackendafc.c:150
-#: daemon/gvfsbackendafc.c:1064 daemon/gvfsbackendafpbrowse.c:180
-#: daemon/gvfsbackendafpbrowse.c:312 daemon/gvfsbackendafpbrowse.c:344
-#: daemon/gvfsbackendarchive.c:738 daemon/gvfsbackendarchive.c:793
-#: daemon/gvfsbackendarchive.c:845 daemon/gvfsbackendarchive.c:874
-#: daemon/gvfsbackendcdda.c:908 daemon/gvfsbackendcomputer.c:639
-#: daemon/gvfsbackenddnssd.c:425 daemon/gvfsbackendftp.c:795
-#: daemon/gvfsbackendftp.c:1189 daemon/gvfsbackendmtp.c:1802
-#: daemon/gvfsbackendmtp.c:1818 daemon/gvfsbackendmtp.c:2225
-#: daemon/gvfsbackendmtp.c:2288 daemon/gvfsbackendmtp.c:2355
-#: daemon/gvfsbackendmtp.c:2717 daemon/gvfsbackendmtp.c:2996
-#: daemon/gvfsbackendmtp.c:3139 daemon/gvfsbackendnetwork.c:893
-#: daemon/gvfsbackendsmbbrowse.c:953 daemon/gvfsbackendsmbbrowse.c:1020
-#: daemon/gvfsbackendsmbbrowse.c:1202 daemon/gvfsbackendsmbbrowse.c:1275
+#: daemon/gvfsafpvolume.c:398 daemon/gvfsafpvolume.c:1653 daemon/gvfsafpvolume.c:2407
+#: daemon/gvfsbackendafc.c:150 daemon/gvfsbackendafc.c:1064
+#: daemon/gvfsbackendafpbrowse.c:180 daemon/gvfsbackendafpbrowse.c:312
+#: daemon/gvfsbackendafpbrowse.c:344 daemon/gvfsbackendarchive.c:738
+#: daemon/gvfsbackendarchive.c:793 daemon/gvfsbackendarchive.c:845
+#: daemon/gvfsbackendarchive.c:874 daemon/gvfsbackendcdda.c:929
+#: daemon/gvfsbackendcomputer.c:649 daemon/gvfsbackenddnssd.c:425
+#: daemon/gvfsbackendftp.c:800 daemon/gvfsbackendftp.c:1228
+#: daemon/gvfsbackendmtp.c:1855 daemon/gvfsbackendmtp.c:1871
+#: daemon/gvfsbackendmtp.c:2281 daemon/gvfsbackendmtp.c:2347
+#: daemon/gvfsbackendmtp.c:2413 daemon/gvfsbackendmtp.c:3119
+#: daemon/gvfsbackendmtp.c:3286 daemon/gvfsbackendnetwork.c:901
+#: daemon/gvfsbackendsmbbrowse.c:955 daemon/gvfsbackendsmbbrowse.c:1022
+#: daemon/gvfsbackendsmbbrowse.c:1204 daemon/gvfsbackendsmbbrowse.c:1277
 #, c-format
 msgid "File doesn’t exist"
 msgstr "پرونده وجود ندارد"
 
-#: daemon/gvfsafpvolume.c:402 daemon/gvfsafpvolume.c:2410
-#: daemon/gvfsbackendafp.c:289 daemon/gvfsbackendafp.c:492
-#: daemon/gvfsbackendafp.c:1341 daemon/gvfsbackenddav.c:2798
-#: daemon/gvfsbackenddav.c:3753 daemon/gvfsbackenddav.c:4000
-#: daemon/gvfsbackendftp.c:832 daemon/gvfsbackendnfs.c:2487
-#: daemon/gvfsbackendsftp.c:2728 daemon/gvfsbackendsftp.c:3503
-#: daemon/gvfsbackendsftp.c:3951 daemon/gvfsbackendsftp.c:5023
-#: daemon/gvfsbackendsftp.c:6108
+#: daemon/gvfsafpvolume.c:402 daemon/gvfsafpvolume.c:2411 daemon/gvfsbackendafp.c:280
+#: daemon/gvfsbackendafp.c:483 daemon/gvfsbackendafp.c:1361
+#: daemon/gvfsbackenddav.c:2845 daemon/gvfsbackenddav.c:3809
+#: daemon/gvfsbackenddav.c:4061 daemon/gvfsbackendftp.c:837
+#: daemon/gvfsbackendnfs.c:2609 daemon/gvfsbackendsftp.c:2768
+#: daemon/gvfsbackendsftp.c:3485 daemon/gvfsbackendsftp.c:3986
+#: daemon/gvfsbackendsftp.c:5058 daemon/gvfsbackendsftp.c:6143
 msgid "File is directory"
-msgstr "پرونده یک شاخه است"
+msgstr "پرونده شاخه است"
 
 #: daemon/gvfsafpvolume.c:406
 msgid "Too many files open"
-msgstr "تعداد زیادی پرونده باز است"
+msgstr "پرونده‌های باز بیش از حد"
 
 #: daemon/gvfsafpvolume.c:659 daemon/gvfsafpvolume.c:807
 msgid "Target file is open"
 msgstr "پرونده هدف باز است"
 
-#: daemon/gvfsafpvolume.c:663 daemon/gvfsbackendafc.c:154
-#: daemon/gvfsbackendburn.c:421 daemon/gvfsbackenddav.c:3306
-#: daemon/gvfsbackendgoogle.c:2497 daemon/gvfsbackendonedrive.c:918
-#: daemon/gvfsbackendsftp.c:2209
+#: daemon/gvfsafpvolume.c:663 daemon/gvfsbackendafc.c:154 daemon/gvfsbackenddav.c:3360
+#: daemon/gvfsbackendgoogle.c:2497 daemon/gvfsbackendonedrive.c:970
+#: daemon/gvfsbackendsftp.c:2249
 msgid "Directory not empty"
 msgstr "شاخه خالی نیست"
 
@@ -426,131 +455,128 @@ msgstr "شاخه خالی نیست"
 msgid "Target object is marked as not deletable (DeleteInhibit)"
 msgstr "شی هدف به عنوان حذف نشدنی نشانه‌گذاری شده (DeleteInhibit)"
 
-#: daemon/gvfsafpvolume.c:671 daemon/gvfsafpvolume.c:1180
-#: daemon/gvfsafpvolume.c:2038 daemon/gvfsbackendgoogle.c:262
+#: daemon/gvfsafpvolume.c:671 daemon/gvfsafpvolume.c:1181 daemon/gvfsafpvolume.c:2039
+#: daemon/gvfsbackendgoogle.c:262
 #, c-format
 msgid "Target object doesn’t exist"
 msgstr "شی هدف وجود ندارد"
 
-#: daemon/gvfsafpvolume.c:675 daemon/gvfsafpvolume.c:819
-#: daemon/gvfsafpvolume.c:1002 daemon/gvfsafpvolume.c:1184
-#: daemon/gvfsafpvolume.c:2042
+#: daemon/gvfsafpvolume.c:675 daemon/gvfsafpvolume.c:820 daemon/gvfsafpvolume.c:1003
+#: daemon/gvfsafpvolume.c:1185 daemon/gvfsafpvolume.c:2043
 msgid "Volume is read-only"
 msgstr "حجم فقط-خواندنی است"
 
-#: daemon/gvfsafpvolume.c:803 daemon/gvfsafpvolume.c:984
-#: daemon/gvfsafpvolume.c:1503 daemon/gvfsafpvolume.c:1917
-#: daemon/gvfsafpvolume.c:2534
+#: daemon/gvfsafpvolume.c:803 daemon/gvfsafpvolume.c:985 daemon/gvfsafpvolume.c:1504
+#: daemon/gvfsafpvolume.c:1918 daemon/gvfsafpvolume.c:2535
 msgid "Not enough space on volume"
 msgstr "فضای کافی در حجم وجود ندارد"
 
-#: daemon/gvfsafpvolume.c:811 daemon/gvfsafpvolume.c:1355
-#: daemon/gvfsafpvolume.c:1507 daemon/gvfsbackendafp.c:296
-#: daemon/gvfsbackendafp.c:499 daemon/gvfsbackenddav.c:2869
-#: daemon/gvfsbackenddav.c:3223 daemon/gvfsbackenddav.c:3379
-#: daemon/gvfsbackenddav.c:3485 daemon/gvfsbackenddav.c:3719
-#: daemon/gvfsbackenddav.c:3763 daemon/gvfsbackenddav.c:3990
-#: daemon/gvfsbackendftp.c:811 daemon/gvfsbackendftp.c:999
-#: daemon/gvfsbackendftp.c:1509 daemon/gvfsbackendftp.c:1576
-#: daemon/gvfsbackendgoogle.c:1703 daemon/gvfsbackendgoogle.c:1780
-#: daemon/gvfsbackendgoogle.c:2157 daemon/gvfsbackendgoogle.c:2237
-#: daemon/gvfsbackendgoogle.c:2757 daemon/gvfsbackendgoogle.c:3204
-#: daemon/gvfsbackendgoogle.c:3869 daemon/gvfsbackendmtp.c:1698
-#: daemon/gvfsbackendmtp.c:1741 daemon/gvfsbackendnfs.c:2497
-#: daemon/gvfsbackendonedrive.c:1071 daemon/gvfsbackendonedrive.c:1637
-#: daemon/gvfsbackendsftp.c:5032 daemon/gvfsbackendsmb.c:2121
+#: daemon/gvfsafpvolume.c:812 daemon/gvfsafpvolume.c:1356 daemon/gvfsafpvolume.c:1508
+#: daemon/gvfsbackendafp.c:287 daemon/gvfsbackendafp.c:490
+#: daemon/gvfsbackenddav.c:2916 daemon/gvfsbackenddav.c:3273
+#: daemon/gvfsbackenddav.c:3433 daemon/gvfsbackenddav.c:3539
+#: daemon/gvfsbackenddav.c:3775 daemon/gvfsbackenddav.c:3819
+#: daemon/gvfsbackenddav.c:4051 daemon/gvfsbackendftp.c:816
+#: daemon/gvfsbackendftp.c:1015 daemon/gvfsbackendftp.c:1640
+#: daemon/gvfsbackendftp.c:1708 daemon/gvfsbackendgoogle.c:1703
+#: daemon/gvfsbackendgoogle.c:1780 daemon/gvfsbackendgoogle.c:2157
+#: daemon/gvfsbackendgoogle.c:2237 daemon/gvfsbackendgoogle.c:2757
+#: daemon/gvfsbackendgoogle.c:3204 daemon/gvfsbackendgoogle.c:3869
+#: daemon/gvfsbackendmtp.c:1748 daemon/gvfsbackendmtp.c:1794
+#: daemon/gvfsbackendmtp.c:2713 daemon/gvfsbackendnfs.c:2619
+#: daemon/gvfsbackendonedrive.c:1124 daemon/gvfsbackendonedrive.c:1750
+#: daemon/gvfsbackendsftp.c:5067 daemon/gvfsbackendsmb.c:2209
 msgid "Target file already exists"
 msgstr "پرونده مورد نظر وجود دارد"
 
-#: daemon/gvfsafpvolume.c:815 daemon/gvfsafpvolume.c:994
+#: daemon/gvfsafpvolume.c:816 daemon/gvfsafpvolume.c:995
 msgid "Ancestor directory doesn’t exist"
 msgstr "شاخهٔ بالاتر وجود ندارد"
 
 #. Translators: flat means volume doesn't support directories
 #. (all files are in the volume root)
-#: daemon/gvfsafpvolume.c:990
+#: daemon/gvfsafpvolume.c:991
 msgid "Volume is flat and doesn’t support directories"
 msgstr "حجم مسطّح بوده و از شاخه‌ها پشتیبانی نمی‌کند"
 
-#: daemon/gvfsafpvolume.c:998
+#: daemon/gvfsafpvolume.c:999
 msgid "Target directory already exists"
 msgstr "شاخهٔ هدف از قبل وجود دارد"
 
-#: daemon/gvfsafpvolume.c:1168 daemon/gvfsbackendafp.c:604
+#: daemon/gvfsafpvolume.c:1169 daemon/gvfsbackendafp.c:595
 msgid "Can’t rename volume"
 msgstr "نمی‌توان نام حجم را تغییر داد"
 
-#: daemon/gvfsafpvolume.c:1172
+#: daemon/gvfsafpvolume.c:1173
 msgid "Object with that name already exists"
 msgstr "شی با آن نام از قبل وجود دارد"
 
-#: daemon/gvfsafpvolume.c:1176
+#: daemon/gvfsafpvolume.c:1177
 msgid "Target object is marked as not renameable (RenameInhibit)"
 msgstr "شی هدف به عنوان تغییرنام نشدنی نشانه‌گذاری شده (RenameInhibit)"
 
-#: daemon/gvfsafpvolume.c:1343
+#: daemon/gvfsafpvolume.c:1344
 msgid "Can’t move directory into one of its descendants"
 msgstr "نمی‌توان شاخه را به یکی از نوادگانش جابه‌جا کرد"
 
-#: daemon/gvfsafpvolume.c:1347
+#: daemon/gvfsafpvolume.c:1348
 msgid "Can’t move sharepoint into a shared directory"
 msgstr "نمی‌توان نقطهٔ هم‌رسانی را به شاخه‌ای هم‌رسانده جابه‌جا کرد"
 
-#: daemon/gvfsafpvolume.c:1351
+#: daemon/gvfsafpvolume.c:1352
 msgid "Can’t move a shared directory into the Trash"
 msgstr "نمی‌توان شاخه‌ای هم‌رسانده را به زباله‌دان فرستاد"
 
-#: daemon/gvfsafpvolume.c:1359
+#: daemon/gvfsafpvolume.c:1360
 msgid "Object being moved is marked as not renameable (RenameInhibit)"
-msgstr ""
-"شی در حال جابه‌جایی به عنوان تغییرنام نشدنی نشانه‌گذاری شده (RenameInhibit)"
+msgstr "شی در حال جابه‌جایی به عنوان تغییرنام نشدنی نشانه‌گذاری شده (RenameInhibit)"
 
-#: daemon/gvfsafpvolume.c:1363
+#: daemon/gvfsafpvolume.c:1364
 msgid "Object being moved doesn’t exist"
 msgstr "شی‌ای که جابه‌جا شده وجود ندارد"
 
-#: daemon/gvfsafpvolume.c:1495
+#: daemon/gvfsafpvolume.c:1496
 msgid "Server doesn’t support the FPCopyFile operation"
 msgstr "کارساز از عملیات FPCopyFile پشتیبانی نمی‌کند"
 
-#: daemon/gvfsafpvolume.c:1499
+#: daemon/gvfsafpvolume.c:1500
 msgid "Unable to open source file for reading"
-msgstr "نمی‌توان پرونده منبع را برای خواندن باز کرد"
+msgstr "ناتوان در گشودن پروندهٔ منبع برای خواندن"
 
-#: daemon/gvfsafpvolume.c:1511
+#: daemon/gvfsafpvolume.c:1512
 msgid "Source file and/or destination directory doesn’t exist"
-msgstr "پرونده منبع و/یا شاخه مقصد وجود ندارد"
+msgstr "پروندهٔ منبع یا شاخهٔ مقصد وجود ندارد"
 
-#: daemon/gvfsafpvolume.c:1515
+#: daemon/gvfsafpvolume.c:1516
 msgid "Source file is a directory"
-msgstr "پرونده هدف یک شاخه است"
+msgstr "پروندهٔ هدف شاخه است"
 
 #. Translators: range conflict means
 #. requested data are locked by another user
-#: daemon/gvfsafpvolume.c:1923
+#: daemon/gvfsafpvolume.c:1924
 msgid "Range lock conflict exists"
-msgstr "تداخل قفل دامنه وجود دارد"
+msgstr "وجود تداخل در قفل بازه"
 
-#: daemon/gvfsafpvolume.c:2193 daemon/gvfsbackendmtp.c:1521
-#: daemon/gvfsbackendmtp.c:1546 daemon/gvfsbackendmtp.c:1749
-#: daemon/gvfsbackendmtp.c:2125 daemon/gvfsbackendmtp.c:2642
-#: daemon/gvfsbackendmtp.c:3037 daemon/gvfsbackendmtp.c:3173
+#: daemon/gvfsafpvolume.c:2194 daemon/gvfsbackendmtp.c:1571
+#: daemon/gvfsbackendmtp.c:1596 daemon/gvfsbackendmtp.c:1802
+#: daemon/gvfsbackendmtp.c:2181 daemon/gvfsbackendmtp.c:2729
+#: daemon/gvfsbackendmtp.c:3160 daemon/gvfsbackendmtp.c:3320
 msgid "Directory doesn’t exist"
 msgstr "شاخه وجود ندارد"
 
-#: daemon/gvfsafpvolume.c:2197
+#: daemon/gvfsafpvolume.c:2198
 msgid "Target object is not a directory"
-msgstr "شی هدف یک شاخه نیست"
+msgstr "شی هدف شاخه نیست"
 
-#: daemon/gvfsafpvolume.c:2530
+#: daemon/gvfsafpvolume.c:2531
 msgid "File is not open for write access"
 msgstr "پرونده برای دسترسی نوشتن باز نیست"
 
-#: daemon/gvfsafpvolume.c:2538
+#: daemon/gvfsafpvolume.c:2539
 msgid "File is locked by another user"
 msgstr "پرونده به دست کاربری دیگر قفل شده"
 
-#: daemon/gvfsafpvolume.c:2670
+#: daemon/gvfsafpvolume.c:2671
 msgid "File is not open for read access"
 msgstr "پرونده برای دسترسیِ خواندن باز نیست"
 
@@ -559,73 +585,72 @@ msgstr "پرونده برای دسترسیِ خواندن باز نیست"
 #. * fallback copy.
 #.
 #: daemon/gvfsbackendadmin.c:104 daemon/gvfsbackendadmin.c:871
-#: daemon/gvfsbackendafc.c:2361 daemon/gvfsbackendafp.c:1781
-#: daemon/gvfsbackendburn.c:829 daemon/gvfsbackendburn.c:951
-#: daemon/gvfsbackendcomputer.c:812 daemon/gvfsbackenddav.c:4082
-#: daemon/gvfsbackenddav.c:4114 daemon/gvfsbackenddav.c:4142
-#: daemon/gvfsbackendftp.c:1209 daemon/gvfsbackendftp.c:1257
-#: daemon/gvfsbackendftp.c:1278 daemon/gvfsbackendftp.c:1624
-#: daemon/gvfsbackendgoogle.c:1590 daemon/gvfsbackendgoogle.c:1623
-#: daemon/gvfsbackendgoogle.c:1652 daemon/gvfsbackendgoogle.c:1675
-#: daemon/gvfsbackendgoogle.c:1741 daemon/gvfsbackendgoogle.c:2013
-#: daemon/gvfsbackendgoogle.c:2045 daemon/gvfsbackendgoogle.c:2084
-#: daemon/gvfsbackendgoogle.c:2117 daemon/gvfsbackendgoogle.c:2127
-#: daemon/gvfsbackendgoogle.c:2198 daemon/gvfsbackendgoogle.c:2393
-#: daemon/gvfsbackendgoogle.c:2508 daemon/gvfsbackendgoogle.c:2733
-#: daemon/gvfsbackendgoogle.c:3069 daemon/gvfsbackendgoogle.c:3079
-#: daemon/gvfsbackendgoogle.c:3114 daemon/gvfsbackendgoogle.c:3181
-#: daemon/gvfsbackendgoogle.c:3190 daemon/gvfsbackendgoogle.c:3774
-#: daemon/gvfsbackendgoogle.c:3835 daemon/gvfsbackendgoogle.c:3852
-#: daemon/gvfsbackendgoogle.c:3864 daemon/gvfsbackendgoogle.c:3950
-#: daemon/gvfsbackendgoogle.c:3967 daemon/gvfsbackendgphoto2.c:2238
-#: daemon/gvfsbackendgphoto2.c:2451 daemon/gvfsbackendgphoto2.c:2548
-#: daemon/gvfsbackendgphoto2.c:2641 daemon/gvfsbackendgphoto2.c:3250
-#: daemon/gvfsbackendgphoto2.c:3258 daemon/gvfsbackendgphoto2.c:3268
-#: daemon/gvfsbackendhttp.c:745 daemon/gvfsbackendmtp.c:1794
-#: daemon/gvfsbackendmtp.c:2095 daemon/gvfsbackendmtp.c:2344
-#: daemon/gvfsbackendmtp.c:2535 daemon/gvfsbackendmtp.c:2618
-#: daemon/gvfsbackendmtp.c:2706 daemon/gvfsbackendmtp.c:2774
-#: daemon/gvfsbackendmtp.c:2969 daemon/gvfsbackendmtp.c:3112
-#: daemon/gvfsbackendnfs.c:2379 daemon/gvfsbackendnfs.c:2429
-#: daemon/gvfsbackendnfs.c:2555 daemon/gvfsbackendonedrive.c:829
-#: daemon/gvfsbackendonedrive.c:928 daemon/gvfsbackendonedrive.c:1050
-#: daemon/gvfsbackendonedrive.c:1552 daemon/gvfsbackendonedrive.c:1604
-#: daemon/gvfsbackendonedrive.c:1620 daemon/gvfsbackendonedrive.c:1632
-#: daemon/gvfsbackendonedrive.c:1783 daemon/gvfsbackendonedrive.c:1799
-#: daemon/gvfsbackendsftp.c:2213 daemon/gvfsbackendsftp.c:5420
-#: daemon/gvfsbackendsftp.c:5518 daemon/gvfsbackendsftp.c:6230
-#: daemon/gvfsbackendsftp.c:6262 daemon/gvfsbackendsftp.c:6288
-#: daemon/gvfsbackendsftp.c:6296 daemon/gvfsbackendsftp.c:6783
-#: daemon/gvfsbackendsftp.c:6845 daemon/gvfsbackendsftp.c:6853
-#: daemon/gvfsbackendsmb.c:1713 daemon/gvfsbackendsmb.c:2193
-#: daemon/gvfsbackendtrash.c:937 daemon/gvfsbackendtrash.c:963
-#: daemon/gvfsbackendwsdd.c:363 daemon/gvfsftptask.c:430
-#: daemon/gvfsjobcloseread.c:113 daemon/gvfsjobclosewrite.c:121
-#: daemon/gvfsjobcopy.c:121 daemon/gvfsjobcreatemonitor.c:143
-#: daemon/gvfsjobcreatemonitor.c:154 daemon/gvfsjobcreatemonitor.c:177
-#: daemon/gvfsjobcreatemonitor.c:195 daemon/gvfsjobdelete.c:108
-#: daemon/gvfsjobenumerate.c:272 daemon/gvfsjobmakedirectory.c:108
-#: daemon/gvfsjobmount.c:112 daemon/gvfsjobmountmountable.c:138
-#: daemon/gvfsjobmove.c:121 daemon/gvfsjobopenforread.c:120
-#: daemon/gvfsjobopenforwrite.c:184 daemon/gvfsjobopenforwrite.c:198
-#: daemon/gvfsjobopenforwrite.c:212 daemon/gvfsjobopeniconforread.c:104
-#: daemon/gvfsjobpollmountable.c:107 daemon/gvfsjobpull.c:125
-#: daemon/gvfsjobpush.c:125 daemon/gvfsjobqueryattributes.c:145
-#: daemon/gvfsjobqueryfsinfo.c:116 daemon/gvfsjobqueryinfo.c:124
-#: daemon/gvfsjobqueryinforead.c:125 daemon/gvfsjobqueryinfowrite.c:125
-#: daemon/gvfsjobread.c:123 daemon/gvfsjobseekread.c:121
-#: daemon/gvfsjobseekwrite.c:121 daemon/gvfsjobsetattribute.c:130
-#: daemon/gvfsjobsetdisplayname.c:111 daemon/gvfsjobstartmountable.c:113
-#: daemon/gvfsjobstopmountable.c:115 daemon/gvfsjobtrash.c:107
-#: daemon/gvfsjobtruncate.c:113 daemon/gvfsjobunmountmountable.c:157
-#: daemon/gvfsjobunmountmountable.c:172 daemon/gvfsjobwrite.c:123
+#: daemon/gvfsbackendafc.c:2361 daemon/gvfsbackendafp.c:1743
+#: daemon/gvfsbackendcomputer.c:823 daemon/gvfsbackenddav.c:4158
+#: daemon/gvfsbackenddav.c:4190 daemon/gvfsbackenddav.c:4218
+#: daemon/gvfsbackendftp.c:1268 daemon/gvfsbackendftp.c:1362
+#: daemon/gvfsbackendftp.c:1763 daemon/gvfsbackendgoogle.c:1590
+#: daemon/gvfsbackendgoogle.c:1623 daemon/gvfsbackendgoogle.c:1652
+#: daemon/gvfsbackendgoogle.c:1675 daemon/gvfsbackendgoogle.c:1741
+#: daemon/gvfsbackendgoogle.c:2013 daemon/gvfsbackendgoogle.c:2045
+#: daemon/gvfsbackendgoogle.c:2084 daemon/gvfsbackendgoogle.c:2117
+#: daemon/gvfsbackendgoogle.c:2127 daemon/gvfsbackendgoogle.c:2198
+#: daemon/gvfsbackendgoogle.c:2393 daemon/gvfsbackendgoogle.c:2508
+#: daemon/gvfsbackendgoogle.c:2733 daemon/gvfsbackendgoogle.c:3069
+#: daemon/gvfsbackendgoogle.c:3079 daemon/gvfsbackendgoogle.c:3114
+#: daemon/gvfsbackendgoogle.c:3181 daemon/gvfsbackendgoogle.c:3190
+#: daemon/gvfsbackendgoogle.c:3774 daemon/gvfsbackendgoogle.c:3835
+#: daemon/gvfsbackendgoogle.c:3852 daemon/gvfsbackendgoogle.c:3864
+#: daemon/gvfsbackendgoogle.c:3950 daemon/gvfsbackendgoogle.c:3967
+#: daemon/gvfsbackendgphoto2.c:2239 daemon/gvfsbackendgphoto2.c:2452
+#: daemon/gvfsbackendgphoto2.c:2549 daemon/gvfsbackendgphoto2.c:2642
+#: daemon/gvfsbackendgphoto2.c:3275 daemon/gvfsbackendgphoto2.c:3283
+#: daemon/gvfsbackendgphoto2.c:3293 daemon/gvfsbackendhttp.c:749
+#: daemon/gvfsbackendmtp.c:1847 daemon/gvfsbackendmtp.c:2148
+#: daemon/gvfsbackendmtp.c:2402 daemon/gvfsbackendmtp.c:2594
+#: daemon/gvfsbackendmtp.c:2688 daemon/gvfsbackendmtp.c:2842
+#: daemon/gvfsbackendmtp.c:3088 daemon/gvfsbackendmtp.c:3259
+#: daemon/gvfsbackendnfs.c:2501 daemon/gvfsbackendnfs.c:2551
+#: daemon/gvfsbackendnfs.c:2677 daemon/gvfsbackendonedrive.c:881
+#: daemon/gvfsbackendonedrive.c:980 daemon/gvfsbackendonedrive.c:1102
+#: daemon/gvfsbackendonedrive.c:1117 daemon/gvfsbackendonedrive.c:1666
+#: daemon/gvfsbackendonedrive.c:1717 daemon/gvfsbackendonedrive.c:1733
+#: daemon/gvfsbackendonedrive.c:1745 daemon/gvfsbackendonedrive.c:1905
+#: daemon/gvfsbackendonedrive.c:1921 daemon/gvfsbackendrecent.c:743
+#: daemon/gvfsbackendsftp.c:2253 daemon/gvfsbackendsftp.c:5455
+#: daemon/gvfsbackendsftp.c:5553 daemon/gvfsbackendsftp.c:6265
+#: daemon/gvfsbackendsftp.c:6297 daemon/gvfsbackendsftp.c:6323
+#: daemon/gvfsbackendsftp.c:6331 daemon/gvfsbackendsftp.c:6821
+#: daemon/gvfsbackendsftp.c:6883 daemon/gvfsbackendsftp.c:6891
+#: daemon/gvfsbackendsmb.c:1799 daemon/gvfsbackendsmb.c:2281
+#: daemon/gvfsbackendtrash.c:964 daemon/gvfsbackendtrash.c:990
+#: daemon/gvfsbackendwsdd.c:364 daemon/gvfsftptask.c:436 daemon/gvfsjobcloseread.c:113
+#: daemon/gvfsjobclosewrite.c:121 daemon/gvfsjobcopy.c:121
+#: daemon/gvfsjobcreatemonitor.c:143 daemon/gvfsjobcreatemonitor.c:154
+#: daemon/gvfsjobcreatemonitor.c:177 daemon/gvfsjobcreatemonitor.c:195
+#: daemon/gvfsjobdelete.c:108 daemon/gvfsjobenumerate.c:272
+#: daemon/gvfsjobmakedirectory.c:108 daemon/gvfsjobmount.c:112
+#: daemon/gvfsjobmountmountable.c:138 daemon/gvfsjobmove.c:121
+#: daemon/gvfsjobopenforread.c:120 daemon/gvfsjobopenforwrite.c:184
+#: daemon/gvfsjobopenforwrite.c:198 daemon/gvfsjobopenforwrite.c:212
+#: daemon/gvfsjobopenforwrite.c:228 daemon/gvfsjobopeniconforread.c:104
+#: daemon/gvfsjobpollmountable.c:107 daemon/gvfsjobpull.c:125 daemon/gvfsjobpush.c:125
+#: daemon/gvfsjobqueryattributes.c:145 daemon/gvfsjobqueryfsinfo.c:116
+#: daemon/gvfsjobqueryinfo.c:124 daemon/gvfsjobqueryinforead.c:125
+#: daemon/gvfsjobqueryinfowrite.c:125 daemon/gvfsjobread.c:123
+#: daemon/gvfsjobseekread.c:121 daemon/gvfsjobseekwrite.c:121
+#: daemon/gvfsjobsetattribute.c:130 daemon/gvfsjobsetdisplayname.c:111
+#: daemon/gvfsjobstartmountable.c:113 daemon/gvfsjobstopmountable.c:115
+#: daemon/gvfsjobtrash.c:107 daemon/gvfsjobtruncate.c:113
+#: daemon/gvfsjobunmountmountable.c:157 daemon/gvfsjobunmountmountable.c:172
+#: daemon/gvfsjobwrite.c:123
 msgid "Operation not supported"
 msgstr "عملیات پشتیبانی نمی‌شود"
 
 #: daemon/gvfsbackendadmin.c:999 daemon/gvfsbackendarchive.c:639
-#: daemon/gvfsbackendarchive.c:668 daemon/gvfsbackenddav.c:2354
+#: daemon/gvfsbackendarchive.c:668 daemon/gvfsbackenddav.c:2401
 #: daemon/gvfsbackendgoogle.c:2943 daemon/gvfsbackendhttp.c:303
-#: daemon/gvfsbackendonedrive.c:1148 daemon/gvfsbackendsmb.c:595
+#: daemon/gvfsbackendonedrive.c:1203 daemon/gvfsbackendsmb.c:643
 msgid "Invalid mount spec"
 msgstr "تنظیمات سوارکردن نامعتبر"
 
@@ -691,8 +716,8 @@ msgstr "خطا libimobiledevice: آرگومان نامعتبر"
 msgid ""
 "libimobiledevice Error: No device found. Make sure usbmuxd is set up correctly."
 msgstr ""
-"خطای libimobiledevice: هیچ افزاره‌ای پیدا نشد. مطمئن شوید که usbmuxd به درستی "
-"برپا شده."
+"خطای libimobiledevice: هیچ افزاره‌ای پیدا نشد. مطمئن شوید که usbmuxd به درستی برپا "
+"شده."
 
 #: daemon/gvfsbackendafc.c:273
 #, c-format
@@ -703,8 +728,8 @@ msgstr "خطا libimobiledevice اداره نشده (%Id)"
 msgid "Try again"
 msgstr "تلاش دوباره"
 
-#: daemon/gvfsbackendafc.c:394 daemon/gvfsbackend.c:1024
-#: monitor/udisks2/gvfsudisks2mount.c:748
+#: daemon/gvfsbackendafc.c:394 daemon/gvfsbackend.c:1042
+#: monitor/udisks2/gvfsudisks2mount.c:753
 msgid "Cancel"
 msgstr "لغو"
 
@@ -777,32 +802,32 @@ msgstr ""
 "«اعتماد» را روی دستگاه گزیده و «تلاش دوباره» را بزنید."
 
 #: daemon/gvfsbackendafc.c:1053 daemon/gvfsbackendarchive.c:746
-#: daemon/gvfsbackendcomputer.c:657 daemon/gvfsbackendgoogle.c:3577
-#: daemon/gvfsbackendgphoto2.c:1548 daemon/gvfsbackendmtp.c:2377
-#: daemon/gvfsbackendnfs.c:363 daemon/gvfsbackendonedrive.c:1394
-#: daemon/gvfsbackendrecent.c:126 daemon/gvfsbackendsmb.c:685
-#: daemon/gvfsbackendtrash.c:333
+#: daemon/gvfsbackendcomputer.c:667 daemon/gvfsbackendgoogle.c:3577
+#: daemon/gvfsbackendgphoto2.c:1549 daemon/gvfsbackendmtp.c:2435
+#: daemon/gvfsbackendnfs.c:363 daemon/gvfsbackendonedrive.c:1472
+#: daemon/gvfsbackendrecent.c:106 daemon/gvfsbackendsmb.c:733
+#: daemon/gvfsbackendtrash.c:360
 msgid "Can’t open directory"
 msgstr "نمی‌توان شاخه را گشود"
 
 #: daemon/gvfsbackendafc.c:1273 daemon/gvfsbackendafc.c:2528
-#: daemon/gvfsbackendafp.c:1270 daemon/gvfsbackendafp.c:1359
-#: daemon/gvfsbackenddav.c:3660 daemon/gvfsbackendftp.c:1461
-#: daemon/gvfsbackendonedrive.c:1777 daemon/gvfsbackendsftp.c:3725
-#: daemon/gvfsbackendsftp.c:4012
+#: daemon/gvfsbackendafp.c:1290 daemon/gvfsbackendafp.c:1379
+#: daemon/gvfsbackenddav.c:3716 daemon/gvfsbackendftp.c:1594
+#: daemon/gvfsbackendonedrive.c:1899 daemon/gvfsbackendsftp.c:3760
+#: daemon/gvfsbackendsftp.c:4047
 msgid "Backups not supported"
 msgstr "پشتیبان‌ها پشتیبانی نمی‌شود"
 
-#: daemon/gvfsbackendafc.c:1435 daemon/gvfsbackendsmb.c:738
-#: daemon/gvfsbackendsmb.c:1217
+#: daemon/gvfsbackendafc.c:1435 daemon/gvfsbackendsmb.c:786
+#: daemon/gvfsbackendsmb.c:1272
 msgid "Unsupported seek type"
 msgstr "نوع جست‌وجو پشتیبانی نشده"
 
-#: daemon/gvfsbackendafpbrowse.c:208 daemon/gvfsbackendcomputer.c:958
-#: daemon/gvfsbackendcomputer.c:1053 daemon/gvfsbackendcomputer.c:1159
-#: daemon/gvfsbackendcomputer.c:1249 daemon/gvfsbackendcomputer.c:1322
-#: daemon/gvfsbackendcomputer.c:1391 daemon/gvfsbackendsmbbrowse.c:948
-#: daemon/gvfsbackendsmbbrowse.c:994
+#: daemon/gvfsbackendafpbrowse.c:208 daemon/gvfsbackendcomputer.c:976
+#: daemon/gvfsbackendcomputer.c:1071 daemon/gvfsbackendcomputer.c:1177
+#: daemon/gvfsbackendcomputer.c:1267 daemon/gvfsbackendcomputer.c:1340
+#: daemon/gvfsbackendcomputer.c:1409 daemon/gvfsbackendsmbbrowse.c:950
+#: daemon/gvfsbackendsmbbrowse.c:996
 msgid "Not a mountable file"
 msgstr "یک پروندهٔ قابل سوار کردن نیست"
 
@@ -817,10 +842,10 @@ msgstr "یک پروندهٔ قابل سوار کردن نیست"
 #. lead to G_IO_ERROR_NOT_MOUNTED errors
 #.
 #. Translators: This is "<sharename> on <servername>" and is used as name for an SMB share
-#: daemon/gvfsbackendafpbrowse.c:446 daemon/gvfsbackendafp.c:2105
-#: daemon/gvfsbackendftp.c:681 daemon/gvfsbackendnfs.c:297
-#: daemon/gvfsbackendsftp.c:2070 daemon/gvfsbackendsmb.c:450
-#: daemon/gvfsbackendsmb.c:1389
+#: daemon/gvfsbackendafpbrowse.c:446 daemon/gvfsbackendafp.c:2067
+#: daemon/gvfsbackendftp.c:682 daemon/gvfsbackendnfs.c:297
+#: daemon/gvfsbackendsftp.c:2110 daemon/gvfsbackendsmb.c:489
+#: daemon/gvfsbackendsmb.c:1461
 #, c-format
 msgid "%s on %s"
 msgstr "%s روی %s"
@@ -831,60 +856,58 @@ msgstr "%s روی %s"
 msgid "%s"
 msgstr "%s"
 
-#: daemon/gvfsbackendafpbrowse.c:483 daemon/gvfsbackendafp.c:2140
-#: daemon/gvfsbackendarchive.c:628 daemon/gvfsbackendftp.c:723
-#: daemon/gvfsbackendnfs.c:198 daemon/gvfsbackendsftp.c:2122
+#: daemon/gvfsbackendafpbrowse.c:483 daemon/gvfsbackendafp.c:2102
+#: daemon/gvfsbackendarchive.c:628 daemon/gvfsbackendftp.c:725
+#: daemon/gvfsbackendnfs.c:198 daemon/gvfsbackendsftp.c:2162
 msgid "No hostname specified"
 msgstr "هیچ نام میزبانی مشخص نشده است"
 
-#: daemon/gvfsbackendafpbrowse.c:568 daemon/gvfsbackendafp.c:2235
+#: daemon/gvfsbackendafpbrowse.c:568 daemon/gvfsbackendafp.c:2198
 msgid "Apple Filing Protocol Service"
 msgstr "خدمت شیوه‌نامهٔ پروندهٔ اپل"
 
-#: daemon/gvfsbackendafp.c:286 daemon/gvfsbackendburn.c:877
-#: daemon/gvfsbackenddav.c:3748 daemon/gvfsbackendftp.c:1568
-#: daemon/gvfsbackendgoogle.c:1752 daemon/gvfsbackendgoogle.c:2095
-#: daemon/gvfsbackendgoogle.c:3141
+#: daemon/gvfsbackendafp.c:277 daemon/gvfsbackenddav.c:3804
+#: daemon/gvfsbackendftp.c:1700 daemon/gvfsbackendgoogle.c:1752
+#: daemon/gvfsbackendgoogle.c:2095 daemon/gvfsbackendgoogle.c:3141
 msgid "Can’t copy directory over directory"
 msgstr "نمي‌توان شاخه را روی شاخه رونوشت کرد"
 
-#: daemon/gvfsbackendafp.c:305 daemon/gvfsbackendburn.c:893
-#: daemon/gvfsbackenddav.c:3783 daemon/gvfsbackendftp.c:1591
-#: daemon/gvfsbackendgoogle.c:1814 daemon/gvfsbackendgoogle.c:3168
-#: daemon/gvfsbackendgoogle.c:3216 daemon/gvfsbackendmtp.c:1689
-#: daemon/gvfsbackendmtp.c:1704
+#: daemon/gvfsbackendafp.c:296 daemon/gvfsbackenddav.c:3839
+#: daemon/gvfsbackendftp.c:1723 daemon/gvfsbackendgoogle.c:1814
+#: daemon/gvfsbackendgoogle.c:3168 daemon/gvfsbackendgoogle.c:3216
+#: daemon/gvfsbackendmtp.c:1739 daemon/gvfsbackendmtp.c:1754
 msgid "Can’t recursively copy directory"
 msgstr "نمی‌توان شاخه را بارگشتی رونوشت کرد"
 
-#: daemon/gvfsbackendafp.c:489 daemon/gvfsbackenddav.c:3561
-#: daemon/gvfsbackendgoogle.c:2209 daemon/gvfsbackendnfs.c:2481
-#: daemon/gvfsbackendsftp.c:5018 daemon/gvfsbackendsmb.c:2110
+#: daemon/gvfsbackendafp.c:480 daemon/gvfsbackenddav.c:3617
+#: daemon/gvfsbackendgoogle.c:2209 daemon/gvfsbackendnfs.c:2603
+#: daemon/gvfsbackendsftp.c:5053 daemon/gvfsbackendsmb.c:2198
 msgid "Can’t move directory over directory"
 msgstr "نمی‌توان شاخه را روی شاخه جابه‌جا کرد"
 
-#: daemon/gvfsbackendafp.c:1284
+#: daemon/gvfsbackendafp.c:1304
 #, c-format
 msgid "Unable to create temporary file (%s)"
 msgstr "ایجاد پروندخ موقت امکان‌پذیر نبود (%s)"
 
-#: daemon/gvfsbackendafp.c:1348 daemon/gvfsbackenddav.c:2976
-#: daemon/gvfsbackendnfs.c:1184 daemon/gvfsbackendsftp.c:3966
-#: daemon/gvfsbackendsmb.c:1090
+#: daemon/gvfsbackendafp.c:1368 daemon/gvfsbackenddav.c:3023
+#: daemon/gvfsbackendnfs.c:1313 daemon/gvfsbackendsftp.c:4001
+#: daemon/gvfsbackendsmb.c:1144
 msgid "The file was externally modified"
 msgstr "پرونده از خارج تغییر پیدا کرده بود"
 
-#: daemon/gvfsbackendafp.c:1765 daemon/gvfsbackendftp.c:1250
-#: daemon/gvfsbackendsftp.c:5482
+#: daemon/gvfsbackendafp.c:1727 daemon/gvfsbackendftp.c:1310
+#: daemon/gvfsbackendsftp.c:5517
 msgid "Invalid attribute type (uint32 expected)"
 msgstr "نوع مشخصه نامعتبر (uint32 مورد انتظار بود)"
 
 #. Translators: first %s is volumename, second username and third servername
-#: daemon/gvfsbackendafp.c:2100
+#: daemon/gvfsbackendafp.c:2062
 #, c-format
 msgid "%s for %s on %s"
 msgstr "%s برای %s روی %s"
 
-#: daemon/gvfsbackendafp.c:2149
+#: daemon/gvfsbackendafp.c:2111
 msgid "No volume specified"
 msgstr "هیچ حجمی مشخص نشده"
 
@@ -895,75 +918,26 @@ msgstr "هیچ حجمی مشخص نشده"
 msgid "/ in %s"
 msgstr "/ در %s"
 
-#: daemon/gvfsbackendarchive.c:883 daemon/gvfsbackendburn.c:681
-#: daemon/gvfsbackendcomputer.c:729 daemon/gvfsbackenddnssd.c:474
-#: daemon/gvfsbackendftp.c:354 daemon/gvfsbackendgoogle.c:1204
-#: daemon/gvfsbackendgoogle.c:2410 daemon/gvfsbackendgoogle.c:2637
-#: daemon/gvfsbackendnetwork.c:944 daemon/gvfsbackendonedrive.c:666
-#: daemon/gvfsbackendonedrive.c:845 daemon/gvfsbackendonedrive.c:981
-#: daemon/gvfsbackendsftp.c:4505 daemon/gvfsftpdircache.c:157
+#: daemon/gvfsbackendarchive.c:883 daemon/gvfsbackendcomputer.c:739
+#: daemon/gvfsbackenddnssd.c:475 daemon/gvfsbackendftp.c:355
+#: daemon/gvfsbackendgoogle.c:1204 daemon/gvfsbackendgoogle.c:2410
+#: daemon/gvfsbackendgoogle.c:2637 daemon/gvfsbackendnetwork.c:952
+#: daemon/gvfsbackendonedrive.c:695 daemon/gvfsbackendonedrive.c:897
+#: daemon/gvfsbackendonedrive.c:1033 daemon/gvfsbackendsftp.c:4540
+#: daemon/gvfsftpdircache.c:157
 #, c-format
 msgid "The file is not a directory"
-msgstr "پرونده یک شاخه نیست"
+msgstr "پرونده شاخه نیست"
 
-#. Translators: This is the name of the backend
-#: daemon/gvfsbackendburn.c:346
-msgid "Burn"
-msgstr "سوزاندن"
-
-#: daemon/gvfsbackendburn.c:372
-msgid "Unable to create temporary directory"
-msgstr "نمی‌توان یک شاخه موقت ساخت"
-
-#: daemon/gvfsbackendburn.c:401 daemon/gvfsbackendburn.c:412
-#: daemon/gvfsbackendburn.c:447 daemon/gvfsbackendburn.c:673
-#: daemon/gvfsbackendburn.c:718 daemon/gvfsbackendburn.c:744
-#: daemon/gvfsbackendburn.c:782 daemon/gvfsbackendburn.c:854
-#: daemon/gvfsbackendburn.c:973 daemon/gvfsbackendburn.c:1009
-#: daemon/gvfsbackendftp.c:852 daemon/gvfsbackendgoogle.c:1097
-#: daemon/gvfsbackendgphoto2.c:938 daemon/gvfsbackendgphoto2.c:1869
-#: daemon/gvfsbackendgphoto2.c:2588 daemon/gvfsbackendonedrive.c:583
-#: daemon/gvfsbackendrecent.c:110 daemon/gvfsbackendrecent.c:293
-#: daemon/gvfsbackendsftp.c:2217 daemon/gvfsbackendsftp.c:3380
-#: daemon/gvfsbackendsftp.c:3393 daemon/gvfsbackendsftp.c:3413
-#: daemon/gvfsbackendtrash.c:317
-#, c-format
-msgid "No such file or directory"
-msgstr "هیچ پرونده یا شاخه‌ای به این نام وجود ندارد"
-
-#: daemon/gvfsbackendburn.c:455 daemon/gvfsbackendburn.c:905
-#: daemon/gvfsbackendgoogle.c:1760 daemon/gvfsbackendgoogle.c:2103
-#: daemon/gvfsbackendgoogle.c:3149
-msgid "Can’t copy file over directory"
-msgstr "نمی‌توان پرونده را روی شاخه رونوشت کرد"
-
-#. Translators: this is the display name of the backend
-#: daemon/gvfsbackendburn.c:652
-msgid "CD/DVD Creator"
-msgstr "سازنده سی‌دی/دی‌وی‌دی"
-
-#: daemon/gvfsbackendburn.c:754 daemon/gvfsbackendburn.c:790
-#: daemon/gvfsbackendburn.c:925 daemon/gvfsbackendburn.c:987
-#: daemon/gvfsbackendburn.c:991 daemon/gvfsbackendburn.c:1001
-#: daemon/gvfsbackendgphoto2.c:2662
-msgid "File exists"
-msgstr "پرونده وجود دارد"
-
-#: daemon/gvfsbackendburn.c:886 daemon/gvfsbackenddav.c:3600
-#: daemon/gvfsbackendsftp.c:2211 daemon/gvfsbackendsftp.c:5198
-msgid "Target file exists"
-msgstr "پرونده مقصد وجود دارد"
-
-#: daemon/gvfsbackend.c:889 daemon/gvfsjobunmount.c:197
-#: daemon/gvfsjobunmount.c:264
+#: daemon/gvfsbackend.c:907 daemon/gvfsjobunmount.c:197 daemon/gvfsjobunmount.c:264
 msgid "File system is busy"
 msgstr "سامانهٔ پرونده مشغول است"
 
-#: daemon/gvfsbackend.c:1023 monitor/udisks2/gvfsudisks2mount.c:746
+#: daemon/gvfsbackend.c:1041 monitor/udisks2/gvfsudisks2mount.c:751
 msgid "Unmount Anyway"
 msgstr "به هر حال سوار شود"
 
-#: daemon/gvfsbackend.c:1026 monitor/udisks2/gvfsudisks2mount.c:749
+#: daemon/gvfsbackend.c:1044 monitor/udisks2/gvfsudisks2mount.c:754
 msgid ""
 "Volume is busy\n"
 "One or more applications are keeping the volume busy."
@@ -971,117 +945,117 @@ msgstr ""
 "حجم مشغول است\n"
 "یک یا چند برنامه حجم را مشغول نگه داشته‌اند."
 
-#: daemon/gvfsbackendcdda.c:290 daemon/gvfsbackendgphoto2.c:1289
-#: daemon/gvfsbackendmtp.c:917
+#: daemon/gvfsbackendcdda.c:306 daemon/gvfsbackendgphoto2.c:1290
+#: daemon/gvfsbackendmtp.c:956
 msgid "Cannot create gudev client"
 msgstr "ایجاد کارگیر gudev امکان‌پذیر نیست"
 
-#: daemon/gvfsbackendcdda.c:304 daemon/gvfsbackendcdda.c:385
+#: daemon/gvfsbackendcdda.c:320 daemon/gvfsbackendcdda.c:401
 msgid "No drive specified"
 msgstr "هیچ گردانندهی مشخص نشده است"
 
-#: daemon/gvfsbackendcdda.c:323
+#: daemon/gvfsbackendcdda.c:339
 #, c-format
 msgid "Cannot find drive %s"
 msgstr "نمی‌توان گرداننده %s را پیدا کرد"
 
-#: daemon/gvfsbackendcdda.c:336
+#: daemon/gvfsbackendcdda.c:352
 #, c-format
 msgid "Drive %s does not contain audio files"
 msgstr "گرداننده %s حاوی پرونده‌های صوتی نیست"
 
 #. Translator: %s is the device the disc is inserted into. 'cdda' is the name
 #. name of the backend and shouldn't be translated.
-#: daemon/gvfsbackendcdda.c:346
+#: daemon/gvfsbackendcdda.c:362
 #, c-format
 msgid "cdda mount on %s"
 msgstr "cdda سوار شده روی %s"
 
-#: daemon/gvfsbackendcdda.c:347 daemon/gvfsbackendcdda.c:872
-#: monitor/udisks2/gvfsudisks2volume.c:392
+#: daemon/gvfsbackendcdda.c:363 daemon/gvfsbackendcdda.c:893
+#: monitor/udisks2/gvfsudisks2volume.c:394
 #, c-format
 msgid "Audio Disc"
 msgstr "دیسک صوتی"
 
-#: daemon/gvfsbackendcdda.c:411
+#: daemon/gvfsbackendcdda.c:427
 #, c-format
 msgid "File system is busy: %d open file"
 msgid_plural "File system is busy: %d open files"
 msgstr[0] "سامانهٔ پرونده مشغول است: %Id پرونده باز است"
 msgstr[1] "سامانهٔ پرونده مشغول است: %Id پرونده بازند"
 
-#: daemon/gvfsbackendcdda.c:607
+#: daemon/gvfsbackendcdda.c:623
 #, c-format
 msgid "No such file %s on drive %s"
 msgstr "همچین پرونده‌ای %s روی گرداننده %s وجود ندارد"
 
 #. Translators: paranoia is the name of the cd audio reading library
-#: daemon/gvfsbackendcdda.c:716
+#: daemon/gvfsbackendcdda.c:737
 #, c-format
 msgid "Error from “paranoia” on drive %s"
 msgstr "خطا از paranoia روی گردانندهٔ %s"
 
-#: daemon/gvfsbackendcdda.c:779
+#: daemon/gvfsbackendcdda.c:800
 #, c-format
 msgid "Error seeking in stream on drive %s"
 msgstr "خطا هنگام جست‌وجو در جریان روی گرداننده %s"
 
-#: daemon/gvfsbackendcdda.c:901 daemon/gvfsbackendgphoto2.c:1556
+#: daemon/gvfsbackendcdda.c:922 daemon/gvfsbackendgphoto2.c:1557
 #, c-format
 msgid "No such file"
 msgstr "همچین پرونده‌ای وجود ندارد"
 
-#: daemon/gvfsbackendcdda.c:915
+#: daemon/gvfsbackendcdda.c:936
 #, c-format
 msgid "The file does not exist or isn’t an audio track"
 msgstr "پرونده وجود نداشته یا قطعه‌ای صوتی نیست"
 
-#: daemon/gvfsbackendcdda.c:1021
+#: daemon/gvfsbackendcdda.c:1042
 msgid "Audio CD File System Service"
 msgstr "خدمت سامانهٔ پروندهٔ سی‌دی صوتی"
 
-#: daemon/gvfsbackendcomputer.c:198 daemon/gvfsbackendcomputer.c:771
+#: daemon/gvfsbackendcomputer.c:200 daemon/gvfsbackendcomputer.c:781
 msgid "Computer"
 msgstr "رایانه"
 
-#: daemon/gvfsbackendcomputer.c:532
+#: daemon/gvfsbackendcomputer.c:542
 msgid "File System"
 msgstr "سامانه پرونده‌ها"
 
-#: daemon/gvfsbackendcomputer.c:661
+#: daemon/gvfsbackendcomputer.c:671
 msgid "Can’t open mountable file"
 msgstr "نمی‌توان پروندهٔ قابل سوارکردن را گشود"
 
-#: daemon/gvfsbackendcomputer.c:858
+#: daemon/gvfsbackendcomputer.c:876
 #, c-format
 msgid "Internal error: %s"
 msgstr "خطا داخلی: %s"
 
-#: daemon/gvfsbackendcomputer.c:890 daemon/gvfsbackendcomputer.c:1008
+#: daemon/gvfsbackendcomputer.c:908 daemon/gvfsbackendcomputer.c:1026
 msgid "Can’t mount file"
 msgstr "نمی‌توان پرونده را سوار کرد"
 
-#: daemon/gvfsbackendcomputer.c:901
+#: daemon/gvfsbackendcomputer.c:919
 msgid "No medium in the drive"
 msgstr "هیچ واسطی در گرداننده نیست"
 
-#: daemon/gvfsbackendcomputer.c:1072
+#: daemon/gvfsbackendcomputer.c:1090
 msgid "Can’t unmount file"
 msgstr "نمی‌توان پرونده را پیاده کرد"
 
-#: daemon/gvfsbackendcomputer.c:1202
+#: daemon/gvfsbackendcomputer.c:1220
 msgid "Can’t eject file"
 msgstr "نمی‌توان پرونده را بیرون داد"
 
-#: daemon/gvfsbackendcomputer.c:1269 daemon/gvfsbackendcomputer.c:1276
+#: daemon/gvfsbackendcomputer.c:1287 daemon/gvfsbackendcomputer.c:1294
 msgid "Can’t start drive"
 msgstr "نمی‌توان گرداننده را آغاز کرد"
 
-#: daemon/gvfsbackendcomputer.c:1342 daemon/gvfsbackendcomputer.c:1349
+#: daemon/gvfsbackendcomputer.c:1360 daemon/gvfsbackendcomputer.c:1367
 msgid "Can’t stop drive"
 msgstr "نمی‌توان گرداننده را متوقّف کرد"
 
-#: daemon/gvfsbackendcomputer.c:1406 daemon/gvfsbackendcomputer.c:1413
+#: daemon/gvfsbackendcomputer.c:1424 daemon/gvfsbackendcomputer.c:1431
 msgid "Can’t poll file"
 msgstr "نتوانست پرونده را بگیرد"
 
@@ -1093,38 +1067,38 @@ msgstr "نتوانست پرونده را بگیرد"
 msgid "%s on %s%s"
 msgstr "%s روی %s%s"
 
-#: daemon/gvfsbackenddav.c:766 daemon/gvfsbackenddav.c:1536
-#: daemon/gvfsbackenddav.c:2145 daemon/gvfsbackenddav.c:2309
+#: daemon/gvfsbackenddav.c:598 daemon/gvfsbackenddav.c:845
+msgid "Unexpected reply from server"
+msgstr "پاسخ غیرمنتظره توسط کارساز"
+
+#: daemon/gvfsbackenddav.c:813 daemon/gvfsbackenddav.c:1583
+#: daemon/gvfsbackenddav.c:2192 daemon/gvfsbackenddav.c:2357
 #: daemon/gvfsbackendhttp.c:268 daemon/gvfshttpinputstream.c:273
 #, c-format
 msgid "HTTP Error: %s"
 msgstr "خطای اچ‌تی‌تی‌پی: %s"
 
-#: daemon/gvfsbackenddav.c:781
+#: daemon/gvfsbackenddav.c:828
 msgid "Could not parse response"
 msgstr "نمی‌توان پاسخ را تجزیه کرد"
 
-#: daemon/gvfsbackenddav.c:790
+#: daemon/gvfsbackenddav.c:837
 msgid "Empty response"
 msgstr "پاسخ خالی"
 
-#: daemon/gvfsbackenddav.c:798
-msgid "Unexpected reply from server"
-msgstr "پاسخ غیرمنتظره توسط کارساز"
-
-#: daemon/gvfsbackenddav.c:1554 daemon/gvfsbackenddav.c:2511
-#: daemon/gvfsbackenddav.c:2606 daemon/gvfsbackenddav.c:2790
+#: daemon/gvfsbackenddav.c:1601 daemon/gvfsbackenddav.c:2558
+#: daemon/gvfsbackenddav.c:2653 daemon/gvfsbackenddav.c:2837
 #, c-format
 msgid "Response invalid"
 msgstr "پاسخ نامعتبر"
 
-#: daemon/gvfsbackenddav.c:1775
+#: daemon/gvfsbackenddav.c:1822
 msgid "WebDAV share"
 msgstr "اشتراک WebDAV"
 
 #. Translators: %s is the name of the WebDAV share
 #. Translators: %s is a server name
-#: daemon/gvfsbackenddav.c:1778 daemon/gvfsbackendsmbbrowse.c:335
+#: daemon/gvfsbackenddav.c:1825 daemon/gvfsbackendsmbbrowse.c:354
 #, c-format
 msgid ""
 "Authentication Required\n"
@@ -1133,7 +1107,7 @@ msgstr ""
 "نیاز به تأیید هویت\n"
 "گذرواژهٔ «%s» را وارد کنید:"
 
-#: daemon/gvfsbackenddav.c:1781
+#: daemon/gvfsbackenddav.c:1828
 msgid ""
 "Authentication Required\n"
 "Enter proxy password:"
@@ -1141,58 +1115,84 @@ msgstr ""
 "نیاز به تأیید هویت\n"
 "گذرواژهٔ پیشکار را وارد کنید:"
 
-#: daemon/gvfsbackenddav.c:2153
+#: daemon/gvfsbackenddav.c:2200
 msgid "Could not find an enclosing directory"
 msgstr "نتوانست شاخه‌ای داخلی را بیابد"
 
-#: daemon/gvfsbackenddav.c:2297
+#: daemon/gvfsbackenddav.c:2345
 msgid "Not a WebDAV enabled share"
 msgstr "یک اشتراک WebDAV فعال شده نیست"
 
-#: daemon/gvfsbackenddav.c:2537 daemon/gvfsbackenddav.c:2650
-#: daemon/gvfsbackenddav.c:2737 daemon/gvfsbackenddav.c:2824
+#: daemon/gvfsbackenddav.c:2584 daemon/gvfsbackenddav.c:2697
+#: daemon/gvfsbackenddav.c:2784 daemon/gvfsbackenddav.c:2871
 msgid "Could not create request"
 msgstr "نمی‌توان درخواست را ساخت"
 
-#: daemon/gvfsbackenddav.c:3010 daemon/gvfsbackendftp.c:1102
-#: daemon/gvfsbackendgoogle.c:3944 daemon/gvfsbackendnfs.c:948
-#: daemon/gvfsbackendnfs.c:971 daemon/gvfsbackendnfs.c:997
-#: daemon/gvfsbackendnfs.c:1397 daemon/gvfsbackendsmb.c:1126
-#: daemon/gvfsbackendsmb.c:2138
+#: daemon/gvfsbackenddav.c:3057 daemon/gvfsbackendftp.c:1135
+#: daemon/gvfsbackendgoogle.c:3944 daemon/gvfsbackendnfs.c:1069
+#: daemon/gvfsbackendnfs.c:1092 daemon/gvfsbackendnfs.c:1118
+#: daemon/gvfsbackendnfs.c:1519 daemon/gvfsbackendsmb.c:1180
+#: daemon/gvfsbackendsmb.c:2226
 msgid "Backup file creation failed"
 msgstr "ایجاد پروندهٔ پشتیبان شکست خورد"
 
-#: daemon/gvfsbackenddav.c:3566
+#: daemon/gvfsbackenddav.c:3277 daemon/gvfsbackendftp.c:857
+#: daemon/gvfsbackendgoogle.c:1097 daemon/gvfsbackendgphoto2.c:939
+#: daemon/gvfsbackendgphoto2.c:1870 daemon/gvfsbackendgphoto2.c:2589
+#: daemon/gvfsbackendonedrive.c:612 daemon/gvfsbackendrecent.c:90
+#: daemon/gvfsbackendrecent.c:273 daemon/gvfsbackendsftp.c:2257
+#: daemon/gvfsbackendsftp.c:3428 daemon/gvfsbackendsftp.c:3441
+#: daemon/gvfsbackendsftp.c:3461 daemon/gvfsbackendtrash.c:344
+#, c-format
+msgid "No such file or directory"
+msgstr "هیچ پرونده یا شاخه‌ای به این نام وجود ندارد"
+
+#: daemon/gvfsbackenddav.c:3622
 msgid "Can’t move over directory"
 msgstr "نمی‌توان روی شاخه جابه‌جا کرد"
 
-#: daemon/gvfsbackenddnssd.c:521 daemon/gvfsbackendnetwork.c:545
+#: daemon/gvfsbackenddav.c:3656 daemon/gvfsbackendsftp.c:2251
+#: daemon/gvfsbackendsftp.c:5233
+msgid "Target file exists"
+msgstr "پرونده مقصد وجود دارد"
+
+#: daemon/gvfsbackenddnssd.c:522 daemon/gvfsbackendnetwork.c:553
 msgid "Local Network"
 msgstr "شبکهٔ محلی"
 
-#: daemon/gvfsbackenddnssd.c:776 daemon/gvfsbackendnetwork.c:1060
+#: daemon/gvfsbackenddnssd.c:777 daemon/gvfsbackendnetwork.c:1069
 msgid "Can’t monitor file or directory."
 msgstr "نمی‌توان پرونده یا شاخه را پایید."
 
 #. TODO: Names, etc
-#: daemon/gvfsbackenddnssd.c:794
+#: daemon/gvfsbackenddnssd.c:795
 msgid "Dns-SD"
 msgstr "Dns-SD"
 
-#: daemon/gvfsbackenddnssd.c:795 daemon/gvfsbackendnetwork.c:990
-#: daemon/gvfsbackendnetwork.c:1150 daemon/gvfsbackendnetwork.c:1151
+#: daemon/gvfsbackenddnssd.c:796 daemon/gvfsbackendnetwork.c:998
+#: daemon/gvfsbackendnetwork.c:1168 daemon/gvfsbackendnetwork.c:1169
 msgid "Network"
 msgstr "شبکه"
 
-#: daemon/gvfsbackendftp.c:560 daemon/gvfsbackendsftp.c:1191
-#: daemon/gvfsbackendsftp.c:1295 daemon/gvfsbackendsmbbrowse.c:848
-#: daemon/gvfsbackendsmb.c:550
+#: daemon/gvfsbackendftp.c:561 daemon/gvfsbackendsftp.c:1221
+#: daemon/gvfsbackendsftp.c:1325 daemon/gvfsbackendsmbbrowse.c:850
+#: daemon/gvfsbackendsmb.c:598
 msgid "Password dialog cancelled"
 msgstr "محاورهٔ درخواست گذرواژه لغو شد"
 
-#: daemon/gvfsbackendftp.c:786
+#: daemon/gvfsbackendftp.c:791
 msgid "Insufficient permissions"
 msgstr "مجوزهای ناکافی"
+
+#: daemon/gvfsbackendftp.c:1334 daemon/gvfsbackendsftp.c:5538
+#: daemon/gvfsbackendsmb.c:1824
+msgid "Invalid attribute type (uint64 expected)"
+msgstr "نوع مشخصه نامعتبر بود (uint64 مورد انتظار بود)"
+
+#: daemon/gvfsbackendgoogle.c:1760 daemon/gvfsbackendgoogle.c:2103
+#: daemon/gvfsbackendgoogle.c:3149
+msgid "Can’t copy file over directory"
+msgstr "نمی‌توان پرونده را روی شاخه رونوشت کرد"
 
 #: daemon/gvfsbackendgoogle.c:2217
 msgid "Can’t move file over directory"
@@ -1203,7 +1203,7 @@ msgid "Error moving file/folder"
 msgstr "خطای جابه‌جایی پرونده/شاخه"
 
 #. Translators: This is the "Shared with me" folder on https://drive.google.com.
-#: daemon/gvfsbackendgoogle.c:2971 daemon/gvfsbackendonedrive.c:1188
+#: daemon/gvfsbackendgoogle.c:2971 daemon/gvfsbackendonedrive.c:1264
 msgid "Shared with me"
 msgstr "هم‌رسانده با من"
 
@@ -1213,227 +1213,201 @@ msgid "Shared drives"
 msgstr "گرداننده‌های هم‌رسانده"
 
 #: daemon/gvfsbackendgoogle.c:3021 daemon/gvfsbackendgoogle.c:3599
-#: daemon/gvfsbackendgphoto2.c:1589 daemon/gvfsbackendonedrive.c:1222
+#: daemon/gvfsbackendgphoto2.c:1590 daemon/gvfsbackendonedrive.c:1300
 msgid "Error getting data from file"
 msgstr "خطا هنگام گرفتن داده‌ها از پرونده"
 
 #: daemon/gvfsbackendgoogle.c:3158 daemon/gvfsbackendgoogle.c:3984
-#: daemon/gvfsbackendnfs.c:1169
+#: daemon/gvfsbackendnfs.c:1298
 msgid "Target file is not a regular file"
 msgstr "پروندهٔ هدف، پرونده‌ای عادی نیست"
-
-#: daemon/gvfsbackendgoogle.c:3584 daemon/gvfsbackendsftp.c:2390
-#: daemon/gvfsbackendsftp.c:2795 daemon/gvfsbackendsftp.c:2858
-#: daemon/gvfsbackendsftp.c:2869 daemon/gvfsbackendsftp.c:2927
-#: daemon/gvfsbackendsftp.c:3020 daemon/gvfsbackendsftp.c:3072
-#: daemon/gvfsbackendsftp.c:3127 daemon/gvfsbackendsftp.c:3206
-#: daemon/gvfsbackendsftp.c:3323 daemon/gvfsbackendsftp.c:3456
-#: daemon/gvfsbackendsftp.c:3540 daemon/gvfsbackendsftp.c:3616
-#: daemon/gvfsbackendsftp.c:3628 daemon/gvfsbackendsftp.c:3698
-#: daemon/gvfsbackendsftp.c:3768 daemon/gvfsbackendsftp.c:3826
-#: daemon/gvfsbackendsftp.c:3846 daemon/gvfsbackendsftp.c:4038
-#: daemon/gvfsbackendsftp.c:4072 daemon/gvfsbackendsftp.c:4130
-#: daemon/gvfsbackendsftp.c:4192 daemon/gvfsbackendsftp.c:4263
-#: daemon/gvfsbackendsftp.c:4538 daemon/gvfsbackendsftp.c:4609
-#: daemon/gvfsbackendsftp.c:4744 daemon/gvfsbackendsftp.c:4857
-#: daemon/gvfsbackendsftp.c:4919 daemon/gvfsbackendsftp.c:4956
-#: daemon/gvfsbackendsftp.c:4984 daemon/gvfsbackendsftp.c:5098
-#: daemon/gvfsbackendsftp.c:5154 daemon/gvfsbackendsftp.c:5195
-#: daemon/gvfsbackendsftp.c:5231 daemon/gvfsbackendsftp.c:5267
-#: daemon/gvfsbackendsftp.c:5282 daemon/gvfsbackendsftp.c:5297
-#: daemon/gvfsbackendsftp.c:5392 daemon/gvfsbackendsftp.c:5460
-#: daemon/gvfsbackendsftp.c:5667 daemon/gvfsbackendsftp.c:5704
-#: daemon/gvfsbackendsftp.c:5822 daemon/gvfsbackendsftp.c:5908
-#: daemon/gvfsbackendsftp.c:5992 daemon/gvfsbackendsftp.c:6035
-#: daemon/gvfsbackendsftp.c:6039 daemon/gvfsbackendsftp.c:6156
-#: daemon/gvfsbackendsftp.c:6160 daemon/gvfsbackendsftp.c:6411
-#: daemon/gvfsbackendsftp.c:6634 daemon/gvfsbackendsftp.c:6651
-#: daemon/gvfsbackendsftp.c:6789 daemon/gvfsbackendsftp.c:6817
-msgid "Invalid reply received"
-msgstr "بازخورد نامعتبر دریافت شد"
 
 #: daemon/gvfsbackendgoogle.c:3590
 msgid "File is not a regular file"
 msgstr "پرونده، پرونده‌ای عادی نیست"
 
-#: daemon/gvfsbackendgoogle.c:3976 daemon/gvfsbackendnfs.c:1159
-#: daemon/gvfsbackendonedrive.c:1808
+#: daemon/gvfsbackendgoogle.c:3976 daemon/gvfsbackendmtp.c:2759
+#: daemon/gvfsbackendmtp.c:2873 daemon/gvfsbackendnfs.c:802
+#: daemon/gvfsbackendnfs.c:1288 daemon/gvfsbackendonedrive.c:1930
 msgid "Target file is a directory"
-msgstr "پرونده هدف، یک شاخه است"
+msgstr "پرونده هدف شاخه است"
 
-#: daemon/gvfsbackendgoogle.c:4169 daemon/gvfsbackendgphoto2.c:3050
+#: daemon/gvfsbackendgoogle.c:4169 daemon/gvfsbackendgphoto2.c:2870
+#: daemon/gvfsbackendgphoto2.c:2961 daemon/gvfsbackendgphoto2.c:3075
 msgid "Error writing file"
 msgstr "خطا در نوشتن پرونده%s"
 
 #. Translator: %s represents a more specific error message and %d the specific error code
-#: daemon/gvfsbackendgphoto2.c:479
+#: daemon/gvfsbackendgphoto2.c:480
 #, c-format
 msgid "%s: %d: Directory or file exists"
 msgstr "%s: %Id: شاخه یا پرونده از قبل وجود دارد"
 
 #. Translator: %s represents a more specific error message and %d the specific error code
-#: daemon/gvfsbackendgphoto2.c:486
+#: daemon/gvfsbackendgphoto2.c:487
 #, c-format
 msgid "%s: %d: No such file or directory"
 msgstr "%s: %Id: همچین پرونده یا شاخه‌ای وجود ندارد"
 
 #. Translator: %s represents a more specific error message and %d the specific error code
-#: daemon/gvfsbackendgphoto2.c:492
+#: daemon/gvfsbackendgphoto2.c:493
 #, c-format
 msgid "%s: %d: Invalid filename"
 msgstr "%s: %Id: نام‌پرونده نامعتبر"
 
 #. Translator: %s represents a more specific error message and %d the specific error code
-#: daemon/gvfsbackendgphoto2.c:498
+#: daemon/gvfsbackendgphoto2.c:499
 #, c-format
 msgid "%s: %d: Not Supported"
 msgstr "%s: %Id: پشتیبانی نمی‌شود"
 
 #. Translator: %s represents the device, e.g. usb:001,042
-#: daemon/gvfsbackendgphoto2.c:687
+#: daemon/gvfsbackendgphoto2.c:688
 #, c-format
 msgid "Digital Camera (%s)"
 msgstr "دوربین دیجیتالی (%s)"
 
-#: daemon/gvfsbackendgphoto2.c:1256 daemon/gvfsbackendmtp.c:888
+#: daemon/gvfsbackendgphoto2.c:1257 daemon/gvfsbackendmtp.c:927
 msgid "Couldn’t find matching udev device."
 msgstr "نتوانست افزارهٔ udev مطابقی بیابد."
 
-#: daemon/gvfsbackendgphoto2.c:1319
+#: daemon/gvfsbackendgphoto2.c:1320
 msgid "Cannot create gphoto2 context"
 msgstr "ایجاد مفاد gphoto2 امکان‌پذیر نیست"
 
-#: daemon/gvfsbackendgphoto2.c:1328
+#: daemon/gvfsbackendgphoto2.c:1329
 msgid "Error creating camera"
 msgstr "خطا هنگام ساخت دوربین"
 
-#: daemon/gvfsbackendgphoto2.c:1340 daemon/gvfsbackendgphoto2.c:1349
+#: daemon/gvfsbackendgphoto2.c:1341 daemon/gvfsbackendgphoto2.c:1350
 msgid "Error loading device information"
 msgstr "خطا هنگام بارگیری اطلاعات افزاره"
 
-#: daemon/gvfsbackendgphoto2.c:1360
+#: daemon/gvfsbackendgphoto2.c:1361
 msgid "Error looking up device information"
 msgstr "خطا هنگام بررسی اطلاعات افزاره"
 
-#: daemon/gvfsbackendgphoto2.c:1369
+#: daemon/gvfsbackendgphoto2.c:1370
 msgid "Error getting device information"
 msgstr "خطا هنگام گرفتن اطلاعات افزاره"
 
-#: daemon/gvfsbackendgphoto2.c:1383
+#: daemon/gvfsbackendgphoto2.c:1384
 msgid "Error setting up camera communications port"
 msgstr "خطا هنگام برپاسازی درگاه ارتباطی دوربین"
 
-#: daemon/gvfsbackendgphoto2.c:1393
+#: daemon/gvfsbackendgphoto2.c:1394
 msgid "Error initializing camera"
 msgstr "خطا هنگام مقداردهی اولیه دوربین"
 
 #. Translator: %s represents the device, e.g. usb:001,042. 'gphoto2' is the name of the
 #. backend and shouldn't be translated.
-#: daemon/gvfsbackendgphoto2.c:1404
+#: daemon/gvfsbackendgphoto2.c:1405
 #, c-format
 msgid "gphoto2 mount on %s"
 msgstr "سوارکردن gphoto2 روی %s"
 
-#: daemon/gvfsbackendgphoto2.c:1502
+#: daemon/gvfsbackendgphoto2.c:1503
 msgid "No camera specified"
 msgstr "هیچ دوربینی مشخص نشده است"
 
-#: daemon/gvfsbackendgphoto2.c:1564 daemon/gvfsbackendgphoto2.c:3299
+#: daemon/gvfsbackendgphoto2.c:1565 daemon/gvfsbackendgphoto2.c:3324
 msgid "Error creating file object"
 msgstr "خطا هنگام ساخت شی پرونده"
 
-#: daemon/gvfsbackendgphoto2.c:1579 daemon/gvfsbackendgphoto2.c:3330
+#: daemon/gvfsbackendgphoto2.c:1580 daemon/gvfsbackendgphoto2.c:3355
 msgid "Error getting file"
 msgstr "خطا درهنگام گرفتن پرونده"
 
-#: daemon/gvfsbackendgphoto2.c:1647 daemon/gvfsbackendmtp.c:2465
+#: daemon/gvfsbackendgphoto2.c:1648 daemon/gvfsbackendmtp.c:2523
 #, c-format
 msgid "Malformed icon identifier “%s”"
 msgstr "شناساگر نقشک ناقبدریخت «%s»"
 
-#: daemon/gvfsbackendgphoto2.c:1723 daemon/gvfsbackendgphoto2.c:2913
+#: daemon/gvfsbackendgphoto2.c:1724 daemon/gvfsbackendgphoto2.c:2926
 #, c-format
 msgid "Error seeking in stream on camera %s"
 msgstr "خطا هنگام جست‌وجو در حریان روی دوربین %s"
 
-#: daemon/gvfsbackendgphoto2.c:1863 daemon/gvfsbackendsftp.c:3383
-#: daemon/gvfsbackendsmbbrowse.c:1271
+#: daemon/gvfsbackendgphoto2.c:1864 daemon/gvfsbackendsftp.c:3431
+#: daemon/gvfsbackendsmbbrowse.c:1273
 msgid "Not a directory"
 msgstr "شاخه نیست"
 
-#: daemon/gvfsbackendgphoto2.c:1896
+#: daemon/gvfsbackendgphoto2.c:1897
 msgid "Failed to get folder list"
 msgstr "خطا هنگام گرفتن فهرست پوشه"
 
-#: daemon/gvfsbackendgphoto2.c:1961
+#: daemon/gvfsbackendgphoto2.c:1962
 msgid "Failed to get file list"
 msgstr "خطا هنگام گرفتن فهرست پرونده"
 
-#: daemon/gvfsbackendgphoto2.c:2250
+#: daemon/gvfsbackendgphoto2.c:2251
 msgid "Error creating directory"
 msgstr "خطا هنگام ساخت شاخه"
 
-#: daemon/gvfsbackendgphoto2.c:2463
+#: daemon/gvfsbackendgphoto2.c:2464
 msgid "Name already exists"
 msgstr "اين نام وجود دارد"
 
-#: daemon/gvfsbackendgphoto2.c:2474 daemon/gvfsbackendgphoto2.c:3142
+#: daemon/gvfsbackendgphoto2.c:2475 daemon/gvfsbackendgphoto2.c:3167
 msgid "New name too long"
 msgstr "نام خیلی بلند است"
 
-#: daemon/gvfsbackendgphoto2.c:2484 daemon/gvfsbackendgphoto2.c:3153
+#: daemon/gvfsbackendgphoto2.c:2485 daemon/gvfsbackendgphoto2.c:3178
 msgid "Error renaming directory"
 msgstr "خطا هنگام تغییرنام شاخه"
 
-#: daemon/gvfsbackendgphoto2.c:2497 daemon/gvfsbackendgphoto2.c:3166
+#: daemon/gvfsbackendgphoto2.c:2498 daemon/gvfsbackendgphoto2.c:3191
 msgid "Error renaming file"
 msgstr "خطا هنگام تغییر نام پرونده"
 
-#: daemon/gvfsbackendgphoto2.c:2561
+#: daemon/gvfsbackendgphoto2.c:2562
 #, c-format
 msgid "Directory “%s” is not empty"
 msgstr "شاخهٔ «%s» خالی نیست"
 
-#: daemon/gvfsbackendgphoto2.c:2572
+#: daemon/gvfsbackendgphoto2.c:2573
 msgid "Error deleting directory"
 msgstr "خطا هنگام حذف شاخه"
 
-#: daemon/gvfsbackendgphoto2.c:2598 daemon/gvfsbackendgphoto2.c:3351
+#: daemon/gvfsbackendgphoto2.c:2599 daemon/gvfsbackendgphoto2.c:3376
 msgid "Error deleting file"
 msgstr "خطا هنگام حذف کردن پرونده"
 
-#: daemon/gvfsbackendgphoto2.c:2651
+#: daemon/gvfsbackendgphoto2.c:2652
 msgid "Can’t write to directory"
 msgstr "نمی‌توان روی شاخه نوشت"
 
-#: daemon/gvfsbackendgphoto2.c:2698
+#: daemon/gvfsbackendgphoto2.c:2663
+msgid "File exists"
+msgstr "پرونده وجود دارد"
+
+#: daemon/gvfsbackendgphoto2.c:2699
 msgid "Cannot allocate new file to append to"
 msgstr "نمی‌توان پرونده‌ای جدید برای افزودن تخصیص داد"
 
-#: daemon/gvfsbackendgphoto2.c:2713
+#: daemon/gvfsbackendgphoto2.c:2714
 msgid "Cannot read file to append to"
 msgstr "نمی‌توان پرونده را خواند تا به آن اضافه کرد"
 
-#: daemon/gvfsbackendgphoto2.c:2724
+#: daemon/gvfsbackendgphoto2.c:2725
 msgid "Cannot get data of file to append to"
 msgstr "نمی‌توان اطلاعات پرونده را برای الحاق دریافت کرد"
 
-#: daemon/gvfsbackendgphoto2.c:3098
+#: daemon/gvfsbackendgphoto2.c:3123
 msgid "Not supported (not same directory)"
 msgstr "پشتیبانی نمی‌شود (شاخه غیرهمانند)"
 
-#: daemon/gvfsbackendgphoto2.c:3110
-msgid ""
-"Not supported (the source is a directory, the destination is a directory too)"
+#: daemon/gvfsbackendgphoto2.c:3135
+msgid "Not supported (the source is a directory, the destination is a directory too)"
 msgstr "پشتیبانی نشده (مبدأ شاخه است. مقصد هم شاخه است)"
 
-#: daemon/gvfsbackendgphoto2.c:3118
+#: daemon/gvfsbackendgphoto2.c:3143
 msgid ""
-"Not supported (the source is a directory, but the destination is an existing "
-"file)"
+"Not supported (the source is a directory, but the destination is an existing file)"
 msgstr "پشتیبانی نشده (مبدأ شاخه است، ولی مقصد پرونده‌ای موجود است)"
 
-#: daemon/gvfsbackendgphoto2.c:3130
+#: daemon/gvfsbackendgphoto2.c:3155
 msgid "Not supported (the source is a file, but the destination is a directory)"
 msgstr "پشتیبانی نشده (مبدأ پرونده است، ولی مقصد شاخه است)"
 
@@ -1442,88 +1416,91 @@ msgstr "پشتیبانی نشده (مبدأ پرونده است، ولی مقص�
 msgid "HTTP Client Error: %s"
 msgstr "خطا در کارگیر اچ‌تی‌تی‌پی: %s"
 
-#: daemon/gvfsbackendlocaltest.c:861
+#: daemon/gvfsbackendlocaltest.c:866
 msgid "Directory notification not supported"
 msgstr "اعلان شاخه پشتیبانی نمی‌شود"
 
 #. Translators: This is shown as the name for MTP devices
 #. *              without StorageDescription.
 #. *              The %X is the formatted storage ID.
-#: daemon/gvfsbackendmtp.c:194
+#: daemon/gvfsbackendmtp.c:209
 #, c-format
 msgid "Storage (%X)"
 msgstr "ذخیره (%X)"
 
-#: daemon/gvfsbackendmtp.c:592
+#: daemon/gvfsbackendmtp.c:608
 msgid "Unknown error."
 msgstr "خطای ناشناخته."
 
-#: daemon/gvfsbackendmtp.c:598
+#: daemon/gvfsbackendmtp.c:614
 #, c-format
 msgid "libmtp error: %s"
 msgstr "خطای libmtp: %s"
 
-#: daemon/gvfsbackendmtp.c:909
+#: daemon/gvfsbackendmtp.c:638
+msgid "File name too long"
+msgstr "نام پرونده بیش از حد طولانی"
+
+#: daemon/gvfsbackendmtp.c:948
 msgid "No device specified"
 msgstr "هیچ افزارهٔ مشخص نشده است"
 
-#: daemon/gvfsbackendmtp.c:1055
+#: daemon/gvfsbackendmtp.c:1094
 msgid "No MTP devices found"
 msgstr "هیچ افزارهٔ MTPای پیدا نشد"
 
-#: daemon/gvfsbackendmtp.c:1060
+#: daemon/gvfsbackendmtp.c:1099
 msgid "Unable to connect to MTP device"
 msgstr "ناتوان در وصل شدن به افزارهٔ MTP"
 
-#: daemon/gvfsbackendmtp.c:1065
+#: daemon/gvfsbackendmtp.c:1104
 msgid "Unable to allocate memory while detecting MTP devices"
 msgstr "ناتوان در تخصیص حافظه هنگام تشخیص دادن افزاره‌های MTP"
 
-#: daemon/gvfsbackendmtp.c:1071
+#: daemon/gvfsbackendmtp.c:1110
 msgid "Generic libmtp error"
 msgstr "خطای عمومی libmtp"
 
-#: daemon/gvfsbackendmtp.c:1084
+#: daemon/gvfsbackendmtp.c:1123
 #, c-format
 msgid "Unable to open MTP device “%03u,%03u”"
 msgstr "ناتوان در گشودن افزارهٔ MTP «%I03u,%I03u»"
 
-#: daemon/gvfsbackendmtp.c:1101
+#: daemon/gvfsbackendmtp.c:1140
 msgid "Device not found"
 msgstr "افزاره پیدا نشد"
 
-#: daemon/gvfsbackendmtp.c:1408 daemon/gvfsbackendmtp.c:1557
-#: daemon/gvfsbackendmtp.c:1609 daemon/gvfsbackendwsdd.c:262
-#: daemon/gvfsbackendwsdd.c:320
+#: daemon/gvfsbackendmtp.c:1458 daemon/gvfsbackendmtp.c:1607
+#: daemon/gvfsbackendmtp.c:1659 daemon/gvfsbackendwsdd.c:263
+#: daemon/gvfsbackendwsdd.c:321
 msgid "File not found"
 msgstr "پرونده پیدا نشد"
 
-#: daemon/gvfsbackendmtp.c:1679
+#: daemon/gvfsbackendmtp.c:1729
 msgid "Target is a directory"
-msgstr "هدف یک شاخه است"
+msgstr "هدف شاخه است"
 
-#: daemon/gvfsbackendmtp.c:1684
+#: daemon/gvfsbackendmtp.c:1734
 msgid "Can’t merge directories"
 msgstr "نمی‌توان شاخه‌ها را ادغام کرد"
 
-#: daemon/gvfsbackendmtp.c:1730
+#: daemon/gvfsbackendmtp.c:1780
 msgid "Cannot make directory in this location"
 msgstr "نمی‌توان در این مکان،‌شاخه ساخت"
 
-#: daemon/gvfsbackendmtp.c:1807 daemon/gvfsbackendmtp.c:2230
-#: daemon/gvfsbackendmtp.c:2293 daemon/gvfsbackendmtp.c:2360
-#: daemon/gvfsbackendmtp.c:2722 daemon/gvfsbackendmtp.c:2788
-#: daemon/gvfsbackendmtp.c:3001 daemon/gvfsbackendmtp.c:3144
-#: daemon/gvfsbackendsmbbrowse.c:1016
+#: daemon/gvfsbackendmtp.c:1860 daemon/gvfsbackendmtp.c:2286
+#: daemon/gvfsbackendmtp.c:2352 daemon/gvfsbackendmtp.c:2418
+#: daemon/gvfsbackendmtp.c:2856 daemon/gvfsbackendmtp.c:3124
+#: daemon/gvfsbackendmtp.c:3291 daemon/gvfsbackendsmbbrowse.c:1018
 msgid "Not a regular file"
 msgstr "یک پروندهٔ متعارف نیست"
 
-#: daemon/gvfsbackendmtp.c:2102 daemon/gvfsbackendmtp.c:2634
-#: daemon/gvfsbackendmtp.c:2985 daemon/gvfsbackendmtp.c:3128
+#: daemon/gvfsbackendmtp.c:2155 daemon/gvfsbackendmtp.c:2704
+#: daemon/gvfsbackendmtp.c:3105 daemon/gvfsbackendmtp.c:3275
 msgid "Cannot write to this location"
 msgstr "نمی‌توان روی این مکان نوشت"
 
-#: daemon/gvfsbackendmtp.c:2447
+#: daemon/gvfsbackendmtp.c:2505
 #, c-format
 msgid "No thumbnail for entity “%s”"
 msgstr "هیچ بندانگشتی‌ای برای موجودیت «%s» وجود ندارد"
@@ -1536,17 +1513,17 @@ msgstr "هم‌رسانی پرونده"
 msgid "Remote Login"
 msgstr "ورود دوردست"
 
-#: daemon/gvfsbackendnetwork.c:499 daemon/gvfsbackendsmbbrowse.c:738
+#: daemon/gvfsbackendnetwork.c:507 daemon/gvfsbackendsmbbrowse.c:721
 msgid "Windows Network"
 msgstr "شبکه ویندوز"
 
-#: daemon/gvfsbackendnetwork.c:625
+#: daemon/gvfsbackendnetwork.c:633
 msgid "WSDD Network"
 msgstr "شبکهٔ WSDD"
 
 #. Translators: this is the friendly name of the 'network://' backend that
 #. * shows computers in your local network.
-#: daemon/gvfsbackendnetwork.c:1245
+#: daemon/gvfsbackendnetwork.c:1263
 msgid "Network Location Monitor"
 msgstr "پایشگر مکان شبکه"
 
@@ -1556,89 +1533,88 @@ msgstr "نقطهٔ اتّصال وجود ندارد"
 
 #: daemon/gvfsbackendnfs.c:273
 msgid ""
-"Permission denied: Perhaps this host is disallowed or a privileged port is "
-"needed"
+"Permission denied: Perhaps this host is disallowed or a privileged port is needed"
 msgstr "اجازه رد شد: شاید این میزبان مجاز نبوده یا نیاز به درگاهی ممتاز است"
 
-#: daemon/gvfsbackendnfs.c:1055 daemon/gvfsbackendnfs.c:1078
-#: daemon/gvfsbackendnfs.c:1126 daemon/gvfsbackendsftp.c:3893
-#: daemon/gvfsbackendsftp.c:6063
+#: daemon/gvfsbackendnfs.c:1184 daemon/gvfsbackendnfs.c:1207
+#: daemon/gvfsbackendnfs.c:1255 daemon/gvfsbackendsftp.c:3928
+#: daemon/gvfsbackendsftp.c:6098
 msgid "Unable to create temporary file"
 msgstr "نمی‌توان پروندهٔ موقت را ایجاد کرد"
 
-#: daemon/gvfsbackendnfs.c:2387
+#: daemon/gvfsbackendnfs.c:2509
 msgid "Invalid attribute type"
 msgstr "گونهٔ مشخّصهٔ نامعتبر"
 
-#: daemon/gvfsbackendonedrive.c:1180
+#: daemon/gvfsbackendonedrive.c:1256
 msgid "My Files"
 msgstr "پرونده‌هایم"
 
-#: daemon/gvfsbackendrecent.c:270
+#: daemon/gvfsbackendrecent.c:250
 msgid "The recent folder may not be deleted"
 msgstr "ممکن است شاخهٔ خیر حذف نشده باشد"
 
 #. Translators: this is the display name of the backend
 #. translators: This is the name of the backend
-#: daemon/gvfsbackendrecent.c:693 daemon/gvfsbackendrecent.c:814
+#: daemon/gvfsbackendrecent.c:684 daemon/gvfsbackendrecent.c:789
 msgid "Recent"
 msgstr "اخیر"
 
-#: daemon/gvfsbackendsftp.c:337 daemon/gvfsbackendsftp.c:720
+#: daemon/gvfsbackendsftp.c:344 daemon/gvfsbackendsftp.c:736
 msgid "Connection failed"
 msgstr "اتصال شکست خورد"
 
-#: daemon/gvfsbackendsftp.c:353
+#: daemon/gvfsbackendsftp.c:360
 msgid "Hostname not known"
 msgstr "نام میزبان شناخته شده نیست"
 
-#: daemon/gvfsbackendsftp.c:360
+#: daemon/gvfsbackendsftp.c:367
 msgid "No route to host"
 msgstr "هیچ مسیری به میزبان نیست"
 
-#: daemon/gvfsbackendsftp.c:368
+#: daemon/gvfsbackendsftp.c:375
 msgid "Connection refused by server"
 msgstr "اتصال توسط کارساز رد شد"
 
-#: daemon/gvfsbackendsftp.c:375
+#: daemon/gvfsbackendsftp.c:382
 msgid "Host key verification failed"
 msgstr "تایید کلید میزبان شکست خورد"
 
-#: daemon/gvfsbackendsftp.c:382
+#: daemon/gvfsbackendsftp.c:389
 msgid "Too many authentication failures"
 msgstr "شکست‌های تأیید هویت بیش از حد"
 
-#: daemon/gvfsbackendsftp.c:564
+#: daemon/gvfsbackendsftp.c:580
 msgid "Unable to spawn SSH program"
 msgstr "ناتوان در زایش برنامهٔ SSH"
 
-#: daemon/gvfsbackendsftp.c:580
+#: daemon/gvfsbackendsftp.c:596
 #, c-format
 msgid "Unable to spawn SSH program: %s"
 msgstr "ناتوان در زایش برنامهٔ SSH: %s"
 
-#: daemon/gvfsbackendsftp.c:682 daemon/gvfsbackendsftp.c:1058
+#: daemon/gvfsbackendsftp.c:698 daemon/gvfsbackendsftp.c:1088
 msgid "Timed out when logging in"
 msgstr "زمان جهت ورود تمام شد"
 
-#: daemon/gvfsbackendsftp.c:934
+#: daemon/gvfsbackendsftp.c:963
 msgid "Log In Anyway"
 msgstr "در هر حال وارد شو"
 
-#: daemon/gvfsbackendsftp.c:934
+#: daemon/gvfsbackendsftp.c:963
 msgid "Cancel Login"
 msgstr "لغو ورود"
 
-#: daemon/gvfsbackendsftp.c:949
+#: daemon/gvfsbackendsftp.c:978
 msgid "Login dialog cancelled"
 msgstr "محاورهٔ بارگیری لغو شد"
 
-#: daemon/gvfsbackendsftp.c:968
+#: daemon/gvfsbackendsftp.c:997
 msgid "Can’t send host identity confirmation"
 msgstr "نمی‌توان تاییدیهٔ هویت میزبان را فرستاد"
 
 #. Translators: the first %s is the username, the second the host name
-#: daemon/gvfsbackendsftp.c:1164
+#: daemon/gvfsbackendsftp.c:1194
 #, c-format
 msgid ""
 "Authentication Required\n"
@@ -1648,7 +1624,7 @@ msgstr ""
 "عبارت عبور را برای کلید امن «%s» روی «%s» وارد کنید:"
 
 #. Translators: %s is the hostname
-#: daemon/gvfsbackendsftp.c:1171
+#: daemon/gvfsbackendsftp.c:1201
 #, c-format
 msgid ""
 "Authentication Required\n"
@@ -1657,42 +1633,41 @@ msgstr ""
 "نیاز به تأیید هویت\n"
 "عبارت عبور را برای کلید امن «%s» وارد کنید:"
 
-#: daemon/gvfsbackendsftp.c:1263 daemon/gvfsbackendsftp.c:1310
+#: daemon/gvfsbackendsftp.c:1293 daemon/gvfsbackendsftp.c:1340
 msgid "Can’t send password"
 msgstr "نمی‌توان گذرواژه را فرستاد"
 
 #. Translators: the first %s is the username, the second the host name
-#: daemon/gvfsbackendsftp.c:1278
+#: daemon/gvfsbackendsftp.c:1308
 #, c-format
 msgid "Enter verification code for %s on %s"
 msgstr "رمز تأیید %s روی %s را وارد کنید"
 
 #. Translators: %s is the hostname
-#: daemon/gvfsbackendsftp.c:1282
+#: daemon/gvfsbackendsftp.c:1312
 #, c-format
 msgid "Enter verification code for %s"
 msgstr "رمز تأیید %s را وارد کنید"
 
 #. Translators: the first %s is the hostname, the second the key fingerprint
-#: daemon/gvfsbackendsftp.c:1329
+#: daemon/gvfsbackendsftp.c:1359
 #, c-format
 msgid ""
 "Identity Verification Failed\n"
-"Verifying the identity of “%s” failed, this happens when you log in to a "
-"computer the first time.\n"
+"Verifying the identity of “%s” failed, this happens when you log in to a computer "
+"the first time.\n"
 "\n"
-"The identity sent by the remote computer is “%s”. If you want to be absolutely "
-"sure it is safe to continue, contact the system administrator."
+"The identity sent by the remote computer is “%s”. If you want to be absolutely sure "
+"it is safe to continue, contact the system administrator."
 msgstr ""
 "تأیید هویت شکست خورد\n"
-"تأیید هویت «%s» شکست خورد. این اتّفاق هنگام نخستین ورودتان به یک رایانه رخ "
-"می‌دهد.\n"
+"تأیید هویت «%s» شکست خورد. این اتّفاق هنگام نخستین ورودتان به رایانه رخ می‌دهد.\n"
 "\n"
-"هویت ارسالی از رایانهٔ دوردست «%s» است. اگر می‌خواهید از امن بودن ادامه به طور "
-"کامل مطمئن شوید، با مدیر سامانه تماس بگیرید."
+"هویت ارسالی از رایانهٔ دوردست «%s» است. اگر می‌خواهید از امن بودن ادامه به طور کامل "
+"مطمئن شوید، با مدیر سامانه تماس بگیرید."
 
 #. Translators: the first %s is the hostname, the second is an ip address
-#: daemon/gvfsbackendsftp.c:1358
+#: daemon/gvfsbackendsftp.c:1388
 #, c-format
 msgid ""
 "Identity Verification Failed\n"
@@ -1703,85 +1678,79 @@ msgstr ""
 "تأیید هویت شکست خورد\n"
 "کلید میزبان «%s» با کلید نشانی آی‌پی «%s» متفاوت است.\n"
 "\n"
-"اگر می‌خواهید از امن بودن ادامه به طور کامل مطمئن شوید، با مدیر سامانه تماس "
-"بگیرید."
+"اگر می‌خواهید از امن بودن ادامه به طور کامل مطمئن شوید، با مدیر سامانه تماس بگیرید."
 
-#: daemon/gvfsbackendsftp.c:1450
+#: daemon/gvfsbackendsftp.c:1480
 #, c-format
 msgid "The connection is closed (the underlying SSH process exited)"
 msgstr "اتّصال بسته شده (فرایند SSH زیرین، خارج شد)"
 
-#: daemon/gvfsbackendsftp.c:1451
+#: daemon/gvfsbackendsftp.c:1481
 #, c-format
 msgid "Internal error: Unknown Error"
 msgstr "خطای داخلی: خطای ناشناخته"
 
-#: daemon/gvfsbackendsftp.c:1970 daemon/gvfsbackendsftp.c:1997
+#: daemon/gvfsbackendsftp.c:2010 daemon/gvfsbackendsftp.c:2037
 msgid "Protocol error"
 msgstr "خطای قرارداد"
 
-#: daemon/gvfsbackendsftp.c:2112
+#: daemon/gvfsbackendsftp.c:2152
 msgid "Unable to find supported SSH command"
 msgstr "ناتوان در یافتن فرمان SSH پشتیبانی شده"
 
-#: daemon/gvfsbackendsftp.c:2219
+#: daemon/gvfsbackendsftp.c:2259
 msgid "Unknown reason"
 msgstr "دلیل ناشناخته"
 
-#: daemon/gvfsbackendsftp.c:2652 daemon/gvfsbackendsmb.c:1396
+#: daemon/gvfsbackendsftp.c:2692 daemon/gvfsbackendsmb.c:1468
 #: daemon/gvfsdaemonutils.c:140
 msgid " (invalid encoding)"
 msgstr " (کدگذاری نامعتبر)"
 
 #. Translators: This is the name of the root of an SFTP share, like "/ on <hostname>"
-#: daemon/gvfsbackendsftp.c:2664 daemon/gvfsftpdircache.c:431
+#: daemon/gvfsbackendsftp.c:2704 daemon/gvfsftpdircache.c:484
 #, c-format
 msgid "/ on %s"
 msgstr "/ روی %s"
 
-#: daemon/gvfsbackendsftp.c:2737
+#: daemon/gvfsbackendsftp.c:2777
 msgid "Failure"
 msgstr "شکست"
 
-#: daemon/gvfsbackendsftp.c:3149
+#: daemon/gvfsbackendsftp.c:3197
 #, c-format
 msgid "Error creating backup file: %s"
 msgstr "خطا هنگام ساخت پرونده پشتیبان: %s"
 
-#: daemon/gvfsbackendsftp.c:5428
+#: daemon/gvfsbackendsftp.c:5463
 msgid "Value out of range, sftp only supports 32bit timestamps"
 msgstr "مقدار خارج از دامنه. sftp تنها از برچسب‌های زمانی ۳۲بیتی پشتیبانی می‌کند"
 
-#: daemon/gvfsbackendsftp.c:5503 daemon/gvfsbackendsmb.c:1738
-msgid "Invalid attribute type (uint64 expected)"
-msgstr "نوع مشخصه نامعتبر بود (uint64 مورد انتظار بود)"
-
-#: daemon/gvfsbackendsmbbrowse.c:645 daemon/gvfsbackendsmbbrowse.c:679
-#: daemon/gvfsbackendsmb.c:409 daemon/gvfsbackendsmb.c:436
-#: daemon/gvfsbackendsmb.c:631
+#: daemon/gvfsbackendsmbbrowse.c:669 daemon/gvfsbackendsmbbrowse.c:703
+#: daemon/gvfsbackendsmb.c:448 daemon/gvfsbackendsmb.c:475 daemon/gvfsbackendsmb.c:679
 #, c-format
 msgid "Internal Error (%s)"
 msgstr "خطا داخلی (%s)"
 
 #. translators: Name for the location that lists the smb shares
 #. availible on a server (%s is the name of the server)
-#: daemon/gvfsbackendsmbbrowse.c:747
+#: daemon/gvfsbackendsmbbrowse.c:730
 #, c-format
 msgid "Windows shares on %s"
 msgstr "اشتراک‌های ویندوز روی %s"
 
 #. translators: We tried to mount a windows (samba) share, but failed
-#: daemon/gvfsbackendsmbbrowse.c:853
+#: daemon/gvfsbackendsmbbrowse.c:855
 #, c-format
 msgid "Failed to retrieve share list from server: %s"
 msgstr "شکست در دریافت سیاههٔ هم‌رسانی از کارساز: %s"
 
-#: daemon/gvfsbackendsmbbrowse.c:1375
+#: daemon/gvfsbackendsmbbrowse.c:1377
 msgid "Windows Network File System Service"
 msgstr "خدمت سامانهٔ پروندهٔ شبکهٔ ویندوز"
 
 #. Translators: First %s is a share name, second is a server name
-#: daemon/gvfsbackendsmb.c:262
+#: daemon/gvfsbackendsmb.c:265
 #, c-format
 msgid ""
 "Authentication Required\n"
@@ -1791,7 +1760,7 @@ msgstr ""
 "برای هم‌رسانی «%s» روی «%s» گذواژه را وارد کنید:"
 
 #. Translators: First %s is a share name, second is a server name
-#: daemon/gvfsbackendsmb.c:268
+#: daemon/gvfsbackendsmb.c:271
 #, c-format
 msgid ""
 "Authentication Required\n"
@@ -1801,62 +1770,62 @@ msgstr ""
 "برای هم‌رسانی «%s» روی «%s» کاربر و گذواژه را وارد کنید:"
 
 #. translators: We tried to mount a windows (samba) share, but failed
-#: daemon/gvfsbackendsmb.c:555
+#: daemon/gvfsbackendsmb.c:603
 #, c-format
 msgid "Failed to mount Windows share: %s"
 msgstr "شکست در سوارکردن هم‌رسانی ویندوز: %s"
 
-#: daemon/gvfsbackendsmb.c:1325
+#: daemon/gvfsbackendsmb.c:1397
 #, c-format
 msgid "Backup file creation failed: %s"
 msgstr "ساخت پرونده پشتیبان شکست خورد: %s"
 
-#: daemon/gvfsbackendsmb.c:1946
+#: daemon/gvfsbackendsmb.c:2034
 msgid "Can’t rename file, filename already exists"
 msgstr "نمی‌توان نام پرونده را تغییر داد. نام پرونده از پیش وجود دارد"
 
-#: daemon/gvfsbackendsmb.c:1998
+#: daemon/gvfsbackendsmb.c:2086
 #, c-format
 msgid "Error deleting file: %s"
 msgstr "خطا هنگام حذف پرونده: %s"
 
-#: daemon/gvfsbackendsmb.c:2085
+#: daemon/gvfsbackendsmb.c:2173
 #, c-format
 msgid "Error moving file: %s"
 msgstr "خطا هنگام جابجایی پرونده: %s"
 
-#: daemon/gvfsbackendsmb.c:2158
+#: daemon/gvfsbackendsmb.c:2246
 #, c-format
 msgid "Error removing target file: %s"
 msgstr "خطا هنگام حذف پرونده هدف: %s"
 
-#: daemon/gvfsbackendsmb.c:2186
+#: daemon/gvfsbackendsmb.c:2274
 msgid "Can’t recursively move directory"
 msgstr "نمی‌توان شاخه را به صورت برگشتی جابه‌جا کرد"
 
-#: daemon/gvfsbackendsmb.c:2244
+#: daemon/gvfsbackendsmb.c:2333
 msgid "Windows Shares File System Service"
 msgstr "خدمت سامانهٔ پروندهٔ هم‌رسانی ویندوز"
 
-#: daemon/gvfsbackendtrash.c:490 daemon/gvfsbackendtrash.c:544
+#: daemon/gvfsbackendtrash.c:517 daemon/gvfsbackendtrash.c:571
 msgid "The trash folder may not be deleted"
 msgstr "پوشهٔ زباله‌دان را نمی‌توان حذف کرد"
 
-#: daemon/gvfsbackendtrash.c:507 daemon/gvfsbackendtrash.c:558
+#: daemon/gvfsbackendtrash.c:534 daemon/gvfsbackendtrash.c:585
 msgid "Items in the trash may not be modified"
 msgstr "پرونده‌های درون زباله‌دان را نمی‌توان تغییر داد"
 
 #. Translators: this is the display name of the backend
 #. translators: This is the name of the backend
-#: daemon/gvfsbackendtrash.c:879 daemon/gvfsbackendtrash.c:999
+#: daemon/gvfsbackendtrash.c:906 daemon/gvfsbackendtrash.c:1036
 msgid "Trash"
 msgstr "زباله‌دان"
 
-#: daemon/gvfsbackendwsdd.c:327
+#: daemon/gvfsbackendwsdd.c:328
 msgid "File is not a directory"
-msgstr "پرونده یک شاخه نیست"
+msgstr "پرونده شاخه نیست"
 
-#: daemon/gvfsbackendwsdd.c:379
+#: daemon/gvfsbackendwsdd.c:380
 msgid "WS-Discovery Network"
 msgstr "شبکهٔ WS-Discovery"
 
@@ -1923,62 +1892,56 @@ msgid "Unexpected end of stream"
 msgstr "انتهای غیرمنتظرهٔ جریان"
 
 #: daemon/gvfsftpconnection.c:227 daemon/gvfsftpconnection.c:240
-#: daemon/gvfsftptask.c:450 daemon/gvfsftptask.c:878
+#: daemon/gvfsftptask.c:456 daemon/gvfsftptask.c:918
 msgid "Invalid reply"
 msgstr "پاسخ نامعتبر"
 
 #: daemon/gvfsftpconnection.c:478
 msgid ""
-"Failed to create active FTP connection. Maybe your router does not support "
-"this?"
-msgstr ""
-"شکست در ایجاد اتّصال فعّال FTP. شاید مسیریابتان از این کار پشتیبانی نمی‌کند؟"
+"Failed to create active FTP connection. Maybe your router does not support this?"
+msgstr "شکست در ایجاد اتّصال فعّال FTP. شاید مسیریابتان از این کار پشتیبانی نمی‌کند؟"
 
-#: daemon/gvfsftpconnection.c:485
+#: daemon/gvfsftpconnection.c:485 daemon/gvfsftpconnection.c:518
 msgid "Failed to create active FTP connection."
 msgstr "ایجاد اتصال فعال FTP شکست خورد."
 
-#: daemon/gvfsftpfile.c:170
-msgid "Filename contains invalid characters."
-msgstr "نام‌پرونده شامل نویسه‌های نامعتبر است."
-
-#: daemon/gvfsftptask.c:291
+#: daemon/gvfsftptask.c:297
 msgid "The FTP server is busy. Try again later"
 msgstr "کارساز FTP مشغول است. بعدا امتحان کنید"
 
-#: daemon/gvfsftptask.c:297
+#: daemon/gvfsftptask.c:303
 msgid "Backend currently unmounting"
 msgstr "پسانه در حال پیاده شدن است"
 
-#: daemon/gvfsftptask.c:394
+#: daemon/gvfsftptask.c:400
 msgid "Accounts are unsupported"
 msgstr "حساب‌ها پشتیبانی نمی‌شوند"
 
-#: daemon/gvfsftptask.c:402
+#: daemon/gvfsftptask.c:408
 msgid "Cannot open data connection. Maybe your firewall prevents this?"
 msgstr "نمی‌توان اتصال اطلاعاتی را باز کرد. شاید دیوار آتش شما مانع شده است؟"
 
-#: daemon/gvfsftptask.c:406
+#: daemon/gvfsftptask.c:412
 msgid "Data connection closed"
 msgstr "اتصال اطلاعاتی بسته شد"
 
-#: daemon/gvfsftptask.c:413 daemon/gvfsftptask.c:417
+#: daemon/gvfsftptask.c:419 daemon/gvfsftptask.c:423
 msgid "Operation failed"
 msgstr "شکست عملیات"
 
-#: daemon/gvfsftptask.c:422
+#: daemon/gvfsftptask.c:428
 msgid "No space left on server"
 msgstr "هیچ فضایی روی کارساز باقی نمانده است"
 
-#: daemon/gvfsftptask.c:434
+#: daemon/gvfsftptask.c:440
 msgid "Unsupported network protocol"
 msgstr "پروتکل شبکه پشتیبانی نشده"
 
-#: daemon/gvfsftptask.c:442
+#: daemon/gvfsftptask.c:448
 msgid "Page type unknown"
 msgstr "نوع صفحه ناشناس است"
 
-#: daemon/gvfsftptask.c:446
+#: daemon/gvfsftptask.c:452
 msgid "Invalid filename"
 msgstr "نام پرونده صحيح نيست"
 
@@ -1988,9 +1951,9 @@ msgstr "خطای جویش در جریان"
 
 #: daemon/gvfsjobcopy.c:147 daemon/gvfsjobdelete.c:126
 #: daemon/gvfsjobmakedirectory.c:126 daemon/gvfsjobmakesymlink.c:130
-#: daemon/gvfsjobmove.c:147 daemon/gvfsjobopenforwrite.c:236
-#: daemon/gvfsjobpush.c:152 daemon/gvfsjobsetattribute.c:152
-#: daemon/gvfsjobsetdisplayname.c:130 daemon/gvfsjobtrash.c:125
+#: daemon/gvfsjobmove.c:147 daemon/gvfsjobopenforwrite.c:250 daemon/gvfsjobpush.c:152
+#: daemon/gvfsjobsetattribute.c:152 daemon/gvfsjobsetdisplayname.c:130
+#: daemon/gvfsjobtrash.c:125
 msgid "Filesystem is read-only"
 msgstr "سامانه‌پرونده فقط-خواندنی است"
 
@@ -2016,59 +1979,59 @@ msgstr ""
 "در حال پیاده کردن %s\n"
 "لطفاً شکیبا باشید"
 
-#: daemon/gvfswsddservice.c:236 daemon/gvfswsddservice.c:379
-#: daemon/gvfswsddservice.c:436
+#: daemon/gvfswsddservice.c:237 daemon/gvfswsddservice.c:380
+#: daemon/gvfswsddservice.c:437
 #, c-format
 msgid "Communication with the underlying wsdd daemon failed."
 msgstr "ارتباط با خدمت زیرین wsdd شکست خورد."
 
-#: daemon/gvfswsddservice.c:512
+#: daemon/gvfswsddservice.c:513
 #, c-format
 msgid "The underlying wsdd daemon exited unexpectedly."
 msgstr "خدمت زیرین wsdd به طور غیرمنتطره‌ای خارج شد."
 
-#: daemon/gvfswsddservice.c:597
+#: daemon/gvfswsddservice.c:612
 #, c-format
 msgid "Failed to spawn the underlying wsdd daemon."
 msgstr "شکست در ایجاد خدمت زیرین wsdd."
 
-#: daemon/gvfswsddservice.c:628
+#: daemon/gvfswsddservice.c:643
 #, c-format
 msgid "Failed to establish connection with the underlying wsdd daemon."
 msgstr "شکست در ایجاد ارتباط با خدمت زیرین wsdd."
 
-#: daemon/main.c:148 metadata/meta-daemon.c:459
+#: daemon/main.c:151 metadata/meta-daemon.c:459
 msgid "Replace old daemon."
 msgstr "جایگزینی شبح قدیمی."
 
-#: daemon/main.c:149
+#: daemon/main.c:152
 msgid "Don’t start fuse."
 msgstr "آغاز نکردن fuse."
 
-#: daemon/main.c:150
+#: daemon/main.c:153
 msgid "Enable debug output."
 msgstr "به کار انداختن خروجی رفع اشکال."
 
-#: daemon/main.c:151 metadata/meta-daemon.c:460
+#: daemon/main.c:154 metadata/meta-daemon.c:460
 msgid "Show program version."
 msgstr "نمایش نگارش برنامه."
 
-#: daemon/main.c:167
+#: daemon/main.c:170
 msgid "GVFS Daemon"
 msgstr "شبح GVFS"
 
-#: daemon/main.c:170
+#: daemon/main.c:173
 msgid "Main daemon for GVFS"
 msgstr "شبح اصلی برای GVFS"
 
 #. Translators: the first %s is the application name,
 #. the second %s is the error message
-#: daemon/main.c:187 metadata/meta-daemon.c:486
+#: daemon/main.c:190 metadata/meta-daemon.c:486
 #, c-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: daemon/main.c:189 metadata/meta-daemon.c:488
+#: daemon/main.c:192 metadata/meta-daemon.c:488
 #, c-format
 msgid "Try “%s --help” for more information."
 msgstr "برای اطّلاعات بیش‌تر \"%s --help\" را بیازمایید."
@@ -2100,9 +2063,8 @@ msgstr "چگونگی نمایش خدمت‌های DNS-SD محلی"
 
 #: daemon/org.gnome.system.dns_sd.gschema.xml:6
 msgid ""
-"How DNS-SD services are displayed in the \"network:///\" location. Possible "
-"values are \"merged\", \"separate\" (the Local Network folder) and "
-"\"disabled\"."
+"How DNS-SD services are displayed in the \"network:///\" location. Possible values "
+"are \"merged\", \"separate\" (the Local Network folder) and \"disabled\"."
 msgstr ""
 "چگونگی نمایش خدمت‌های DNS-SD محلی در مکان ‪network:///‬. مقدارهای ممکن عبارتند از "
 "merged، separate و disabled."
@@ -2113,11 +2075,10 @@ msgstr "دامنه‌های اضفی برای گشتن به دنبال خدمت�
 
 #: daemon/org.gnome.system.dns_sd.gschema.xml:11
 msgid ""
-"Comma separated list of DNS-SD domains that should be visible in the "
-"\"network:///\" location."
+"Comma separated list of DNS-SD domains that should be visible in the \"network:///"
+"\" location."
 msgstr ""
-"سیاهه‌ای جدا شده با کاما از دامنه‌ّای DNS-SD که باید در مکان ‪network:///‬ نمایان "
-"باشند."
+"سیاهه‌ای جدا شده با کاما از دامنه‌ّای DNS-SD که باید در مکان ‪network:///‬ نمایان باشند."
 
 #: daemon/org.gnome.system.smb.gschema.xml:5
 msgid "How to display SMB devices"
@@ -2125,11 +2086,11 @@ msgstr "چگونگی نمایش افزاره‌های SMB."
 
 #: daemon/org.gnome.system.smb.gschema.xml:6
 msgid ""
-"How SMB devices are displayed in the \"network:///\" location. Possible values "
-"are \"merged\", \"separate\" (the Windows Network folder) and \"disabled\"."
+"How SMB devices are displayed in the \"network:///\" location. Possible values are "
+"\"merged\", \"separate\" (the Windows Network folder) and \"disabled\"."
 msgstr ""
-"چگونگی نمایش خدمت‌های SMB محلی در مکان ‪network:///‬. مقدارهای ممکن عبارتند از "
-"merged، separate و disabled."
+"چگونگی نمایش خدمت‌های SMB محلی در مکان ‪network:///‬. مقدارهای ممکن عبارتند از merged، "
+"separate و disabled."
 
 #: daemon/org.gnome.system.smb.gschema.xml:10
 msgid "SMB workgroup"
@@ -2137,12 +2098,11 @@ msgstr "کارگروه SMB"
 
 #: daemon/org.gnome.system.smb.gschema.xml:11
 msgid ""
-"The Windows networking workgroup or domain that the user is part of. In order "
-"for a new workgroup to fully take effect the user may need to log out and log "
-"back in."
+"The Windows networking workgroup or domain that the user is part of. In order for a "
+"new workgroup to fully take effect the user may need to log out and log back in."
 msgstr ""
-"دامنه یا کارگروه شبکهٔ ویندوزی که کاربر عضوش است. کاربر باید برای اثر گذاشتن "
-"کامل کارگروه جدید خارج شده و دوباره وارد شود."
+"دامنه یا کارگروه شبکهٔ ویندوزی که کاربر عضوش است. کاربر باید برای اثر گذاشتن کامل "
+"کارگروه جدید خارج شده و دوباره وارد شود."
 
 #: daemon/org.gnome.system.wsdd.gschema.xml:5
 msgid "How to display WSDD devices"
@@ -2150,8 +2110,8 @@ msgstr "چگونگی نمایش افزاره‌های WSDD."
 
 #: daemon/org.gnome.system.wsdd.gschema.xml:6
 msgid ""
-"How WSDD devices are displayed in the \"network:///\" location. Possible "
-"values are \"merged\", \"separate\" (the WSDD Network folder) and \"disabled\"."
+"How WSDD devices are displayed in the \"network:///\" location. Possible values are "
+"\"merged\", \"separate\" (the WSDD Network folder) and \"disabled\"."
 msgstr ""
 "چگونگی نمایش خدمت‌های WSDD محلی در مکان ‪network:///‬. مقدارهای ممکن عبارتند از "
 "merged، separate و disabled."
@@ -2169,8 +2129,7 @@ msgstr "برای اجرای gvfsd-admin نیاز به تأیید هویت است
 msgid "Authentication is required to perform file operations"
 msgstr "برای اجرای عملیات پرونده نیاز به تأیید هویت است"
 
-#: metadata/meta-daemon.c:249 metadata/meta-daemon.c:326
-#: metadata/meta-daemon.c:363
+#: metadata/meta-daemon.c:249 metadata/meta-daemon.c:326 metadata/meta-daemon.c:363
 #, c-format
 msgid "Can’t find metadata file %s"
 msgstr "نمی‌توان پروندهٔ فرادادهٔ %s را یافت"
@@ -2199,46 +2158,46 @@ msgstr "شبح فرادادهٔ GVFS"
 msgid "Metadata daemon for GVFS"
 msgstr "شبح فراداده برای GVFS"
 
-#: monitor/goa/goavolume.c:296 monitor/goa/goavolume.c:335
+#: monitor/goa/goavolume.c:297 monitor/goa/goavolume.c:336
 #, c-format
 msgid "Failed to get org.gnome.OnlineAccounts.Files for %s"
 msgstr "شکست در گرفتن org.gnome.OnlineAccounts.Files برای %s"
 
-#: monitor/goa/goavolume.c:366
+#: monitor/goa/goavolume.c:367
 #, c-format
 msgid "Invalid credentials for %s"
 msgstr "اعتبارنامهٔ نامعتبر برای %s"
 
-#: monitor/goa/goavolume.c:399
+#: monitor/goa/goavolume.c:400
 #, c-format
 msgid "Unsupported authentication method for %s"
 msgstr "روش تأیید هویت پشتیبانی نشده برای %s"
 
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1037
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1039
 msgid "The given mount was not found"
 msgstr "حجم سوارشدهٔ داده شده پیدا نشد"
 
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1045
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1282
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1389
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1496
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1603
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1706
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1047
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1286
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1393
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1500
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1607
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1710
 msgid "An operation is already pending"
 msgstr "عملیات از پیش منتظر است"
 
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1132
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1134
 msgid "No outstanding mount operation"
 msgstr "بدون عملیات سوار کردن ممتاز"
 
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1274
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1278
 msgid "The given volume was not found"
 msgstr "حجم داده شده پیدا نشد"
 
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1381
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1488
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1595
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1698
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1385
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1492
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1599
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1702
 msgid "The given drive was not found"
 msgstr "گردانندهٔ داده شده پیدا نشد"
 
@@ -2251,24 +2210,23 @@ msgstr "گرداننده بی‌نام (%s)"
 msgid "Unnamed Drive"
 msgstr "گرداننده بدون‌نام"
 
-#: monitor/udisks2/gvfsudisks2drive.c:624
+#: monitor/udisks2/gvfsudisks2drive.c:622
 #, c-format
 msgid "Failed to eject medium; one or more volumes on the medium are busy."
 msgstr "شکست در بیرون دادن واسطه. یکی یا بیش‌تر از حجم‌های روی واسطه مشغولند."
 
-#: monitor/udisks2/gvfsudisks2mount.c:632
+#: monitor/udisks2/gvfsudisks2mount.c:622
 msgid "One or more programs are preventing the unmount operation."
 msgstr "یک یا بیش‌تر برنامه از عملیات پیاده سازی جلوگیری می‌کند."
 
 #. Note that the GUI (Shell, Files) currently use the term
 #. * "Eject" for both GDrive.stop() and GDrive.eject().
 #.
-#: monitor/udisks2/gvfsudisks2mount.c:742
+#: monitor/udisks2/gvfsudisks2mount.c:747
 msgid "Eject Anyway"
 msgstr "در هر صورت بیرون داده شود"
 
-#: monitor/udisks2/gvfsudisks2mount.c:1148
-#: monitor/udisks2/gvfsudisks2volume.c:1769
+#: monitor/udisks2/gvfsudisks2mount.c:1145 monitor/udisks2/gvfsudisks2volume.c:1779
 msgid "Operation not supported by backend"
 msgstr "عملیات توسط پسانه پشتیبانی نمی‌شود"
 
@@ -2277,7 +2235,7 @@ msgstr "عملیات توسط پسانه پشتیبانی نمی‌شود"
 msgid "Timed out running command-line “%s”"
 msgstr "زمان اجرای خط فرمان «%s» پایان یافت"
 
-#: monitor/udisks2/gvfsudisks2utils.c:646
+#: monitor/udisks2/gvfsudisks2utils.c:662
 #, c-format
 msgid ""
 "Unmounting %s\n"
@@ -2286,7 +2244,7 @@ msgstr ""
 "در حال پیاده کردن %s\n"
 "در حال قطع شدن از سامانه‌پرونده."
 
-#: monitor/udisks2/gvfsudisks2utils.c:648
+#: monitor/udisks2/gvfsudisks2utils.c:664
 #, c-format
 msgid ""
 "Writing data to %s\n"
@@ -2295,7 +2253,7 @@ msgstr ""
 "در حال نوشتن داده‌ها روی %s\n"
 "افزاره نباید کشیده شود."
 
-#: monitor/udisks2/gvfsudisks2utils.c:784
+#: monitor/udisks2/gvfsudisks2utils.c:800
 #, c-format
 msgid ""
 "%s unmounted\n"
@@ -2304,7 +2262,7 @@ msgstr ""
 "%s پیاده شد\n"
 "سامانه‌پرونده می‌تواند قطع شود."
 
-#: monitor/udisks2/gvfsudisks2utils.c:786
+#: monitor/udisks2/gvfsudisks2utils.c:802
 #, c-format
 msgid ""
 "%s can be safely unplugged\n"
@@ -2316,7 +2274,7 @@ msgstr ""
 #. Translators: This is used for possibly encrypted volumes.
 #. *              The first %s is the formatted size (e.g. "42.0 MB").
 #.
-#: monitor/udisks2/gvfsudisks2volume.c:304
+#: monitor/udisks2/gvfsudisks2volume.c:305
 #, c-format
 msgid "%s Possibly Encrypted"
 msgstr "%s احتمالاً رمزنگاری شده"
@@ -2324,7 +2282,7 @@ msgstr "%s احتمالاً رمزنگاری شده"
 #. Translators: This is used for encrypted volumes.
 #. *              The first %s is the formatted size (e.g. "42.0 MB").
 #.
-#: monitor/udisks2/gvfsudisks2volume.c:311
+#: monitor/udisks2/gvfsudisks2volume.c:312
 #, c-format
 msgid "%s Encrypted"
 msgstr "رمزنگاری شده %s"
@@ -2332,41 +2290,41 @@ msgstr "رمزنگاری شده %s"
 #. Translators: This is used for volume with no filesystem label.
 #. *              The first %s is the formatted size (e.g. "42.0 MB").
 #.
-#: monitor/udisks2/gvfsudisks2volume.c:324
+#: monitor/udisks2/gvfsudisks2volume.c:325
 #, c-format
 msgid "%s Volume"
 msgstr "حجم %s"
 
 #. Translators: Name used for volume
-#: monitor/udisks2/gvfsudisks2volume.c:563
+#: monitor/udisks2/gvfsudisks2volume.c:566
 msgid "Volume"
 msgstr "حجم"
 
-#: monitor/udisks2/gvfsudisks2volume.c:1152
+#: monitor/udisks2/gvfsudisks2volume.c:1156
 #, c-format
 msgid "Error storing passphrase in keyring (%s)"
 msgstr "خطای ذخیرهٔ عبارت عبور در دسته‌کلید (%s)"
 
-#: monitor/udisks2/gvfsudisks2volume.c:1185
+#: monitor/udisks2/gvfsudisks2volume.c:1189
 #, c-format
 msgid "Error deleting invalid passphrase from keyring (%s)"
 msgstr "خطای حذف عبارت عبور نامعتبر از دسته‌کلید (%s)"
 
-#: monitor/udisks2/gvfsudisks2volume.c:1247
+#: monitor/udisks2/gvfsudisks2volume.c:1251
 msgid "The unlocked device does not have a recognizable file system on it"
 msgstr "افزاره قفل‌گشایی شده، سامانهٔ پروندهٔ قابل شناسایی‌ای ندارد"
 
-#: monitor/udisks2/gvfsudisks2volume.c:1275
+#: monitor/udisks2/gvfsudisks2volume.c:1279
 #, c-format
 msgid "Encryption passphrase for %s"
 msgstr "عبارت عبور رمزنگاری برای %s"
 
-#: monitor/udisks2/gvfsudisks2volume.c:1484
+#: monitor/udisks2/gvfsudisks2volume.c:1488
 msgid "A passphrase is required to access the volume"
 msgstr "یک عبارت‌رمز برای دسترسی به حجم لازم است"
 
 #. Translators: %s is the description of the volume that is being unlocked
-#: monitor/udisks2/gvfsudisks2volume.c:1499
+#: monitor/udisks2/gvfsudisks2volume.c:1503
 #, c-format
 msgid ""
 "Authentication Required\n"
@@ -2374,24 +2332,24 @@ msgid ""
 "The volume might be a VeraCrypt volume as it contains random data."
 msgstr ""
 "نیاز به تأیید هویت\n"
-"برای دسترسی به داده‌های رمزنگاشتهٔ روی «%s» تیاز به یک عبارت عبور است.\n"
-"از آن‌جا که حجم شامل داده‌های کاتوره‌ایست، ممکن است یک حجم VeraCrypt باشد."
+"نیازمند عبارت عبور برای دسترسی به داده‌های رمزنگاشتهٔ روی «%s».\n"
+"از آن‌جا که حجم شامل داده‌های کاتوره‌ایست، ممکن است حجم VeraCrypt باشد."
 
 #. Translators: %s is the description of the volume that is being unlocked
-#: monitor/udisks2/gvfsudisks2volume.c:1505
+#: monitor/udisks2/gvfsudisks2volume.c:1509
 #, c-format
 msgid ""
 "Authentication Required\n"
 "A passphrase is needed to access encrypted data on “%s”."
 msgstr ""
-"نیاز به تأیید هویت\n"
-"برای دسترسی به داده‌های رمزنگاشتهٔ روی «%s» تیاز به یک عبارت عبور است."
+"نیاز به تأیید هویت\r\n"
+"نیازمند عبارت عبور برای دسترسی به داده‌های رمزنگاشتهٔ روی «%s»."
 
 #. Translators: this is used to describe the drive the encrypted media
 #. * is on - the first %s is the name (such as 'WD 2500JB External'), the
 #. * second %s is the description ('250 GB Hard Disk').
 #.
-#: monitor/udisks2/gvfsudisks2volume.c:1685
+#: monitor/udisks2/gvfsudisks2volume.c:1695
 #, c-format
 msgid "%s (%s)"
 msgstr "%s (%s)"
@@ -2399,6 +2357,15 @@ msgstr "%s (%s)"
 #: monitor/udisks2/udisks2volumemonitordaemon.c:39
 msgid "GVfs UDisks2 Volume Monitor"
 msgstr "پایشگر حجم GVfs UDisks2"
+
+#~ msgid "Burn"
+#~ msgstr "سوزاندن"
+
+#~ msgid "Unable to create temporary directory"
+#~ msgstr "نمی‌توان یک شاخه موقت ساخت"
+
+#~ msgid "CD/DVD Creator"
+#~ msgstr "سازنده سی‌دی/دی‌وی‌دی"
 
 #~ msgid "Error connecting to daemon: %s"
 #~ msgstr "خطا هنگام اتصال به شبح: %s"
@@ -2735,8 +2702,7 @@ msgstr "پایشگر حجم GVfs UDisks2"
 #~ msgstr "گرداننده ذخیره اطلاعات"
 
 #~ msgid "Failed to eject media; one or more volumes on the media are busy."
-#~ msgstr ""
-#~ "پیاده‌کردن رسانه شکست خورد؛ یک یا تعدادی از حجمهای روی رسانه مشغول هستند."
+#~ msgstr "پیاده‌کردن رسانه شکست خورد؛ یک یا تعدادی از حجمهای روی رسانه مشغول هستند."
 
 #~ msgid "%.1f kB"
 #~ msgstr "%I.1f کیلوبایت"
@@ -2979,11 +2945,11 @@ msgstr "پایشگر حجم GVfs UDisks2"
 #~ msgstr "FILES... - بازکردن FILES با برنامه‌های مشخص شده."
 
 #~ msgid ""
-#~ "Opens the file(s) with the default application registered to handle the "
-#~ "type of the file."
+#~ "Opens the file(s) with the default application registered to handle the type of "
+#~ "the file."
 #~ msgstr ""
-#~ "پرونده(ها) را با برنامهٔ پیش‌فرضی که برای رسیدگی به این نوع پرونده ثبت شده "
-#~ "است، باز می‌کند."
+#~ "پرونده(ها) را با برنامهٔ پیش‌فرضی که برای رسیدگی به این نوع پرونده ثبت شده است، "
+#~ "باز می‌کند."
 
 #~ msgid "- rename file"
 #~ msgstr "- تغییرنام پرونده"
@@ -3034,8 +3000,8 @@ msgstr "پایشگر حجم GVfs UDisks2"
 #~ "attribute type [string, bytestring, boolean, uint32, int32, uint64, int64, "
 #~ "stringv, unset]"
 #~ msgstr ""
-#~ "نوع مشخصه [string, bytestring, boolean, uint32, int32, uint64, int64, "
-#~ "stringv, unset]"
+#~ "نوع مشخصه [string, bytestring, boolean, uint32, int32, uint64, int64, stringv, "
+#~ "unset]"
 
 #~ msgid " <location> <attribute> <values> - set attribute"
 #~ msgstr " <location> <attribute> <values> - تنظیم مشخصه"
@@ -3059,8 +3025,7 @@ msgstr "پایشگر حجم GVfs UDisks2"
 #~ msgstr "خطا در انتقال پرونده به زباله‌دان: %s\n"
 
 #~ msgid "Follow symbolic links, mounts and shortcuts like directories"
-#~ msgstr ""
-#~ "همانند شاخه‌ها، پیوندهای نمادین، حجمهای سوار شده و میانبرها را دنبال کن"
+#~ msgstr "همانند شاخه‌ها، پیوندهای نمادین، حجمهای سوار شده و میانبرها را دنبال کن"
 
 #~ msgid "- list contents of directories in a tree-like format"
 #~ msgstr "- محتویات شاخه‌ها در قالب درختی فهرست شوند"
