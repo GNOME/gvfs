@@ -58,12 +58,32 @@ typedef struct {
   guint timeout_id;
 } BusNotificationInfo;
 
+static guint
+bus_notification_info_hash (gconstpointer data)
+{
+  const BusNotificationInfo *info = data;
+
+  return g_str_hash (info->treefile) ^
+         g_str_hash (info->path);
+}
+
+static gboolean
+bus_notification_info_equal (gconstpointer a,
+                             gconstpointer b)
+{
+  const BusNotificationInfo *info_a = a;
+  const BusNotificationInfo *info_b = b;
+
+  return g_str_equal (info_a->treefile, info_b->treefile) &&
+         g_str_equal (info_a->path, info_b->path);
+}
+
 static GHashTable *tree_infos = NULL;
 static GVfsMetadata *skeleton = NULL;
 #ifdef HAVE_GUDEV
 static GUdevClient *gudev_client = NULL;
 #endif
-static GList *dbus_notification_list = NULL;
+static GHashTable *dbus_notifications = NULL;
 
 static void
 tree_info_free (TreeInfo *info)
@@ -116,8 +136,8 @@ flush_single (const gchar *filename,
 static void
 free_bus_notification_info (BusNotificationInfo *info)
 {
-  dbus_notification_list = g_list_remove (dbus_notification_list,
-                                          info);
+  if (dbus_notifications != NULL)
+    g_hash_table_remove (dbus_notifications, info);
   g_object_unref (info->object);
   g_source_remove (info->timeout_id);
   g_free (info->path);
@@ -139,30 +159,33 @@ notify_attribute_change (gpointer data)
 }
 
 static void
+ensure_dbus_notifications (void)
+{
+  if (dbus_notifications == NULL)
+    dbus_notifications = g_hash_table_new (bus_notification_info_hash,
+                                           bus_notification_info_equal);
+}
+
+static void
 emit_attribute_change (GVfsMetadata *object,
                        const gchar  *treefile,
                        const gchar  *path)
 {
-  GList *iter;
+  BusNotificationInfo lookup = { 0 };
   BusNotificationInfo *info;
 
-  for (iter = dbus_notification_list; iter != NULL; iter = iter->next)
-    {
-      info = iter->data;
-      if (g_str_equal (info->treefile, treefile) &&
-          g_str_equal (info->path, path))
-        {
-          break;
-        }
-    }
-  if (iter == NULL)
+  ensure_dbus_notifications ();
+
+  lookup.treefile = (gchar *) treefile;
+  lookup.path = (gchar *) path;
+  info = g_hash_table_lookup (dbus_notifications, &lookup);
+  if (info == NULL)
     {
       info = g_new0 (BusNotificationInfo, 1);
       info->treefile = g_strdup (treefile);
       info->path = g_strdup (path);
       info->object = g_object_ref (object);
-      dbus_notification_list = g_list_prepend (dbus_notification_list,
-                                               info);
+      g_hash_table_add (dbus_notifications, info);
     }
   else
     {
@@ -176,16 +199,23 @@ emit_attribute_change (GVfsMetadata *object,
 static void
 flush_all (gboolean send_pending_notifications)
 {
-  BusNotificationInfo *info;
+  GList *infos;
+  GList *iter;
 
-  while (dbus_notification_list != NULL)
+  ensure_dbus_notifications ();
+
+  infos = g_hash_table_get_values (dbus_notifications);
+  for (iter = infos; iter != NULL; iter = iter->next)
     {
-      info = (BusNotificationInfo *) dbus_notification_list->data;
+      BusNotificationInfo *info = iter->data;
+
       if (send_pending_notifications)
         notify_attribute_change (info);
       else
         free_bus_notification_info (info);
     }
+  g_list_free (infos);
+
   g_hash_table_foreach (tree_infos, (GHFunc) flush_single, NULL);
 }
 
