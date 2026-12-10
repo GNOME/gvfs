@@ -3426,3 +3426,71 @@ meta_lookup_cache_lookup_path (MetaLookupCache *cache,
   g_free (prefix);
   return NULL;
 }
+
+void
+meta_client_remove_path (const char *filename)
+{
+  MetaLookupCache *cache;
+  const char *metatreefile;
+  MetaTree *tree;
+  GVfsMetadata *proxy;
+  char *tree_path = NULL;
+
+  cache = meta_lookup_cache_new ();
+  tree = meta_lookup_cache_lookup_path (cache, filename, 0, FALSE, &tree_path);
+  if (tree == NULL)
+    {
+      meta_lookup_cache_free (cache);
+      return;
+    }
+
+  proxy = meta_tree_get_metadata_proxy ();
+  if (proxy != NULL)
+    {
+      metatreefile = meta_tree_get_filename (tree);
+      gvfs_metadata_call_remove (proxy, metatreefile, tree_path,
+                                 NULL, NULL, NULL);
+    }
+
+  meta_tree_unref (tree);
+  g_free (tree_path);
+  meta_lookup_cache_free (cache);
+}
+
+void
+meta_client_move_path (const char *src, const char *dest)
+{
+  MetaLookupCache *cache;
+  const char *metatreefile;
+  MetaTree *tree1, *tree2;
+  GVfsMetadata *proxy;
+  char *tree_path1 = NULL;
+  char *tree_path2 = NULL;
+
+  cache = meta_lookup_cache_new ();
+  tree1 = meta_lookup_cache_lookup_path (cache, src, 0, FALSE, &tree_path1);
+  tree2 = meta_lookup_cache_lookup_path (cache, dest, 0, FALSE, &tree_path2);
+  if (tree1 != NULL && tree2 != NULL && tree1 == tree2)
+    {
+      proxy = meta_tree_get_metadata_proxy ();
+      if (proxy != NULL)
+        {
+          metatreefile = meta_tree_get_filename (tree1);
+          gvfs_metadata_call_move (proxy,
+                                   metatreefile,
+                                   tree_path1,
+                                   tree_path2,
+                                   NULL,
+                                   NULL,
+                                   NULL);
+        }
+    }
+
+  if (tree1 != NULL)
+    meta_tree_unref (tree1);
+  if (tree2 != NULL)
+    meta_tree_unref (tree2);
+  g_free (tree_path1);
+  g_free (tree_path2);
+  meta_lookup_cache_free (cache);
+}

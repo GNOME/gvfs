@@ -108,4 +108,8 @@ gboolean    meta_tree_copy             (MetaTree                         *tree,
 
 GVfsMetadata *meta_tree_get_metadata_proxy (void);
 
+void        meta_client_remove_path    (const char                       *filename);
+void        meta_client_move_path      (const char                       *src,
+                                        const char                       *dest);
+
 #endif /* __META_TREE_H__ */

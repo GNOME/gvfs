@@ -1376,37 +1376,7 @@ static void
 g_daemon_vfs_local_file_removed (GVfs       *vfs,
 				 const char *filename)
 {
-  MetaLookupCache *cache;
-  const char *metatreefile;
-  MetaTree *tree;
-  char *tree_path;
-  GVfsMetadata *proxy;
-
-  cache = meta_lookup_cache_new ();
-  tree = meta_lookup_cache_lookup_path (cache,
-					filename,
-					0,
-					FALSE,
-					&tree_path);
-  if (tree)
-    {
-      proxy = meta_tree_get_metadata_proxy ();
-      if (proxy)
-        {
-          metatreefile = meta_tree_get_filename (tree);
-          gvfs_metadata_call_remove (proxy,
-                                     metatreefile,
-                                     tree_path,
-                                     NULL,
-                                     NULL,
-                                     NULL);
-        }
-      
-      meta_tree_unref (tree);
-      g_free (tree_path);
-    }
-
-  meta_lookup_cache_free (cache);
+  meta_client_remove_path (filename);
 }
 
 static void
@@ -1414,52 +1384,7 @@ g_daemon_vfs_local_file_moved (GVfs       *vfs,
 			       const char *source,
 			       const char *dest)
 {
-  MetaLookupCache *cache;
-  const char *metatreefile;
-  MetaTree *tree1, *tree2;
-  char *tree_path1, *tree_path2;
-  GVfsMetadata *proxy;
-
-  cache = meta_lookup_cache_new ();
-  tree1 = meta_lookup_cache_lookup_path (cache,
-					 source,
-					 0,
-					 FALSE,
-					 &tree_path1);
-  tree2 = meta_lookup_cache_lookup_path (cache,
-					 dest,
-					 0,
-					 FALSE,
-					 &tree_path2);
-  if (tree1 && tree2 && tree1 == tree2)
-    {
-      proxy = meta_tree_get_metadata_proxy ();
-      if (proxy)
-        {
-          metatreefile = meta_tree_get_filename (tree1);
-          gvfs_metadata_call_move (proxy,
-                                   metatreefile,
-                                   tree_path1,
-                                   tree_path2,
-                                   NULL,
-                                   NULL,
-                                   NULL);
-        }
-    }
-
-  if (tree1)
-    {
-      meta_tree_unref (tree1);
-      g_free (tree_path1);
-    }
-
-  if (tree2)
-    {
-      meta_tree_unref (tree2);
-      g_free (tree_path2);
-    }
-
-  meta_lookup_cache_free (cache);
+  meta_client_move_path (source, dest);
 }
 
 static GIcon *
