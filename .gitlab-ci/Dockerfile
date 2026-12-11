@@ -4,6 +4,26 @@ RUN dnf install -y --allowerasing dnf-plugins-core git gnome-desktop-testing dbu
  && dnf builddep -y gvfs \
  && dnf clean all
 
+RUN dnf builddep -y glib \
+ && dnf clean all \
+ && git clone --depth 1 https://gitlab.gnome.org/GNOME/glib.git \
+ && cd glib \
+ && meson . _build --prefix=/usr \
+ && ninja -C _build \
+ && ninja -C _build install \
+ && cd .. \
+ && rm -rf glib
+
+RUN dnf builddep -y glib-networking \
+ && dnf clean all \
+ && git clone --depth 1 https://gitlab.gnome.org/GNOME/glib-networking.git \
+ && cd glib-networking \
+ && meson . _build --prefix=/usr \
+ && ninja -C _build \
+ && ninja -C _build install \
+ && cd .. \
+ && rm -rf glib-networking
+
 RUN dnf install -y rest0.7-devel uhttpmock-devel gobject-introspection-devel \
  && dnf clean all \
  && git clone --depth 1 https://gitlab.gnome.org/GNOME/msgraph \
