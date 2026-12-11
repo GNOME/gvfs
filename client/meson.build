@@ -2,6 +2,7 @@
 uri_parser_sources = files(
   'afpuri.c',
   'httpuri.c',
+  's3uri.c',
   'smburi.c',
 )
 

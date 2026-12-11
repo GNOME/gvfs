@@ -37,7 +37,7 @@
                 includes a 'local' implementation using POSIX. gvfs
                 provides implementations that go beyond that and allow
                 to access files and storage using many protocols, such
-                as ftp, http, sftp, dav, nfs, etc. It also provides
+                as ftp, http, sftp, dav, nfs, s3, etc. It also provides
                 support for trash folders, for cd burning and for monitoring
                 interesting devices and volumes on the computer.</para>
 
@@ -86,12 +86,52 @@
                         <listitem><para>gvfsd-network - provides network://</para></listitem>
                         <listitem><para>gvfsd-nfs - mounts over NFS</para></listitem>
                         <listitem><para>gvfsd-recent - provides recent://</para></listitem>
+                        <listitem><para>gvfsd-s3 - mounts Amazon S3 and S3-compatible object storage</para></listitem>
                         <listitem><para>gvfsd-sftp - mounts over sftp</para></listitem>
                         <listitem><para>gvfsd-smb - mounts Windows Shares Filesystem volumes</para></listitem>
                         <listitem><para>gvfsd-smb-browse - browses Windows Shares Filesystem volumes</para></listitem>
                         <listitem><para>gvfsd-trash - provides trash://</para></listitem>
                 </itemizedlist>
                 </para>
+        </refsect1>
+
+        <refsect1>
+                <title>S3 backend</title>
+
+                <para>The S3 backend accesses Amazon S3 and S3-compatible object
+                storage. Mount a service endpoint with an S3 URI:</para>
+
+                <programlisting>gio mount s3://ACCESS_KEY_ID@s3.us-east-1.amazonaws.com/</programlisting>
+
+                <para>To access an S3-compatible service, use its endpoint and
+                optionally specify a port, bucket, and region:</para>
+
+                <programlisting>gio mount 's3://ACCESS_KEY_ID@minio.example.com:9000/my-bucket/?region=eu-west-1'</programlisting>
+
+                <para>The secret access key is requested when mounting and can
+                be saved in the desktop keyring. HTTPS is used by default. If
+                the server does not speak TLS, the backend asks before
+                continuing over unencrypted HTTP. Without an explicit port,
+                this fallback uses port 80. The endpoint must support AWS
+                Signature Version 4. For Amazon S3, the region is inferred
+                from the endpoint hostname where possible; otherwise the
+                backend uses us-east-1. Set the optional <literal>region</literal> URI query
+                parameter to choose a region explicitly. It takes precedence
+                over hostname inference and the default. If a bucket reports
+                a different region, the backend updates the signing region
+                and retries the request once.</para>
+
+                <para>Buckets appear as top-level directories, and objects
+                appear as files. The backend supports browsing, reading,
+                creating and replacing objects, creating and deleting buckets
+                and directory markers, and copying, moving, and renaming
+                objects or directories. A move or rename is implemented as a
+                server-side copy followed by deletion; it is not atomic.
+                Large uploads and copies use multipart operations. Appending
+                to files, overwrite backups, and temporary credentials that
+                require a session token are not supported. Listing buckets
+                and accessing objects requires the corresponding permissions
+                on the service.</para>
         </refsect1>
 
         <refsect1>

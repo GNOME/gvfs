@@ -450,6 +450,15 @@ if enable_onedrive
   msgraph_dep = dependency('msgraph-1', version: '>= 0.3.0')
 endif
 
+# *** Check if we should build with S3 backend ***
+enable_s3 = get_option('s3')
+if enable_s3
+  assert(have_libxml, 's3 required but libxml-2.0 not found')
+  if not enable_http
+    libsoup_dep = dependency('libsoup-3.0', version: '>= 3.0.0')
+  endif
+endif
+
 # *** Check for gphoto2 ***
 enable_gphoto2 = get_option('gphoto2')
 if enable_gphoto2
@@ -539,6 +548,7 @@ summary({
   'mtp': enable_mtp,
   'nfs': enable_nfs,
   'onedrive': enable_onedrive,
+  's3': enable_s3,
   'sftp': enable_sftp,
   'smb': enable_samba,
   'udisks2': enable_udisks2,

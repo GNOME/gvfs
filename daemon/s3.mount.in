@@ -1,0 +1,7 @@
+[Mount]
+Type=s3
+Exec=@libexecdir@/gvfsd-s3
+AutoMount=false
+Scheme=s3
+DefaultPort=443
+HostnameIsInetAddress=true

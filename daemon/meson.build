@@ -491,6 +491,23 @@ if enable_http
   mounts += ['dav']
 endif
 
+if enable_s3
+  deps = [
+    libsoup_dep,
+    libxml_dep,
+  ]
+
+  cflags = [
+    '-DBACKEND_HEADER=gvfsbackends3.h',
+    '-DDEFAULT_BACKEND_TYPE=s3',
+    '-DBACKEND_TYPES="s3", G_VFS_TYPE_BACKEND_S3,',
+    '-DMAX_JOB_THREADS=1',
+  ]
+
+  programs += {'gvfsd-s3': {'sources': files('gvfsbackends3.c'), 'dependencies': deps, 'c_args': cflags}}
+  mounts += ['s3']
+endif
+
 if enable_afc
   deps = [
     libimobiledevice_dep,

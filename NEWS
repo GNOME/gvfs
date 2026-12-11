@@ -1,5 +1,6 @@
 Major changes in 1.62.0
 =======================
+* s3: Add support for Amazon S3 and S3-compatible object storage
 * CVE-2026-88924: admin: Set socket ownership before creation (Ondrej Holy)
 
 Major changes in 1.61.91
