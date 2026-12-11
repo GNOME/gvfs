@@ -61,17 +61,23 @@ fedora-test:
 update-image:
     stage: prepare
     variables:
-         STORAGE_DRIVER: vfs
          BUILDAH_FORMAT: docker
          BUILDAH_ISOLATION: chroot
     image: registry.fedoraproject.org/fedora:latest
     script:
         - dnf install -y buildah runc
-        - buildah bud --tag $CI_REGISTRY_IMAGE -f .gitlab-ci/Dockerfile
-        - buildah tag $CI_REGISTRY_IMAGE "$CI_REGISTRY_IMAGE:v$CI_JOB_ID"
+        # buildah mounts an overlay over the build context and puts its upper
+        # directory into $TMPDIR. That fails with "userxattr: invalid argument"
+        # when $TMPDIR is on the overlayfs root of the container, so use a
+        # directory on a real filesystem instead.
+        - mkdir -p "$CI_BUILDS_DIR/.buildah-tmp"
+        # The STORAGE_DRIVER environment variable is not honored by buildah
+        # since 1.44, the storage driver has to be passed on the command line.
+        - TMPDIR="$CI_BUILDS_DIR/.buildah-tmp" buildah bud --storage-driver vfs --tag $CI_REGISTRY_IMAGE -f .gitlab-ci/Dockerfile
+        - buildah tag --storage-driver vfs $CI_REGISTRY_IMAGE "$CI_REGISTRY_IMAGE:v$CI_JOB_ID"
         - buildah login -u $CI_REGISTRY_USER -p $CI_REGISTRY_PASSWORD $CI_REGISTRY
-        - buildah push --creds $CI_REGISTRY_USER:$CI_REGISTRY_PASSWORD $CI_REGISTRY_IMAGE
-        - buildah push --creds $CI_REGISTRY_USER:$CI_REGISTRY_PASSWORD "$CI_REGISTRY_IMAGE:v$CI_JOB_ID"
+        - buildah push --storage-driver vfs --creds $CI_REGISTRY_USER:$CI_REGISTRY_PASSWORD $CI_REGISTRY_IMAGE
+        - buildah push --storage-driver vfs --creds $CI_REGISTRY_USER:$CI_REGISTRY_PASSWORD "$CI_REGISTRY_IMAGE:v$CI_JOB_ID"
     when: manual
     only:
         variables:
