@@ -1,6 +1,6 @@
 project(
   'gvfs', 'c',
-  version: '1.62.1',
+  version: '1.63.1',
   license: 'LGPL2+',
   default_options: [
     'buildtype=debugoptimized',
