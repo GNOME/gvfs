@@ -47,7 +47,6 @@ fedora-test:
           -Dman=true
           -Dafp=true
           -Darchive=true
-          -Dgoogle=true
           -Dunit_tests=true
           --prefix /usr --werror $MESON_BUILD_DIR
         - meson test -C $MESON_BUILD_DIR
