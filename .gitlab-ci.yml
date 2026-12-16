@@ -16,7 +16,7 @@ variables:
 .build:
     stage: build
     image:
-        name: registry.gitlab.gnome.org/gnome/gvfs:latest
+        name: registry.gitlab.gnome.org/gnome/gvfs:v6100538
         entrypoint: ["/bin/sh", "-c"]
 
 fedora-dist:
