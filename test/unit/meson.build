@@ -15,3 +15,11 @@ foreach test: tests
     dependencies: deps,
   )
 endforeach
+
+metatree_test = executable(
+  'metatree',
+  'metatree.c',
+  include_directories: top_inc,
+  dependencies: [libmetadata_dep],
+)
+test('metatree', metatree_test)
