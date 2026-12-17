@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: gvfs master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gvfs/issues/\n"
 "POT-Creation-Date: 2024-09-03 21:05+0000\n"
-"PO-Revision-Date: 2024-09-07 18:28+0200\n"
+"PO-Revision-Date: 2026-12-17 14:05+0100\n"
 "Last-Translator: Alexander Shopov <ash@kambanaria.org>\n"
 "Language-Team: Bulgarian <dict@fsa-bg.org>\n"
 "Language: bg\n"
@@ -352,7 +352,7 @@ msgstr "Неуспешно прекъсване на връзката към с�
 
 #: daemon/gvfsafpserver.c:1357 daemon/gvfsafpserver.c:1733
 msgid "Unable to connect to the server. A communication problem occurred."
-msgstr "Неуспешна връзка към сървъра „%s“ — проблем с комуникацията."
+msgstr "Неуспешна връзка към сървъра. Проблем с комуникацията."
 
 #: daemon/gvfsafpserver.c:1692
 msgid "Identification not found."
@@ -511,7 +511,7 @@ msgstr "Местеният обект не съществува"
 
 #: daemon/gvfsafpvolume.c:1495
 msgid "Server doesn’t support the FPCopyFile operation"
-msgstr "Сървърът нe поддържа операцията „FPCopyFile“ (копиране на файлове)"
+msgstr "Сървърът не поддържа операцията „FPCopyFile“ (копиране на файлове)"
 
 #: daemon/gvfsafpvolume.c:1499
 msgid "Unable to open source file for reading"
@@ -1894,7 +1894,7 @@ msgstr "Отхвърлен сертификат."
 
 #: daemon/gvfsdaemonutils.c:261
 msgid "The certificate’s algorithm is considered insecure."
-msgstr "Алгоритъмът на сeртификата се счита за несигурен."
+msgstr "Алгоритъмът на сертификата се счита за несигурен."
 
 #: daemon/gvfsdaemonutils.c:263
 msgid "Error occurred when validating the certificate."
