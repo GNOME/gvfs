@@ -3240,9 +3240,11 @@ update_mountinfo (void)
   if (!first)
     {
       pfd.fd = mountinfo_fd;
-      pfd.events = G_IO_IN | G_IO_OUT | G_IO_PRI;
+      pfd.events = G_IO_PRI;
       pfd.revents = 0;
-      res = g_poll (&pfd, 1, 0);
+      do
+        res = g_poll (&pfd, 1, 0);
+      while (res == -1 && errno == EINTR);
       if (res == 0)
 	return;
     }
