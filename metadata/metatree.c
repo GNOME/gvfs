@@ -3003,13 +3003,15 @@ struct _MetaLookupCache {
 };
 
 
+/* Returns the tree name, or NULL if the lookup failed. */
 static const char *
 get_tree_for_device (MetaLookupCache *cache,
 		     dev_t device)
 {
   gchar *res = NULL;
 
-  if (device != cache->last_device)
+  /* A non-NULL last_device_tree means that last_device is populated. */
+  if (cache->last_device_tree == NULL || device != cache->last_device)
     {
       GError *error = NULL;
       GVfsMetadata *metadata_proxy;
@@ -3025,13 +3027,24 @@ get_tree_for_device (MetaLookupCache *cache,
 
       if (error)
         {
-	  if (!g_error_matches (error, G_DBUS_ERROR, G_DBUS_ERROR_UNKNOWN_METHOD))
-	    g_warning ("Error: %s\n", error->message);
+          if (!g_error_matches (error, G_DBUS_ERROR, G_DBUS_ERROR_UNKNOWN_METHOD))
+            {
+              g_warning ("Error: %s\n", error->message);
+              g_error_free (error);
+              g_free (res);
+              return NULL;
+            }
           g_error_free (error);
         }
+      else if (metadata_proxy == NULL)
+        {
+          g_free (res);
+          return NULL;
+        }
 
-      if (res && res[0] == '\0')
-        g_clear_pointer (&res, g_free);
+      if (res == NULL)
+        res = g_strdup ("");
+
       cache->last_device = device;
       g_free (cache->last_device_tree);
       cache->last_device_tree = res;
@@ -3537,8 +3550,13 @@ meta_lookup_cache_lookup_path (MetaLookupCache *cache,
     }
 
   treename = get_tree_for_device (cache, device);
+  if (treename == NULL)
+    {
+      g_free (expanded);
+      return NULL;
+    }
 
-  if (treename)
+  if (*treename != 0)
     {
       mountpoint = find_mountpoint_for (cache,
 					expanded,
@@ -3550,11 +3568,11 @@ meta_lookup_cache_lookup_path (MetaLookupCache *cache,
 	{
 	  /* Fall back to root */
 	  g_free (prefix);
-	  treename = NULL;
+          treename = "";
 	}
     }
 
-  if (!treename)
+  if (*treename == 0)
     {
       treename = "root";
       prefix = g_strdup (expanded);
