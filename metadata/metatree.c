@@ -3003,47 +3003,100 @@ struct _MetaLookupCache {
 };
 
 
+#ifdef __linux__
+static gboolean mountinfo_initialized = FALSE;
+static int mountinfo_fd = -1;
+static guint64 mountinfo_generation = 0;
+static GHashTable *device_tree_cache = NULL;
+G_LOCK_DEFINE_STATIC (mountinfo);
+static void update_mountinfo (void);
+#endif
+
 /* Returns the tree name, or NULL if the lookup failed. */
 static const char *
 get_tree_for_device (MetaLookupCache *cache,
 		     dev_t device)
 {
   gchar *res = NULL;
+#ifdef __linux__
+  guint64 generation = 0;
+  guint64 key = (guint64) device;
+#endif
 
   /* A non-NULL last_device_tree means that last_device is populated. */
   if (cache->last_device_tree == NULL || device != cache->last_device)
     {
-      GError *error = NULL;
-      GVfsMetadata *metadata_proxy;
+#ifdef __linux__
+      G_LOCK (mountinfo);
 
-      metadata_proxy = meta_tree_get_metadata_proxy ();
-      if (metadata_proxy != NULL)
-        gvfs_metadata_call_get_tree_from_device_sync (metadata_proxy,
-                                                      major (device),
-                                                      minor (device),
-                                                      &res,
-                                                      NULL,
-                                                      &error);
+      update_mountinfo ();
 
-      if (error)
+      if (mountinfo_fd != -1)
         {
-          if (!g_error_matches (error, G_DBUS_ERROR, G_DBUS_ERROR_UNKNOWN_METHOD))
+          const char *tree;
+
+          if (device_tree_cache == NULL)
+            device_tree_cache = g_hash_table_new_full (g_int64_hash,
+                                                       g_int64_equal,
+                                                       g_free,
+                                                       g_free);
+
+          generation = mountinfo_generation;
+          tree = g_hash_table_lookup (device_tree_cache, &key);
+          if (tree != NULL)
+            res = g_strdup (tree);
+        }
+
+      G_UNLOCK (mountinfo);
+#endif
+
+      if (res == NULL)
+        {
+          GError *error = NULL;
+          GVfsMetadata *metadata_proxy;
+
+          metadata_proxy = meta_tree_get_metadata_proxy ();
+          if (metadata_proxy != NULL)
+            gvfs_metadata_call_get_tree_from_device_sync (metadata_proxy,
+                                                          major (device),
+                                                          minor (device),
+                                                          &res,
+                                                          NULL,
+                                                          &error);
+
+          if (error)
             {
-              g_warning ("Error: %s\n", error->message);
+              if (!g_error_matches (error, G_DBUS_ERROR, G_DBUS_ERROR_UNKNOWN_METHOD))
+                {
+                  g_warning ("Error: %s\n", error->message);
+                  g_error_free (error);
+                  g_free (res);
+                  return NULL;
+                }
               g_error_free (error);
+            }
+          else if (metadata_proxy == NULL)
+            {
               g_free (res);
               return NULL;
             }
-          g_error_free (error);
-        }
-      else if (metadata_proxy == NULL)
-        {
-          g_free (res);
-          return NULL;
-        }
 
-      if (res == NULL)
-        res = g_strdup ("");
+          if (res == NULL)
+            res = g_strdup ("");
+
+#ifdef __linux__
+          G_LOCK (mountinfo);
+
+          /* The mount table might have changed while the D-Bus call was running */
+          update_mountinfo ();
+          if (mountinfo_fd != -1 && mountinfo_generation == generation)
+            g_hash_table_replace (device_tree_cache,
+                                  g_memdup2 (&key, sizeof key),
+                                  g_strdup (res));
+
+          G_UNLOCK (mountinfo);
+#endif
+        }
 
       cache->last_device = device;
       g_free (cache->last_device_tree);
@@ -3061,10 +3114,7 @@ typedef struct {
   char *root;
 } MountinfoEntry;
 
-static gboolean mountinfo_initialized = FALSE;
-static int mountinfo_fd = -1;
 static MountinfoEntry *mountinfo_roots = NULL;
-G_LOCK_DEFINE_STATIC (mountinfo);
 
 /* We want to avoid mmap and stat as these are not ideal
    operations for a proc file */
@@ -3248,6 +3298,11 @@ update_mountinfo (void)
       if (res == 0)
 	return;
     }
+
+  /* The mount table changed, so drop the cached device to tree mappings. */
+  mountinfo_generation++;
+  if (device_tree_cache != NULL)
+    g_hash_table_remove_all (device_tree_cache);
 
   free_mountinfo ();
   contents = read_contents (mountinfo_fd);
