@@ -3549,31 +3549,31 @@ meta_lookup_cache_lookup_path (MetaLookupCache *cache,
       goto found;
     }
 
+  mountpoint = find_mountpoint_for (cache,
+                                    expanded,
+                                    device,
+                                    &prefix);
+
+  if (mountpoint == NULL ||
+      strcmp (mountpoint, "/") == 0)
+    {
+      g_free (prefix);
+      treename = "root";
+      prefix = g_strdup (expanded);
+      goto found;
+    }
+
   treename = get_tree_for_device (cache, device);
   if (treename == NULL)
     {
+      g_free (prefix);
       g_free (expanded);
       return NULL;
     }
 
-  if (*treename != 0)
-    {
-      mountpoint = find_mountpoint_for (cache,
-					expanded,
-					device,
-					&prefix);
-
-      if (mountpoint == NULL ||
-	  strcmp (mountpoint, "/") == 0)
-	{
-	  /* Fall back to root */
-	  g_free (prefix);
-          treename = "";
-	}
-    }
-
   if (*treename == 0)
     {
+      g_free (prefix);
       treename = "root";
       prefix = g_strdup (expanded);
     }
