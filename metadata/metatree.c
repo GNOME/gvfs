@@ -1539,6 +1539,7 @@ meta_tree_has_path_locked (MetaTree   *tree,
                            const char *path)
 {
   gboolean found = FALSE;
+  MetaFileDirEnt *dirent;
   char *res_path;
 
   res_path = meta_journal_iterate (tree->journal,
@@ -1549,9 +1550,28 @@ meta_tree_has_path_locked (MetaTree   *tree,
   if (res_path == NULL)
     return found;
 
-  found = (meta_tree_lookup (tree, res_path) != NULL);
+  dirent = meta_tree_lookup (tree, res_path);
   g_free (res_path);
-  return found;
+
+  if (dirent == NULL)
+    return FALSE;
+
+  /* The root dirent always exists, check children and keys. */
+  if (dirent == tree->root)
+    {
+      MetaFileDir *dir = NULL;
+      MetaFileData *data = NULL;
+
+      if (dirent->children != 0)
+        dir = verify_children_block (tree, dirent->children);
+      if (dirent->metadata != 0)
+        data = verify_metadata_block (tree, dirent->metadata);
+
+      return (dir != NULL && GUINT32_FROM_BE (dir->num_children) > 0) ||
+             (data != NULL && GUINT32_FROM_BE (data->num_keys) > 0);
+    }
+
+  return TRUE;
 }
 
 gboolean

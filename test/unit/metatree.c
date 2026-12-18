@@ -24,11 +24,13 @@ test_has_path_and_noop_remove (void)
   g_assert_nonnull (tree);
 
   /* Empty tree has no paths */
+  g_assert_false (meta_tree_has_path (tree, "/"));
   g_assert_false (meta_tree_has_path (tree, "/a/b/c"));
   g_assert_false (meta_tree_has_path (tree, "/a"));
 
   /* Set a key in journal (not flushed yet) */
   g_assert_true (meta_tree_set_string (tree, "/a/b/c", "test-key", "val1"));
+  g_assert_true (meta_tree_has_path (tree, "/"));
   g_assert_true (meta_tree_has_path (tree, "/a/b/c"));
   g_assert_true (meta_tree_has_path (tree, "/a/b"));
   g_assert_true (meta_tree_has_path (tree, "/a"));
@@ -37,6 +39,7 @@ test_has_path_and_noop_remove (void)
 
   /* Flush to base metatree file */
   g_assert_true (meta_tree_flush (tree));
+  g_assert_true (meta_tree_has_path (tree, "/"));
   g_assert_true (meta_tree_has_path (tree, "/a/b/c"));
   g_assert_true (meta_tree_has_path (tree, "/a/b"));
   g_assert_false (meta_tree_has_path (tree, "/unrelated/path"));
@@ -100,7 +103,8 @@ test_has_path_and_noop_remove (void)
   g_assert_false (meta_tree_has_path (tree, "/dest/sub/c"));
 
   /* /x was cleared by copying /empty over it, and the empty /a node is still
-   * present in the tree. */
+   * present in the tree. The pending journal keeps the root conservatively
+   * non-empty because of the COPY entry, so check "/" only after a flush. */
   g_assert_false (meta_tree_has_path (tree, "/x"));
   g_assert_true (meta_tree_has_path (tree, "/a"));
 
@@ -110,6 +114,8 @@ test_has_path_and_noop_remove (void)
   g_assert_true (changed);
   g_assert_true (meta_tree_flush (tree));
 
+  /* A completely empty flushed tree has no paths, not even "/" */
+  g_assert_false (meta_tree_has_path (tree, "/"));
   g_assert_false (meta_tree_has_path (tree, "/a"));
   g_assert_false (meta_tree_has_path (tree, "/a/b"));
   g_assert_false (meta_tree_has_path (tree, "/dest"));
