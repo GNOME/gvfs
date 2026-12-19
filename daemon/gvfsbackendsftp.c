@@ -394,17 +394,83 @@ look_for_stderr_errors (Connection *conn, GError **error)
     }
 }
 
+static gchar *
+read_systemd_user_environment_value (const gchar *key)
+{
+  g_autoptr (GDBusConnection) conn = NULL;
+  g_autoptr (GError) error = NULL;
+  g_autoptr (GVariant) reply = NULL;
+  g_autoptr (GVariant) value = NULL;
+  GVariantIter iter;
+  const gchar *env;
+  gsize key_len;
+  gchar *res;
+
+  conn = g_bus_get_sync (G_BUS_TYPE_SESSION, NULL, &error);
+  if (!conn)
+    {
+      g_warning ("Failed to connect to the D-BUS daemon: %s (%s, %d).",
+                 error->message, g_quark_to_string (error->domain), error->code);
+      return NULL;
+    }
+
+  reply = g_dbus_connection_call_sync (conn,
+                                       "org.freedesktop.systemd1",
+                                       "/org/freedesktop/systemd1",
+                                       "org.freedesktop.DBus.Properties",
+                                       "Get",
+                                       g_variant_new ("(ss)",
+                                                      "org.freedesktop.systemd1.Manager",
+                                                      "Environment"),
+                                       G_VARIANT_TYPE ("(v)"),
+                                       G_DBUS_CALL_FLAGS_NONE,
+                                       -1,
+                                       NULL,
+                                       NULL);
+
+  if (reply == NULL)
+    return NULL;
+
+  g_variant_get (reply, "(v)", &value);
+
+  res = NULL;
+  key_len = strlen (key);
+  if (g_variant_is_of_type (value, G_VARIANT_TYPE ("as")))
+    {
+      g_variant_iter_init (&iter, value);
+      while (g_variant_iter_next (&iter, "&s", &env))
+        {
+          if (g_str_has_prefix (env, key) && env[key_len] == '=')
+            {
+              res = g_strdup (env + key_len + 1);
+              break;
+            }
+        }
+    }
+
+  return res;
+}
+
 static void
 setup_ssh_environment (void)
 {
+  g_autofree gchar *env = NULL;
   const gchar *ssh_auth_sock;
 
   ssh_auth_sock = g_getenv ("SSH_AUTH_SOCK");
   if (ssh_auth_sock && ssh_auth_sock[0])
     return;
 
+  env = read_systemd_user_environment_value ("SSH_AUTH_SOCK");
+  if (env && env[0])
+    {
+      g_setenv ("SSH_AUTH_SOCK", env, TRUE);
+      return;
+    }
+
   g_warning ("Failed to obtain SSH_AUTH_SOCK. Set SSH_AUTH_SOCK in the GVfs "
-             "activation environment.");
+             "activation environment, or make sure the SSH agent exports it "
+             "to the systemd user manager.");
 }
 
 static char **

@@ -32,6 +32,13 @@ using standard `GMountOperation` object.
 All daemons are listening to session bus changes and will exit once the bus is
 torn down. Should this not be true, please file a bug.
 
+### SSH agent integration
+
+SFTP uses the runtime `SSH_AUTH_SOCK` inherited from `gvfsd`. When it is unset
+or empty, the value is looked up in the systemd user manager environment.
+This makes the agent chosen by the desktop session available even if `gvfsd`
+started before the agent exported its socket.
+
 ## Environment variables
 
 See also
