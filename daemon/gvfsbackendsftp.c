@@ -394,90 +394,17 @@ look_for_stderr_errors (Connection *conn, GError **error)
     }
 }
 
-static gchar*
-read_dbus_string_dict_value (GVariant *args, const gchar *key)
-{
-  GVariant *a;
-  GVariantIter iter;
-  const gchar *str, *val;
-  gchar *res;
-  
-  if (! g_variant_is_of_type (args, G_VARIANT_TYPE ("(a{ss})")))
-    return NULL;
-  
-  g_variant_get (args, "(@a{ss})", &a);
-  
-  res = NULL;
-  g_variant_iter_init (&iter, a);
-  while (g_variant_iter_next (&iter, "{&s&s}", &str, &val))
-    {
-      if (g_strcmp0 (str, key) == 0)
-        {
-          res = g_strdup (val);
-          break;
-        }
-    }
-  
-  g_variant_unref (a);
-  
-  return res;
-}
-
 static void
 setup_ssh_environment (void)
 {
-  GDBusConnection *conn;
-  GError *error;
-  GVariant *iter;
-  gchar *env;
   const gchar *ssh_auth_sock;
 
   ssh_auth_sock = g_getenv ("SSH_AUTH_SOCK");
   if (ssh_auth_sock && ssh_auth_sock[0])
     return;
 
-  error = NULL;
-  conn = g_bus_get_sync (G_BUS_TYPE_SESSION, NULL, &error);
-  if (! conn)
-    {
-      g_warning ("Failed to obtain SSH_AUTH_SOCK from GNOME Keyring: %s (%s, %d). "
-                 "Set SSH_AUTH_SOCK in the GVfs activation environment, or configure "
-                 "systemd_ssh_agent_unit at build time.",
-                 error->message, g_quark_to_string (error->domain), error->code);
-      g_error_free (error);
-      return;
-    }
-
-  iter = g_dbus_connection_call_sync (conn,
-                                      "org.gnome.keyring",
-                                      "/org/gnome/keyring/daemon",
-                                      "org.gnome.keyring.Daemon",
-                                      "GetEnvironment",
-                                      NULL,
-                                      NULL,
-                                      G_DBUS_CALL_FLAGS_NONE,
-                                      -1,
-                                      NULL,
-                                      &error);
-  if (! iter)
-    {
-      g_dbus_error_strip_remote_error (error);
-      g_warning ("Failed to obtain SSH_AUTH_SOCK from GNOME Keyring: %s (%s, %d). "
-                 "Set SSH_AUTH_SOCK in the GVfs activation environment, or configure "
-                 "systemd_ssh_agent_unit at build time.",
-                 error->message, g_quark_to_string (error->domain), error->code);
-      g_error_free (error);
-    }
-  else
-    {
-      env = read_dbus_string_dict_value (iter, "SSH_AUTH_SOCK");
-      if (env && env[0])
-        g_setenv ("SSH_AUTH_SOCK", env, TRUE);
-      g_free (env);
-      g_variant_unref (iter);
-    }
-  
-  g_object_unref (conn);
+  g_warning ("Failed to obtain SSH_AUTH_SOCK. Set SSH_AUTH_SOCK in the GVfs "
+             "activation environment.");
 }
 
 static char **
