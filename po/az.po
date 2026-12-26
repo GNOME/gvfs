@@ -2,197 +2,163 @@
 # Copyright (C) 2026 gvfs's COPYRIGHT HOLDER
 # This file is distributed under the same license as the gvfs package.
 # Nicat Xalid <nicat.m@pm.me>, 2026.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gvfs master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gvfs/issues/\n"
-"POT-Creation-Date: 2026-10-16 08:47+0000\n"
-"PO-Revision-Date: 2026-11-16 15:59+0400\n"
-"Last-Translator: \n"
-"Language-Team: Azerbaijani <Azerbaijani>\n"
+"POT-Creation-Date: 2026-12-16 10:13+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.10\n"
 
-#: client/gdaemonfile.c:415 client/gdaemonfile.c:707 client/gdaemonfile.c:2011
-#: daemon/gvfsftpfile.c:90 daemon/gvfsftpfile.c:125 daemon/gvfsftpfile.c:190
+#: client/gdaemonfile.c:415 client/gdaemonfile.c:707 client/gdaemonfile.c:2011 daemon/gvfsftpfile.c:90 daemon/gvfsftpfile.c:125 daemon/gvfsftpfile.c:190
 msgid "Filename contains invalid characters."
-msgstr ""
+msgstr "Fayl adında etibarsız simvollar var."
 
 #: client/gdaemonfile.c:444
 msgid "Operation not supported, files on different mounts"
-msgstr ""
+msgstr "Əməliyyat dəstəklənmir, fayllar fərqli qoşulma nöqtələrindədir"
 
-#: client/gdaemonfile.c:1060 client/gdaemonfile.c:3104
-#: client/gvfsiconloadable.c:366 daemon/gvfsjobopenforread.c:183
-#: daemon/gvfsjobopenforwrite.c:356
+#: client/gdaemonfile.c:1060 client/gdaemonfile.c:3104 client/gvfsiconloadable.c:366 daemon/gvfsjobopenforread.c:183 daemon/gvfsjobopenforwrite.c:356
 msgid "Couldn’t get stream file descriptor"
-msgstr ""
+msgstr "Axının fayl deskriptorunu almaq mümkün olmadı"
 
-#: client/gdaemonfile.c:1176 client/gdaemonfile.c:1248
-#: client/gvfsiconloadable.c:147
+#: client/gdaemonfile.c:1176 client/gdaemonfile.c:1248 client/gvfsiconloadable.c:147
 msgid "Didn’t get stream file descriptor"
-msgstr ""
+msgstr "Axının fayl deskriptoru alınmadı"
 
 #: client/gdaemonfile.c:1373
 #, c-format
 msgid "Invalid return value from %s"
-msgstr ""
+msgstr "%s etibarsız dəyər qaytardı"
 
 #. translators: this is an error message when there is no user visible "mount" object
 #. corresponding to a particular path/uri
 #: client/gdaemonfile.c:2233 client/gdaemonfile.c:3370
 msgid "Could not find enclosing mount"
-msgstr ""
+msgstr "Yerləşdiyi qoşulma nöqtəsini tapmaq mümkün olmadı"
 
 #: client/gdaemonfile.c:2265
 #, c-format
 msgid "Invalid filename %s"
-msgstr ""
+msgstr "Etibarsız fayl adı: %s"
 
-#: client/gdaemonfile.c:2579 client/gdaemonfile.c:2589
-#: client/gdaemonfile.c:2611 client/gdaemonvfs.c:1234 client/gdaemonvfs.c:1255
-#: client/gdaemonvfs.c:1266 client/gdaemonvfs.c:1298
+#: client/gdaemonfile.c:2579 client/gdaemonfile.c:2589 client/gdaemonfile.c:2611 client/gdaemonvfs.c:1270 client/gdaemonvfs.c:1291 client/gdaemonvfs.c:1302 client/gdaemonvfs.c:1334
 #, c-format
 msgid "Error setting file metadata: %s"
-msgstr ""
+msgstr "Faylın metaməlumatları təyin edilərkən xəta: %s"
 
-#: client/gdaemonfile.c:2580 client/gdaemonvfs.c:1256
+#: client/gdaemonfile.c:2580 client/gdaemonvfs.c:1292
 msgid "can’t open metadata tree"
-msgstr ""
+msgstr "metaməlumat ağacını açmaq olmur"
 
-#: client/gdaemonfile.c:2590 client/gdaemonvfs.c:1267
+#: client/gdaemonfile.c:2590 client/gdaemonvfs.c:1303
 msgid "can’t get metadata proxy"
-msgstr ""
+msgstr "metaməlumat proksisini almaq olmur"
 
-#: client/gdaemonfile.c:2612 client/gdaemonvfs.c:1299
+#: client/gdaemonfile.c:2612 client/gdaemonvfs.c:1335
 msgid "values must be string or list of strings"
-msgstr ""
+msgstr "dəyərlər sətir və ya sətirlər siyahısı olmalıdır"
 
-#: client/gdaemonfileinputstream.c:544 client/gdaemonfileinputstream.c:552
-#: client/gdaemonfileinputstream.c:1686 client/gdaemonfileinputstream.c:1695
-#: client/gdaemonfileoutputstream.c:495 client/gdaemonfileoutputstream.c:503
-#: client/gdaemonfileoutputstream.c:1433 client/gdaemonfileoutputstream.c:1442
+#: client/gdaemonfileinputstream.c:544 client/gdaemonfileinputstream.c:552 client/gdaemonfileinputstream.c:1686 client/gdaemonfileinputstream.c:1695 client/gdaemonfileoutputstream.c:495 client/gdaemonfileoutputstream.c:503 client/gdaemonfileoutputstream.c:1433 client/gdaemonfileoutputstream.c:1442
 #, c-format
 msgid "Error in stream protocol: %s"
 msgstr "Axın protokolunda xəta: %s"
 
-#: client/gdaemonfileinputstream.c:552 client/gdaemonfileinputstream.c:1695
-#: client/gdaemonfileoutputstream.c:503 client/gdaemonfileoutputstream.c:1442
-#: daemon/gvfsbackendmtp.c:2515 daemon/gvfsbackendmtp.c:2964
+#: client/gdaemonfileinputstream.c:552 client/gdaemonfileinputstream.c:1695 client/gdaemonfileoutputstream.c:503 client/gdaemonfileoutputstream.c:1442 daemon/gvfsbackendmtp.c:2515 daemon/gvfsbackendmtp.c:2964
 msgid "End of stream"
 msgstr "Axının sonu"
 
-#: client/gdaemonfileinputstream.c:649 client/gdaemonfileinputstream.c:802
-#: client/gdaemonfileinputstream.c:922 client/gdaemonfileinputstream.c:1173
-#: client/gdaemonfileinputstream.c:1418 client/gdaemonfileoutputstream.c:553
-#: client/gdaemonfileoutputstream.c:731 client/gdaemonfileoutputstream.c:926
-#: client/gdaemonfileoutputstream.c:1092 client/gdaemonfileoutputstream.c:1274
-#: daemon/gvfsbackendsftp.c:5569 daemon/gvfsbackendsmb.c:1175
-#: daemon/gvfsbackendtest.c:92 daemon/gvfsbackendtest.c:125
-#: daemon/gvfsbackendtest.c:188 daemon/gvfschannel.c:347
-#: daemon/gvfsftptask.c:224
+#: client/gdaemonfileinputstream.c:649 client/gdaemonfileinputstream.c:802 client/gdaemonfileinputstream.c:922 client/gdaemonfileinputstream.c:1173 client/gdaemonfileinputstream.c:1418 client/gdaemonfileoutputstream.c:553 client/gdaemonfileoutputstream.c:731 client/gdaemonfileoutputstream.c:926 client/gdaemonfileoutputstream.c:1092 client/gdaemonfileoutputstream.c:1274 daemon/gvfsbackendsftp.c:5569 daemon/gvfsbackendsmb.c:1175 daemon/gvfsbackendtest.c:92 daemon/gvfsbackendtest.c:125 daemon/gvfsbackendtest.c:188 daemon/gvfschannel.c:347 daemon/gvfsftptask.c:224
 msgid "Operation was cancelled"
-msgstr "Əməliyyat ləğv edildi"
+msgstr "Əməliyyatdan imtina edildi"
 
 #: client/gdaemonfileinputstream.c:1355 client/gdaemonfileoutputstream.c:1035
 msgid "Seek not supported on stream"
-msgstr ""
+msgstr "Axında mövqe dəyişmə dəstəklənmir"
 
 #: client/gdaemonfileoutputstream.c:1204
 msgid "Truncate not supported on stream"
-msgstr ""
+msgstr "Axında kəsmə dəstəklənmir"
 
-#: client/gdaemonvfs.c:780
+#: client/gdaemonvfs.c:816
 #, c-format
 msgid "Error while getting mount info: %s"
-msgstr ""
+msgstr "Qoşulma məlumatı alınarkən xəta: %s"
 
-#: client/gvfsdaemondbus.c:292 client/gvfsdaemondbus.c:666
-#: daemon/gvfsafpvolume.c:394 daemon/gvfsafpvolume.c:655
-#: daemon/gvfsafpvolume.c:799 daemon/gvfsafpvolume.c:981
-#: daemon/gvfsafpvolume.c:1165 daemon/gvfsafpvolume.c:1340
-#: daemon/gvfsafpvolume.c:1492 daemon/gvfsafpvolume.c:1914
-#: daemon/gvfsafpvolume.c:2035 daemon/gvfsafpvolume.c:2190
-#: daemon/gvfsafpvolume.c:2403 daemon/gvfsbackendadmin.c:150
-#: daemon/gvfsbackendafc.c:166 daemon/gvfsbackendgoogle.c:256
-#: daemon/gvfsbackendsftp.c:353 daemon/gvfsbackendsftp.c:1155
-#: daemon/gvfsbackendsftp.c:2255 daemon/gvfsftptask.c:444 daemon/mount.c:437
+#: client/gvfsdaemondbus.c:292 client/gvfsdaemondbus.c:666 daemon/gvfsafpvolume.c:394 daemon/gvfsafpvolume.c:655 daemon/gvfsafpvolume.c:799 daemon/gvfsafpvolume.c:981 daemon/gvfsafpvolume.c:1165 daemon/gvfsafpvolume.c:1340 daemon/gvfsafpvolume.c:1492 daemon/gvfsafpvolume.c:1914 daemon/gvfsafpvolume.c:2035 daemon/gvfsafpvolume.c:2190 daemon/gvfsafpvolume.c:2403 daemon/gvfsbackendadmin.c:150 daemon/gvfsbackendafc.c:166 daemon/gvfsbackendgoogle.c:256 daemon/gvfsbackendsftp.c:353 daemon/gvfsbackendsftp.c:1155 daemon/gvfsbackendsftp.c:2255 daemon/gvfsftptask.c:444 daemon/mount.c:437
 #, c-format
 msgid "Permission denied"
-msgstr ""
+msgstr "İcazə verilmədi"
 
 #: common/gvfsdaemonprotocol.c:358
 msgid "Invalid file info format"
-msgstr ""
+msgstr "Etibarsız fayl məlumatı formatı"
 
 #: common/gvfsdnssdresolver.c:216
 #, c-format
 msgid "Error initializing Avahi: %s"
-msgstr "Avahi başladılarkən xəta: %s"
+msgstr "Avahi hazırlanarkən xəta: %s"
 
 #. Translators:
 #. * - the first %s refers to the service type
 #. * - the second %s refers to the service name
 #. * - the third %s refers to the domain
-#.
 #: common/gvfsdnssdresolver.c:1144
 #, c-format
 msgid "Error resolving “%s” service “%s” on domain “%s”"
-msgstr ""
+msgstr "“%3$s” domenində “%1$s” “%2$s” xidməti müəyyən edilərkən xəta"
 
 #. Translators:
 #. * - the first %s refers to the service type
 #. * - the second %s refers to the service name
 #. * - the third %s refers to the domain
 #. * - the fourth %s refers to the required TXT keys
-#.
 #: common/gvfsdnssdresolver.c:1168
 #, c-format
-msgid ""
-"Error resolving “%s” service “%s” on domain “%s”. One or more TXT records "
-"are missing. Keys required: “%s”."
-msgstr ""
+msgid "Error resolving “%s” service “%s” on domain “%s”. One or more TXT records are missing. Keys required: “%s”."
+msgstr "“%3$s” domenində “%1$s” “%2$s” xidməti müəyyən edilərkən xəta. Bir və ya bir neçə TXT yazısı çatışmır. Tələb olunan açarlar: “%4$s”."
 
 #. Translators:
 #. * - the first %s refers to the service type
 #. * - the second %s refers to the service name
 #. * - the third %s refers to the domain
-#.
 #: common/gvfsdnssdresolver.c:1183
 #, c-format
 msgid "Timed out resolving “%s” service “%s” on domain “%s”"
-msgstr ""
+msgstr "“%3$s” domenində “%1$s” “%2$s” xidməti müəyyən edilərkən vaxt aşımı"
 
 #: common/gvfsdnssdresolver.c:1223
 msgid "Error initializing Avahi resolver"
-msgstr ""
+msgstr "Avahi müəyyənedicisi hazırlanarkən xəta"
 
-#: common/gvfsdnssdutils.c:233 common/gvfsdnssdutils.c:263
-#: common/gvfsdnssdutils.c:280
+#: common/gvfsdnssdutils.c:233 common/gvfsdnssdutils.c:263 common/gvfsdnssdutils.c:280
 #, c-format
 msgid "Malformed DNS-SD encoded_triple “%s”"
-msgstr ""
+msgstr "Yanlış formalı DNS-SD encoded_triple “%s”"
 
 #: common/gvfsicon.c:250
 #, c-format
 msgid "Can’t handle version %d of GVfsIcon encoding"
-msgstr ""
+msgstr "GVfsIcon kodlaşdırmasının %d versiyasını emal etmək olmur"
 
 #: common/gvfsicon.c:260
 msgid "Malformed input data for GVfsIcon"
-msgstr ""
+msgstr "GVfsIcon üçün yanlış formalı giriş verilənləri"
 
 #. translators: This is the default daemon's application name,
 #. * the %s is the type of the backend, like "FTP"
 #: daemon/daemon-main.c:100
 #, c-format
 msgid "%s File System Service"
-msgstr "%s fayl sistem servisi"
+msgstr "%s fayl sistemi xidməti"
 
 #: daemon/daemon-main.c:178
 #, c-format
@@ -202,143 +168,107 @@ msgstr "Xəta: %s"
 #: daemon/daemon-main.c:236
 #, c-format
 msgid "Usage: %s --spawner dbus-id object_path"
-msgstr ""
+msgstr "İstifadə: %s --spawner dbus-id obyekt_yolu"
 
 #: daemon/daemon-main.c:260 daemon/daemon-main.c:278
 #, c-format
 msgid "Usage: %s key=value key=value …"
-msgstr ""
+msgstr "İstifadə: %s açar=dəyər açar=dəyər …"
 
 #: daemon/daemon-main.c:276
 #, c-format
 msgid "No mount type specified"
-msgstr "Birləşdirmə növü göstərilməyib"
+msgstr "Qoşma növü göstərilməyib"
 
 #: daemon/daemon-main.c:308
 #, c-format
 msgid "mountpoint for %s already running"
-msgstr ""
+msgstr "%s üçün qoşulma nöqtəsi artıq işləyir"
 
 #: daemon/daemon-main.c:337
 msgid "error starting mount daemon"
-msgstr ""
+msgstr "qoşma xidməti başladılarkən xəta"
 
 #: daemon/gvfsafpconnection.c:792
 msgid "The connection is not opened"
-msgstr ""
+msgstr "Bağlantı açıq deyil"
 
 #: daemon/gvfsafpconnection.c:799 daemon/gvfsftptask.c:280
 msgid "The connection is closed"
-msgstr ""
+msgstr "Bağlantı bağlıdır"
 
 #: daemon/gvfsafpconnection.c:902 daemon/gvfsafpconnection.c:1005
 msgid "Got EOS"
-msgstr ""
+msgstr "Axının sonu alındı"
 
-#: daemon/gvfsafpconnection.c:1163 daemon/gvfsafpconnection.c:1200
-#: daemon/gvfsafpconnection.c:1242 daemon/gvfsftptask.c:404
+#: daemon/gvfsafpconnection.c:1163 daemon/gvfsafpconnection.c:1200 daemon/gvfsafpconnection.c:1242 daemon/gvfsftptask.c:404
 msgid "Host closed connection"
-msgstr ""
+msgstr "Host bağlantını bağladı"
 
-#: daemon/gvfsafpconnection.c:1269 daemon/gvfsbackendgoogle.c:3584
-#: daemon/gvfsbackendmtp.c:2582 daemon/gvfsbackendsftp.c:745
-#: daemon/gvfsbackendsftp.c:757 daemon/gvfsbackendsftp.c:1589
-#: daemon/gvfsbackendsftp.c:2430 daemon/gvfsbackendsftp.c:2835
-#: daemon/gvfsbackendsftp.c:2899 daemon/gvfsbackendsftp.c:2907
-#: daemon/gvfsbackendsftp.c:2917 daemon/gvfsbackendsftp.c:2975
-#: daemon/gvfsbackendsftp.c:3068 daemon/gvfsbackendsftp.c:3120
-#: daemon/gvfsbackendsftp.c:3175 daemon/gvfsbackendsftp.c:3254
-#: daemon/gvfsbackendsftp.c:3371 daemon/gvfsbackendsftp.c:3531
-#: daemon/gvfsbackendsftp.c:3651 daemon/gvfsbackendsftp.c:3663
-#: daemon/gvfsbackendsftp.c:3733 daemon/gvfsbackendsftp.c:3803
-#: daemon/gvfsbackendsftp.c:3861 daemon/gvfsbackendsftp.c:3881
-#: daemon/gvfsbackendsftp.c:4073 daemon/gvfsbackendsftp.c:4107
-#: daemon/gvfsbackendsftp.c:4165 daemon/gvfsbackendsftp.c:4227
-#: daemon/gvfsbackendsftp.c:4298 daemon/gvfsbackendsftp.c:4573
-#: daemon/gvfsbackendsftp.c:4644 daemon/gvfsbackendsftp.c:4779
-#: daemon/gvfsbackendsftp.c:4892 daemon/gvfsbackendsftp.c:4954
-#: daemon/gvfsbackendsftp.c:4991 daemon/gvfsbackendsftp.c:5019
-#: daemon/gvfsbackendsftp.c:5133 daemon/gvfsbackendsftp.c:5189
-#: daemon/gvfsbackendsftp.c:5230 daemon/gvfsbackendsftp.c:5266
-#: daemon/gvfsbackendsftp.c:5302 daemon/gvfsbackendsftp.c:5317
-#: daemon/gvfsbackendsftp.c:5332 daemon/gvfsbackendsftp.c:5427
-#: daemon/gvfsbackendsftp.c:5495 daemon/gvfsbackendsftp.c:5702
-#: daemon/gvfsbackendsftp.c:5739 daemon/gvfsbackendsftp.c:5857
-#: daemon/gvfsbackendsftp.c:5943 daemon/gvfsbackendsftp.c:6027
-#: daemon/gvfsbackendsftp.c:6070 daemon/gvfsbackendsftp.c:6074
-#: daemon/gvfsbackendsftp.c:6191 daemon/gvfsbackendsftp.c:6195
-#: daemon/gvfsbackendsftp.c:6446 daemon/gvfsbackendsftp.c:6669
-#: daemon/gvfsbackendsftp.c:6689 daemon/gvfsbackendsftp.c:6827
-#: daemon/gvfsbackendsftp.c:6855
+#: daemon/gvfsafpconnection.c:1269 daemon/gvfsbackendgoogle.c:3584 daemon/gvfsbackendmtp.c:2582 daemon/gvfsbackendsftp.c:745 daemon/gvfsbackendsftp.c:757 daemon/gvfsbackendsftp.c:1589 daemon/gvfsbackendsftp.c:2430 daemon/gvfsbackendsftp.c:2835 daemon/gvfsbackendsftp.c:2899 daemon/gvfsbackendsftp.c:2907 daemon/gvfsbackendsftp.c:2917 daemon/gvfsbackendsftp.c:2975 daemon/gvfsbackendsftp.c:3068 daemon/gvfsbackendsftp.c:3120 daemon/gvfsbackendsftp.c:3175 daemon/gvfsbackendsftp.c:3254 daemon/gvfsbackendsftp.c:3371 daemon/gvfsbackendsftp.c:3531 daemon/gvfsbackendsftp.c:3651 daemon/gvfsbackendsftp.c:3663 daemon/gvfsbackendsftp.c:3733 daemon/gvfsbackendsftp.c:3803 daemon/gvfsbackendsftp.c:3861 daemon/gvfsbackendsftp.c:3881 daemon/gvfsbackendsftp.c:4073 daemon/gvfsbackendsftp.c:4107 daemon/gvfsbackendsftp.c:4165 daemon/gvfsbackendsftp.c:4227 daemon/gvfsbackendsftp.c:4298 daemon/gvfsbackendsftp.c:4573 daemon/gvfsbackendsftp.c:4644 daemon/gvfsbackendsftp.c:4779 daemon/gvfsbackendsftp.c:4892 daemon/gvfsbackendsftp.c:4954 daemon/gvfsbackendsftp.c:4991 daemon/gvfsbackendsftp.c:5019 daemon/gvfsbackendsftp.c:5133 daemon/gvfsbackendsftp.c:5189 daemon/gvfsbackendsftp.c:5230 daemon/gvfsbackendsftp.c:5266 daemon/gvfsbackendsftp.c:5302 daemon/gvfsbackendsftp.c:5317 daemon/gvfsbackendsftp.c:5332 daemon/gvfsbackendsftp.c:5427 daemon/gvfsbackendsftp.c:5495 daemon/gvfsbackendsftp.c:5702 daemon/gvfsbackendsftp.c:5739 daemon/gvfsbackendsftp.c:5857 daemon/gvfsbackendsftp.c:5943 daemon/gvfsbackendsftp.c:6027 daemon/gvfsbackendsftp.c:6070 daemon/gvfsbackendsftp.c:6074 daemon/gvfsbackendsftp.c:6191 daemon/gvfsbackendsftp.c:6195 daemon/gvfsbackendsftp.c:6446 daemon/gvfsbackendsftp.c:6669 daemon/gvfsbackendsftp.c:6689 daemon/gvfsbackendsftp.c:6827 daemon/gvfsbackendsftp.c:6855
 #, c-format
 msgid "Invalid reply received"
-msgstr ""
+msgstr "Etibarsız cavab alındı"
 
 #: daemon/gvfsafpconnection.c:1674
 msgid "Connection unexpectedly went down"
-msgstr ""
+msgstr "Bağlantı gözlənilmədən kəsildi"
 
 #: daemon/gvfsafpconnection.c:1701
 msgid "Got unexpected end of stream"
-msgstr ""
+msgstr "Axının sonu gözlənilmədən gəldi"
 
 #. Translators: %d is a constant, currently hardcoded to 256
 #: daemon/gvfsafpserver.c:195 daemon/gvfsafpserver.c:477
 #, c-format
 msgid "The server doesn’t support passwords longer than %d character."
 msgid_plural "The server doesn’t support passwords longer than %d characters."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Server %d simvoldan uzun şifrələri dəstəkləmir."
+msgstr[1] "Server %d simvoldan uzun şifrələri dəstəkləmir."
 
 #: daemon/gvfsafpserver.c:221 daemon/gvfsafpserver.c:530
 msgid "An invalid username was provided."
-msgstr ""
+msgstr "Etibarsız istifadəçi adı verildi."
 
 #: daemon/gvfsafpserver.c:390
 #, c-format
 msgid "Unable to login to the server “%s” with the given password."
-msgstr ""
+msgstr "Verilən şifrə ilə “%s” serverinə daxil olmaq mümkün olmadı."
 
-#: daemon/gvfsafpserver.c:425 daemon/gvfsafpserver.c:647
-#: daemon/gvfsafpserver.c:823 daemon/gvfsafpserver.c:871
-#: daemon/gvfsafpserver.c:987 daemon/gvfsafpserver.c:1659
+#: daemon/gvfsafpserver.c:425 daemon/gvfsafpserver.c:647 daemon/gvfsafpserver.c:823 daemon/gvfsafpserver.c:871 daemon/gvfsafpserver.c:987 daemon/gvfsafpserver.c:1659
 #, c-format
 msgid "Unable to connect to the server “%s”. A communication problem occurred."
-msgstr ""
+msgstr "“%s” serverinə qoşulmaq mümkün olmadı. Əlaqə problemi baş verdi."
 
 #: daemon/gvfsafpserver.c:620
 #, c-format
 msgid "Unable to connect to the server “%s” with the given password."
-msgstr ""
+msgstr "Verilən şifrə ilə “%s” serverinə qoşulmaq mümkün olmadı."
 
 #: daemon/gvfsafpserver.c:673 daemon/gvfsafpserver.c:698
 #, c-format
 msgid "The server “%s” doesn’t support anonymous access."
-msgstr ""
+msgstr "“%s” serveri anonim girişi dəstəkləmir."
 
 #: daemon/gvfsafpserver.c:726
 #, c-format
-msgid ""
-"Unable to connect to the server “%s”. No suitable authentication mechanism "
-"was found."
-msgstr ""
+msgid "Unable to connect to the server “%s”. No suitable authentication mechanism was found."
+msgstr "“%s” serverinə qoşulmaq mümkün olmadı. Uyğun kimlik doğrulaması mexanizmi tapılmadı."
 
 #: daemon/gvfsafpserver.c:801
 #, c-format
-msgid ""
-"Unable to connect to the server “%s”. The server doesn’t support AFP version "
-"3.0 or later."
-msgstr ""
+msgid "Unable to connect to the server “%s”. The server doesn’t support AFP version 3.0 or later."
+msgstr "“%s” serverinə qoşulmaq mümkün olmadı. Server AFP-nin 3.0 və ya daha yeni versiyasını dəstəkləmir."
 
 #: daemon/gvfsafpserver.c:912
 #, c-format
 msgid "Permission denied."
-msgstr "İcazə rədd edildi."
+msgstr "İcazə verilmədi."
 
 #: daemon/gvfsafpserver.c:917
 #, c-format
 msgid "The command is not supported by the server."
-msgstr ""
+msgstr "Server bu əmri dəstəkləmir."
 
 #: daemon/gvfsafpserver.c:921
 #, c-format
@@ -351,88 +281,69 @@ msgid "Your password needs to be changed."
 msgstr "Şifrəniz dəyişilməlidir."
 
 #. Translators: the first %s is the username, the second the host name
-#: daemon/gvfsafpserver.c:1063 daemon/gvfsbackendftp.c:531
-#: daemon/gvfsbackendsftp.c:1197
+#: daemon/gvfsafpserver.c:1063 daemon/gvfsbackendftp.c:531 daemon/gvfsbackendsftp.c:1197
 #, c-format
 msgid ""
 "Authentication Required\n"
 "Enter password for “%s” on “%s”:"
 msgstr ""
+"Kimlik doğrulaması tələb olunur\n"
+"“%2$s” üzərində “%1$s” üçün şifrəni daxil edin:"
 
 #. Translators: %s here is the hostname
 #. Translators: %s is the hostname
 #. Translators: %s is a server name
-#: daemon/gvfsafpserver.c:1066 daemon/gvfsbackendftp.c:534
-#: daemon/gvfsbackendsftp.c:1204 daemon/gvfsbackendsmbbrowse.c:360
+#: daemon/gvfsafpserver.c:1066 daemon/gvfsbackendftp.c:534 daemon/gvfsbackendsftp.c:1204 daemon/gvfsbackendsmbbrowse.c:360
 #, c-format
 msgid ""
 "Authentication Required\n"
 "Enter user and password for “%s”:"
 msgstr ""
+"Kimlik doğrulaması tələb olunur\n"
+"“%s” üçün istifadəçi adını və şifrəni daxil edin:"
 
 #: daemon/gvfsafpserver.c:1098
 msgid "The password prompt was cancelled."
-msgstr ""
+msgstr "Şifrə sorğusundan imtina edildi."
 
 #: daemon/gvfsafpserver.c:1216
 msgid "Unable to disconnect from the server."
-msgstr ""
+msgstr "Serverlə bağlantını kəsmək mümkün olmadı."
 
 #: daemon/gvfsafpserver.c:1357 daemon/gvfsafpserver.c:1733
 msgid "Unable to connect to the server. A communication problem occurred."
-msgstr ""
+msgstr "Serverə qoşulmaq mümkün olmadı. Əlaqə problemi baş verdi."
 
 #: daemon/gvfsafpserver.c:1692
 msgid "Identification not found."
-msgstr ""
+msgstr "Kimlik məlumatı tapılmadı."
 
 #: daemon/gvfsafputils.c:124
 #, c-format
 msgid "Got error “%s” from server"
-msgstr "\"%s\" serverindən xəta alındı"
+msgstr "Serverdən “%s” xətası alındı"
 
 #: daemon/gvfsafputils.c:127
 #, c-format
 msgid "Got unknown error code %d from server"
-msgstr ""
+msgstr "Serverdən naməlum xəta kodu alındı: %d"
 
 #: daemon/gvfsafpvolume.c:136
 msgid "Volume doesn’t exist"
-msgstr "Həcm mövcud deyil"
+msgstr "Disk bölməsi mövcud deyil"
 
 #. Translators: first %s is volumename and second servername
 #: daemon/gvfsafpvolume.c:158
 #, c-format
 msgid "Couldn’t load %s on %s"
-msgstr ""
+msgstr "“%2$s” üzərində “%1$s” yüklənmədi"
 
-#: daemon/gvfsafpvolume.c:398 daemon/gvfsafpvolume.c:1653
-#: daemon/gvfsafpvolume.c:2407 daemon/gvfsbackendafc.c:150
-#: daemon/gvfsbackendafc.c:1064 daemon/gvfsbackendafpbrowse.c:180
-#: daemon/gvfsbackendafpbrowse.c:312 daemon/gvfsbackendafpbrowse.c:344
-#: daemon/gvfsbackendarchive.c:738 daemon/gvfsbackendarchive.c:793
-#: daemon/gvfsbackendarchive.c:845 daemon/gvfsbackendarchive.c:874
-#: daemon/gvfsbackendcdda.c:924 daemon/gvfsbackendcomputer.c:649
-#: daemon/gvfsbackenddnssd.c:425 daemon/gvfsbackendftp.c:800
-#: daemon/gvfsbackendftp.c:1228 daemon/gvfsbackendmtp.c:1817
-#: daemon/gvfsbackendmtp.c:1833 daemon/gvfsbackendmtp.c:2240
-#: daemon/gvfsbackendmtp.c:2303 daemon/gvfsbackendmtp.c:2369
-#: daemon/gvfsbackendmtp.c:3069 daemon/gvfsbackendmtp.c:3236
-#: daemon/gvfsbackendnetwork.c:901 daemon/gvfsbackendsmbbrowse.c:955
-#: daemon/gvfsbackendsmbbrowse.c:1022 daemon/gvfsbackendsmbbrowse.c:1204
-#: daemon/gvfsbackendsmbbrowse.c:1277
+#: daemon/gvfsafpvolume.c:398 daemon/gvfsafpvolume.c:1653 daemon/gvfsafpvolume.c:2407 daemon/gvfsbackendafc.c:150 daemon/gvfsbackendafc.c:1064 daemon/gvfsbackendafpbrowse.c:180 daemon/gvfsbackendafpbrowse.c:312 daemon/gvfsbackendafpbrowse.c:344 daemon/gvfsbackendarchive.c:738 daemon/gvfsbackendarchive.c:793 daemon/gvfsbackendarchive.c:845 daemon/gvfsbackendarchive.c:874 daemon/gvfsbackendcdda.c:929 daemon/gvfsbackendcomputer.c:649 daemon/gvfsbackenddnssd.c:425 daemon/gvfsbackendftp.c:800 daemon/gvfsbackendftp.c:1228 daemon/gvfsbackendmtp.c:1817 daemon/gvfsbackendmtp.c:1833 daemon/gvfsbackendmtp.c:2240 daemon/gvfsbackendmtp.c:2303 daemon/gvfsbackendmtp.c:2369 daemon/gvfsbackendmtp.c:3069 daemon/gvfsbackendmtp.c:3236 daemon/gvfsbackendnetwork.c:901 daemon/gvfsbackendsmbbrowse.c:955 daemon/gvfsbackendsmbbrowse.c:1022 daemon/gvfsbackendsmbbrowse.c:1204 daemon/gvfsbackendsmbbrowse.c:1277
 #, c-format
 msgid "File doesn’t exist"
 msgstr "Fayl mövcud deyil"
 
-#: daemon/gvfsafpvolume.c:402 daemon/gvfsafpvolume.c:2411
-#: daemon/gvfsbackendafp.c:280 daemon/gvfsbackendafp.c:483
-#: daemon/gvfsbackendafp.c:1361 daemon/gvfsbackenddav.c:2845
-#: daemon/gvfsbackenddav.c:3806 daemon/gvfsbackenddav.c:4058
-#: daemon/gvfsbackendftp.c:837 daemon/gvfsbackendnfs.c:2609
-#: daemon/gvfsbackendsftp.c:2768 daemon/gvfsbackendsftp.c:3485
-#: daemon/gvfsbackendsftp.c:3986 daemon/gvfsbackendsftp.c:5058
-#: daemon/gvfsbackendsftp.c:6143
+#: daemon/gvfsafpvolume.c:402 daemon/gvfsafpvolume.c:2411 daemon/gvfsbackendafp.c:280 daemon/gvfsbackendafp.c:483 daemon/gvfsbackendafp.c:1361 daemon/gvfsbackenddav.c:2845 daemon/gvfsbackenddav.c:3809 daemon/gvfsbackenddav.c:4061 daemon/gvfsbackendftp.c:837 daemon/gvfsbackendnfs.c:2609 daemon/gvfsbackendsftp.c:2768 daemon/gvfsbackendsftp.c:3485 daemon/gvfsbackendsftp.c:3986 daemon/gvfsbackendsftp.c:5058 daemon/gvfsbackendsftp.c:6143
 msgid "File is directory"
 msgstr "Fayl kataloqdur"
 
@@ -444,125 +355,100 @@ msgstr "Həddən artıq fayl açıqdır"
 msgid "Target file is open"
 msgstr "Hədəf fayl açıqdır"
 
-#: daemon/gvfsafpvolume.c:663 daemon/gvfsbackendafc.c:154
-#: daemon/gvfsbackenddav.c:3357 daemon/gvfsbackendgoogle.c:2497
-#: daemon/gvfsbackendonedrive.c:970 daemon/gvfsbackendsftp.c:2249
+#: daemon/gvfsafpvolume.c:663 daemon/gvfsbackendafc.c:154 daemon/gvfsbackenddav.c:3360 daemon/gvfsbackendgoogle.c:2497 daemon/gvfsbackendonedrive.c:970 daemon/gvfsbackendsftp.c:2249
 msgid "Directory not empty"
 msgstr "Kataloq boş deyil"
 
 #: daemon/gvfsafpvolume.c:667
 msgid "Target object is marked as not deletable (DeleteInhibit)"
-msgstr ""
+msgstr "Hədəf obyekt silinə bilməyən kimi işarələnib (DeleteInhibit)"
 
-#: daemon/gvfsafpvolume.c:671 daemon/gvfsafpvolume.c:1181
-#: daemon/gvfsafpvolume.c:2039 daemon/gvfsbackendgoogle.c:262
+#: daemon/gvfsafpvolume.c:671 daemon/gvfsafpvolume.c:1181 daemon/gvfsafpvolume.c:2039 daemon/gvfsbackendgoogle.c:262
 #, c-format
 msgid "Target object doesn’t exist"
-msgstr "Hədəf obyekti mövcud deyil"
+msgstr "Hədəf obyekt mövcud deyil"
 
-#: daemon/gvfsafpvolume.c:675 daemon/gvfsafpvolume.c:820
-#: daemon/gvfsafpvolume.c:1003 daemon/gvfsafpvolume.c:1185
-#: daemon/gvfsafpvolume.c:2043
+#: daemon/gvfsafpvolume.c:675 daemon/gvfsafpvolume.c:820 daemon/gvfsafpvolume.c:1003 daemon/gvfsafpvolume.c:1185 daemon/gvfsafpvolume.c:2043
 msgid "Volume is read-only"
-msgstr "Həcm yalnız oxunabiləndir"
+msgstr "Disk bölməsi yalnız oxunandır"
 
-#: daemon/gvfsafpvolume.c:803 daemon/gvfsafpvolume.c:985
-#: daemon/gvfsafpvolume.c:1504 daemon/gvfsafpvolume.c:1918
-#: daemon/gvfsafpvolume.c:2535
+#: daemon/gvfsafpvolume.c:803 daemon/gvfsafpvolume.c:985 daemon/gvfsafpvolume.c:1504 daemon/gvfsafpvolume.c:1918 daemon/gvfsafpvolume.c:2535
 msgid "Not enough space on volume"
-msgstr "Həcmdə kifayər qədər sahə yoxdur"
+msgstr "Disk bölməsində kifayət qədər yer yoxdur"
 
-#: daemon/gvfsafpvolume.c:812 daemon/gvfsafpvolume.c:1356
-#: daemon/gvfsafpvolume.c:1508 daemon/gvfsbackendafp.c:287
-#: daemon/gvfsbackendafp.c:490 daemon/gvfsbackenddav.c:2916
-#: daemon/gvfsbackenddav.c:3270 daemon/gvfsbackenddav.c:3430
-#: daemon/gvfsbackenddav.c:3536 daemon/gvfsbackenddav.c:3772
-#: daemon/gvfsbackenddav.c:3816 daemon/gvfsbackenddav.c:4048
-#: daemon/gvfsbackendftp.c:816 daemon/gvfsbackendftp.c:1015
-#: daemon/gvfsbackendftp.c:1640 daemon/gvfsbackendftp.c:1708
-#: daemon/gvfsbackendgoogle.c:1703 daemon/gvfsbackendgoogle.c:1780
-#: daemon/gvfsbackendgoogle.c:2157 daemon/gvfsbackendgoogle.c:2237
-#: daemon/gvfsbackendgoogle.c:2757 daemon/gvfsbackendgoogle.c:3204
-#: daemon/gvfsbackendgoogle.c:3869 daemon/gvfsbackendmtp.c:1713
-#: daemon/gvfsbackendmtp.c:1756 daemon/gvfsbackendmtp.c:2669
-#: daemon/gvfsbackendnfs.c:2619 daemon/gvfsbackendonedrive.c:1124
-#: daemon/gvfsbackendonedrive.c:1750 daemon/gvfsbackendsftp.c:5067
-#: daemon/gvfsbackendsmb.c:2209
+#: daemon/gvfsafpvolume.c:812 daemon/gvfsafpvolume.c:1356 daemon/gvfsafpvolume.c:1508 daemon/gvfsbackendafp.c:287 daemon/gvfsbackendafp.c:490 daemon/gvfsbackenddav.c:2916 daemon/gvfsbackenddav.c:3273 daemon/gvfsbackenddav.c:3433 daemon/gvfsbackenddav.c:3539 daemon/gvfsbackenddav.c:3775 daemon/gvfsbackenddav.c:3819 daemon/gvfsbackenddav.c:4051 daemon/gvfsbackendftp.c:816 daemon/gvfsbackendftp.c:1015 daemon/gvfsbackendftp.c:1640 daemon/gvfsbackendftp.c:1708 daemon/gvfsbackendgoogle.c:1703 daemon/gvfsbackendgoogle.c:1780 daemon/gvfsbackendgoogle.c:2157 daemon/gvfsbackendgoogle.c:2237 daemon/gvfsbackendgoogle.c:2757 daemon/gvfsbackendgoogle.c:3204 daemon/gvfsbackendgoogle.c:3869 daemon/gvfsbackendmtp.c:1713 daemon/gvfsbackendmtp.c:1756 daemon/gvfsbackendmtp.c:2669 daemon/gvfsbackendnfs.c:2619 daemon/gvfsbackendonedrive.c:1124 daemon/gvfsbackendonedrive.c:1750 daemon/gvfsbackendsftp.c:5067 daemon/gvfsbackendsmb.c:2209
 msgid "Target file already exists"
-msgstr "Hədəf faylı artıq mövcuddur"
+msgstr "Hədəf fayl artıq mövcuddur"
 
 #: daemon/gvfsafpvolume.c:816 daemon/gvfsafpvolume.c:995
 msgid "Ancestor directory doesn’t exist"
-msgstr ""
+msgstr "Üst kataloq mövcud deyil"
 
 #. Translators: flat means volume doesn't support directories
 #. (all files are in the volume root)
 #: daemon/gvfsafpvolume.c:991
 msgid "Volume is flat and doesn’t support directories"
-msgstr ""
+msgstr "Disk bölməsi düzdür və kataloqları dəstəkləmir"
 
 #: daemon/gvfsafpvolume.c:999
 msgid "Target directory already exists"
-msgstr "Hədəf kataloqu artıq mövcuddur"
+msgstr "Hədəf kataloq artıq mövcuddur"
 
 #: daemon/gvfsafpvolume.c:1169 daemon/gvfsbackendafp.c:595
 msgid "Can’t rename volume"
-msgstr "Həcmin adı dəyişdirilə bilmir"
+msgstr "Disk bölməsinin adını dəyişmək olmur"
 
 #: daemon/gvfsafpvolume.c:1173
 msgid "Object with that name already exists"
-msgstr ""
+msgstr "Bu adda obyekt artıq mövcuddur"
 
 #: daemon/gvfsafpvolume.c:1177
 msgid "Target object is marked as not renameable (RenameInhibit)"
-msgstr ""
+msgstr "Hədəf obyekt adı dəyişdirilə bilməyən kimi işarələnib (RenameInhibit)"
 
 #: daemon/gvfsafpvolume.c:1344
 msgid "Can’t move directory into one of its descendants"
-msgstr ""
+msgstr "Kataloqu öz alt kataloqlarından birinə köçürmək olmaz"
 
 #: daemon/gvfsafpvolume.c:1348
 msgid "Can’t move sharepoint into a shared directory"
-msgstr ""
+msgstr "Paylaşma nöqtəsini paylaşılan kataloqa köçürmək olmaz"
 
 #: daemon/gvfsafpvolume.c:1352
 msgid "Can’t move a shared directory into the Trash"
-msgstr ""
+msgstr "Paylaşılan kataloqu zibil qutusuna köçürmək olmaz"
 
 #: daemon/gvfsafpvolume.c:1360
 msgid "Object being moved is marked as not renameable (RenameInhibit)"
-msgstr ""
+msgstr "Köçürülən obyekt adı dəyişdirilə bilməyən kimi işarələnib (RenameInhibit)"
 
 #: daemon/gvfsafpvolume.c:1364
 msgid "Object being moved doesn’t exist"
-msgstr ""
+msgstr "Köçürülən obyekt mövcud deyil"
 
 #: daemon/gvfsafpvolume.c:1496
 msgid "Server doesn’t support the FPCopyFile operation"
-msgstr ""
+msgstr "Server FPCopyFile əməliyyatını dəstəkləmir"
 
 #: daemon/gvfsafpvolume.c:1500
 msgid "Unable to open source file for reading"
-msgstr ""
+msgstr "Mənbə faylını oxumaq üçün açmaq mümkün olmadı"
 
 #: daemon/gvfsafpvolume.c:1512
 msgid "Source file and/or destination directory doesn’t exist"
-msgstr ""
+msgstr "Mənbə faylı və/və ya təyinat kataloqu mövcud deyil"
 
 #: daemon/gvfsafpvolume.c:1516
 msgid "Source file is a directory"
-msgstr ""
+msgstr "Mənbə faylı kataloqdur"
 
 #. Translators: range conflict means
 #. requested data are locked by another user
 #: daemon/gvfsafpvolume.c:1924
 msgid "Range lock conflict exists"
-msgstr ""
+msgstr "Aralıq kilidi ziddiyyəti var"
 
-#: daemon/gvfsafpvolume.c:2194 daemon/gvfsbackendmtp.c:1536
-#: daemon/gvfsbackendmtp.c:1561 daemon/gvfsbackendmtp.c:1764
-#: daemon/gvfsbackendmtp.c:2140 daemon/gvfsbackendmtp.c:2682
-#: daemon/gvfsbackendmtp.c:3110 daemon/gvfsbackendmtp.c:3270
+#: daemon/gvfsafpvolume.c:2194 daemon/gvfsbackendmtp.c:1536 daemon/gvfsbackendmtp.c:1561 daemon/gvfsbackendmtp.c:1764 daemon/gvfsbackendmtp.c:2140 daemon/gvfsbackendmtp.c:2682 daemon/gvfsbackendmtp.c:3110 daemon/gvfsbackendmtp.c:3270
 msgid "Directory doesn’t exist"
 msgstr "Kataloq mövcud deyil"
 
@@ -572,187 +458,120 @@ msgstr "Hədəf obyekt kataloq deyil"
 
 #: daemon/gvfsafpvolume.c:2531
 msgid "File is not open for write access"
-msgstr ""
+msgstr "Fayl yazmaq üçün açıq deyil"
 
 #: daemon/gvfsafpvolume.c:2539
 msgid "File is locked by another user"
-msgstr ""
+msgstr "Fayl başqa istifadəçi tərəfindən kilidlənib"
 
 #: daemon/gvfsafpvolume.c:2671
 msgid "File is not open for read access"
-msgstr ""
+msgstr "Fayl oxumaq üçün açıq deyil"
 
 #. Return G_IO_ERROR_NOT_SUPPORTED instead of
 #. * G_IO_ERROR_CANT_CREATE_BACKUP to proceed with the GIO
 #. * fallback copy.
-#.
-#: daemon/gvfsbackendadmin.c:104 daemon/gvfsbackendadmin.c:871
-#: daemon/gvfsbackendafc.c:2361 daemon/gvfsbackendafp.c:1743
-#: daemon/gvfsbackendcomputer.c:823 daemon/gvfsbackenddav.c:4155
-#: daemon/gvfsbackenddav.c:4187 daemon/gvfsbackenddav.c:4215
-#: daemon/gvfsbackendftp.c:1268 daemon/gvfsbackendftp.c:1362
-#: daemon/gvfsbackendftp.c:1763 daemon/gvfsbackendgoogle.c:1590
-#: daemon/gvfsbackendgoogle.c:1623 daemon/gvfsbackendgoogle.c:1652
-#: daemon/gvfsbackendgoogle.c:1675 daemon/gvfsbackendgoogle.c:1741
-#: daemon/gvfsbackendgoogle.c:2013 daemon/gvfsbackendgoogle.c:2045
-#: daemon/gvfsbackendgoogle.c:2084 daemon/gvfsbackendgoogle.c:2117
-#: daemon/gvfsbackendgoogle.c:2127 daemon/gvfsbackendgoogle.c:2198
-#: daemon/gvfsbackendgoogle.c:2393 daemon/gvfsbackendgoogle.c:2508
-#: daemon/gvfsbackendgoogle.c:2733 daemon/gvfsbackendgoogle.c:3069
-#: daemon/gvfsbackendgoogle.c:3079 daemon/gvfsbackendgoogle.c:3114
-#: daemon/gvfsbackendgoogle.c:3181 daemon/gvfsbackendgoogle.c:3190
-#: daemon/gvfsbackendgoogle.c:3774 daemon/gvfsbackendgoogle.c:3835
-#: daemon/gvfsbackendgoogle.c:3852 daemon/gvfsbackendgoogle.c:3864
-#: daemon/gvfsbackendgoogle.c:3950 daemon/gvfsbackendgoogle.c:3967
-#: daemon/gvfsbackendgphoto2.c:2238 daemon/gvfsbackendgphoto2.c:2451
-#: daemon/gvfsbackendgphoto2.c:2548 daemon/gvfsbackendgphoto2.c:2641
-#: daemon/gvfsbackendgphoto2.c:3274 daemon/gvfsbackendgphoto2.c:3282
-#: daemon/gvfsbackendgphoto2.c:3292 daemon/gvfsbackendhttp.c:749
-#: daemon/gvfsbackendmtp.c:1809 daemon/gvfsbackendmtp.c:2110
-#: daemon/gvfsbackendmtp.c:2358 daemon/gvfsbackendmtp.c:2550
-#: daemon/gvfsbackendmtp.c:2644 daemon/gvfsbackendmtp.c:2795
-#: daemon/gvfsbackendmtp.c:3041 daemon/gvfsbackendmtp.c:3209
-#: daemon/gvfsbackendnfs.c:2501 daemon/gvfsbackendnfs.c:2551
-#: daemon/gvfsbackendnfs.c:2677 daemon/gvfsbackendonedrive.c:881
-#: daemon/gvfsbackendonedrive.c:980 daemon/gvfsbackendonedrive.c:1102
-#: daemon/gvfsbackendonedrive.c:1117 daemon/gvfsbackendonedrive.c:1666
-#: daemon/gvfsbackendonedrive.c:1717 daemon/gvfsbackendonedrive.c:1733
-#: daemon/gvfsbackendonedrive.c:1745 daemon/gvfsbackendonedrive.c:1905
-#: daemon/gvfsbackendonedrive.c:1921 daemon/gvfsbackendrecent.c:743
-#: daemon/gvfsbackendsftp.c:2253 daemon/gvfsbackendsftp.c:5455
-#: daemon/gvfsbackendsftp.c:5553 daemon/gvfsbackendsftp.c:6265
-#: daemon/gvfsbackendsftp.c:6297 daemon/gvfsbackendsftp.c:6323
-#: daemon/gvfsbackendsftp.c:6331 daemon/gvfsbackendsftp.c:6821
-#: daemon/gvfsbackendsftp.c:6883 daemon/gvfsbackendsftp.c:6891
-#: daemon/gvfsbackendsmb.c:1799 daemon/gvfsbackendsmb.c:2281
-#: daemon/gvfsbackendtrash.c:964 daemon/gvfsbackendtrash.c:990
-#: daemon/gvfsbackendwsdd.c:364 daemon/gvfsftptask.c:436
-#: daemon/gvfsjobcloseread.c:113 daemon/gvfsjobclosewrite.c:121
-#: daemon/gvfsjobcopy.c:121 daemon/gvfsjobcreatemonitor.c:143
-#: daemon/gvfsjobcreatemonitor.c:154 daemon/gvfsjobcreatemonitor.c:177
-#: daemon/gvfsjobcreatemonitor.c:195 daemon/gvfsjobdelete.c:108
-#: daemon/gvfsjobenumerate.c:272 daemon/gvfsjobmakedirectory.c:108
-#: daemon/gvfsjobmount.c:112 daemon/gvfsjobmountmountable.c:138
-#: daemon/gvfsjobmove.c:121 daemon/gvfsjobopenforread.c:120
-#: daemon/gvfsjobopenforwrite.c:184 daemon/gvfsjobopenforwrite.c:198
-#: daemon/gvfsjobopenforwrite.c:212 daemon/gvfsjobopenforwrite.c:228
-#: daemon/gvfsjobopeniconforread.c:104 daemon/gvfsjobpollmountable.c:107
-#: daemon/gvfsjobpull.c:125 daemon/gvfsjobpush.c:125
-#: daemon/gvfsjobqueryattributes.c:145 daemon/gvfsjobqueryfsinfo.c:116
-#: daemon/gvfsjobqueryinfo.c:124 daemon/gvfsjobqueryinforead.c:125
-#: daemon/gvfsjobqueryinfowrite.c:125 daemon/gvfsjobread.c:123
-#: daemon/gvfsjobseekread.c:121 daemon/gvfsjobseekwrite.c:121
-#: daemon/gvfsjobsetattribute.c:130 daemon/gvfsjobsetdisplayname.c:111
-#: daemon/gvfsjobstartmountable.c:113 daemon/gvfsjobstopmountable.c:115
-#: daemon/gvfsjobtrash.c:107 daemon/gvfsjobtruncate.c:113
-#: daemon/gvfsjobunmountmountable.c:157 daemon/gvfsjobunmountmountable.c:172
-#: daemon/gvfsjobwrite.c:123
+#: daemon/gvfsbackendadmin.c:104 daemon/gvfsbackendadmin.c:871 daemon/gvfsbackendafc.c:2361 daemon/gvfsbackendafp.c:1743 daemon/gvfsbackendcomputer.c:823 daemon/gvfsbackenddav.c:4158 daemon/gvfsbackenddav.c:4190 daemon/gvfsbackenddav.c:4218 daemon/gvfsbackendftp.c:1268 daemon/gvfsbackendftp.c:1362 daemon/gvfsbackendftp.c:1763 daemon/gvfsbackendgoogle.c:1590 daemon/gvfsbackendgoogle.c:1623 daemon/gvfsbackendgoogle.c:1652 daemon/gvfsbackendgoogle.c:1675 daemon/gvfsbackendgoogle.c:1741 daemon/gvfsbackendgoogle.c:2013 daemon/gvfsbackendgoogle.c:2045 daemon/gvfsbackendgoogle.c:2084 daemon/gvfsbackendgoogle.c:2117 daemon/gvfsbackendgoogle.c:2127 daemon/gvfsbackendgoogle.c:2198 daemon/gvfsbackendgoogle.c:2393 daemon/gvfsbackendgoogle.c:2508 daemon/gvfsbackendgoogle.c:2733 daemon/gvfsbackendgoogle.c:3069 daemon/gvfsbackendgoogle.c:3079 daemon/gvfsbackendgoogle.c:3114 daemon/gvfsbackendgoogle.c:3181 daemon/gvfsbackendgoogle.c:3190 daemon/gvfsbackendgoogle.c:3774 daemon/gvfsbackendgoogle.c:3835 daemon/gvfsbackendgoogle.c:3852 daemon/gvfsbackendgoogle.c:3864 daemon/gvfsbackendgoogle.c:3950 daemon/gvfsbackendgoogle.c:3967 daemon/gvfsbackendgphoto2.c:2239 daemon/gvfsbackendgphoto2.c:2452 daemon/gvfsbackendgphoto2.c:2549 daemon/gvfsbackendgphoto2.c:2642 daemon/gvfsbackendgphoto2.c:3275 daemon/gvfsbackendgphoto2.c:3283 daemon/gvfsbackendgphoto2.c:3293 daemon/gvfsbackendhttp.c:749 daemon/gvfsbackendmtp.c:1809 daemon/gvfsbackendmtp.c:2110 daemon/gvfsbackendmtp.c:2358 daemon/gvfsbackendmtp.c:2550 daemon/gvfsbackendmtp.c:2644 daemon/gvfsbackendmtp.c:2795 daemon/gvfsbackendmtp.c:3041 daemon/gvfsbackendmtp.c:3209 daemon/gvfsbackendnfs.c:2501 daemon/gvfsbackendnfs.c:2551 daemon/gvfsbackendnfs.c:2677 daemon/gvfsbackendonedrive.c:881 daemon/gvfsbackendonedrive.c:980 daemon/gvfsbackendonedrive.c:1102 daemon/gvfsbackendonedrive.c:1117 daemon/gvfsbackendonedrive.c:1666 daemon/gvfsbackendonedrive.c:1717 daemon/gvfsbackendonedrive.c:1733 daemon/gvfsbackendonedrive.c:1745 daemon/gvfsbackendonedrive.c:1905 daemon/gvfsbackendonedrive.c:1921 daemon/gvfsbackendrecent.c:743 daemon/gvfsbackendsftp.c:2253 daemon/gvfsbackendsftp.c:5455 daemon/gvfsbackendsftp.c:5553 daemon/gvfsbackendsftp.c:6265 daemon/gvfsbackendsftp.c:6297 daemon/gvfsbackendsftp.c:6323 daemon/gvfsbackendsftp.c:6331 daemon/gvfsbackendsftp.c:6821 daemon/gvfsbackendsftp.c:6883 daemon/gvfsbackendsftp.c:6891 daemon/gvfsbackendsmb.c:1799 daemon/gvfsbackendsmb.c:2281 daemon/gvfsbackendtrash.c:964 daemon/gvfsbackendtrash.c:990 daemon/gvfsbackendwsdd.c:364 daemon/gvfsftptask.c:436 daemon/gvfsjobcloseread.c:113 daemon/gvfsjobclosewrite.c:121 daemon/gvfsjobcopy.c:121 daemon/gvfsjobcreatemonitor.c:143 daemon/gvfsjobcreatemonitor.c:154 daemon/gvfsjobcreatemonitor.c:177 daemon/gvfsjobcreatemonitor.c:195 daemon/gvfsjobdelete.c:108 daemon/gvfsjobenumerate.c:272 daemon/gvfsjobmakedirectory.c:108 daemon/gvfsjobmount.c:112 daemon/gvfsjobmountmountable.c:138 daemon/gvfsjobmove.c:121 daemon/gvfsjobopenforread.c:120 daemon/gvfsjobopenforwrite.c:184 daemon/gvfsjobopenforwrite.c:198 daemon/gvfsjobopenforwrite.c:212 daemon/gvfsjobopenforwrite.c:228 daemon/gvfsjobopeniconforread.c:104 daemon/gvfsjobpollmountable.c:107 daemon/gvfsjobpull.c:125 daemon/gvfsjobpush.c:125 daemon/gvfsjobqueryattributes.c:145 daemon/gvfsjobqueryfsinfo.c:116 daemon/gvfsjobqueryinfo.c:124 daemon/gvfsjobqueryinforead.c:125 daemon/gvfsjobqueryinfowrite.c:125 daemon/gvfsjobread.c:123 daemon/gvfsjobseekread.c:121 daemon/gvfsjobseekwrite.c:121 daemon/gvfsjobsetattribute.c:130 daemon/gvfsjobsetdisplayname.c:111 daemon/gvfsjobstartmountable.c:113 daemon/gvfsjobstopmountable.c:115 daemon/gvfsjobtrash.c:107 daemon/gvfsjobtruncate.c:113 daemon/gvfsjobunmountmountable.c:157 daemon/gvfsjobunmountmountable.c:172 daemon/gvfsjobwrite.c:123
 msgid "Operation not supported"
 msgstr "Əməliyyat dəstəklənmir"
 
-#: daemon/gvfsbackendadmin.c:999 daemon/gvfsbackendarchive.c:639
-#: daemon/gvfsbackendarchive.c:668 daemon/gvfsbackenddav.c:2401
-#: daemon/gvfsbackendgoogle.c:2943 daemon/gvfsbackendhttp.c:303
-#: daemon/gvfsbackendonedrive.c:1203 daemon/gvfsbackendsmb.c:643
+#: daemon/gvfsbackendadmin.c:999 daemon/gvfsbackendarchive.c:639 daemon/gvfsbackendarchive.c:668 daemon/gvfsbackenddav.c:2401 daemon/gvfsbackendgoogle.c:2943 daemon/gvfsbackendhttp.c:303 daemon/gvfsbackendonedrive.c:1203 daemon/gvfsbackendsmb.c:643
 msgid "Invalid mount spec"
-msgstr ""
+msgstr "Etibarsız qoşma göstərişi"
 
 #: daemon/gvfsbackendafc.c:146
 msgid "Internal Apple File Control error"
-msgstr "Daxili Apple Fayl İdarəetmə xətası"
+msgstr "Daxili Apple File Control xətası"
 
 #: daemon/gvfsbackendafc.c:158
 msgid "The device did not respond"
-msgstr ""
+msgstr "Cihaz cavab vermədi"
 
 #: daemon/gvfsbackendafc.c:162
 msgid "The connection was interrupted"
-msgstr ""
+msgstr "Bağlantı kəsildi"
 
 #: daemon/gvfsbackendafc.c:170
 msgid "Invalid Apple File Control data received"
-msgstr ""
+msgstr "Etibarsız Apple File Control verilənləri alındı"
 
 #: daemon/gvfsbackendafc.c:174
 #, c-format
 msgid "Unhandled Apple File Control error (%d)"
-msgstr ""
+msgstr "Emal olunmamış Apple File Control xətası (%d)"
 
 #: daemon/gvfsbackendafc.c:190
 msgid "Listing applications installed on device failed"
-msgstr ""
+msgstr "Cihazda quraşdırılmış tətbiqləri sadalamaq mümkün olmadı"
 
 #: daemon/gvfsbackendafc.c:206
 msgid "Accessing application icons on device failed"
-msgstr ""
+msgstr "Cihazdakı tətbiq nişanlarına müraciət mümkün olmadı"
 
 #: daemon/gvfsbackendafc.c:228
 msgid "Lockdown Error: Invalid Argument"
-msgstr ""
+msgstr "Lockdown xətası: etibarsız arqument"
 
 #: daemon/gvfsbackendafc.c:232
 msgid "The device is password protected"
-msgstr ""
+msgstr "Cihaz şifrə ilə qorunur"
 
 #: daemon/gvfsbackendafc.c:236
 msgid "Unable to connect"
-msgstr "Bağlana bilmir"
+msgstr "Qoşulmaq mümkün olmadı"
 
 #: daemon/gvfsbackendafc.c:240
 msgid "User refused to trust this computer"
-msgstr ""
+msgstr "İstifadəçi bu kompüterə etibar etməkdən imtina etdi"
 
 #: daemon/gvfsbackendafc.c:244
 msgid "The user has not trusted this computer"
-msgstr ""
+msgstr "İstifadəçi bu kompüterə etibar etməyib"
 
 #: daemon/gvfsbackendafc.c:248
 #, c-format
 msgid "Unhandled Lockdown error (%d)"
-msgstr ""
+msgstr "Emal olunmamış Lockdown xətası (%d)"
 
 #: daemon/gvfsbackendafc.c:265
 msgid "libimobiledevice Error: Invalid Argument"
 msgstr "libimobiledevice xətası: etibarsız arqument"
 
 #: daemon/gvfsbackendafc.c:269
-msgid ""
-"libimobiledevice Error: No device found. Make sure usbmuxd is set up "
-"correctly."
-msgstr ""
+msgid "libimobiledevice Error: No device found. Make sure usbmuxd is set up correctly."
+msgstr "libimobiledevice xətası: cihaz tapılmadı. usbmuxd-un düzgün qurulduğuna əmin olun."
 
 #: daemon/gvfsbackendafc.c:273
 #, c-format
 msgid "Unhandled libimobiledevice error (%d)"
-msgstr ""
+msgstr "Emal olunmamış libimobiledevice xətası (%d)"
 
 #: daemon/gvfsbackendafc.c:394
 msgid "Try again"
-msgstr ""
+msgstr "Yenidən cəhd et"
 
-#: daemon/gvfsbackendafc.c:394 daemon/gvfsbackend.c:1042
-#: monitor/udisks2/gvfsudisks2mount.c:753
+#: daemon/gvfsbackendafc.c:394 daemon/gvfsbackend.c:1042 monitor/udisks2/gvfsudisks2mount.c:753
 msgid "Cancel"
-msgstr "İmtina"
+msgstr "İmtina et"
 
 #: daemon/gvfsbackendafc.c:411 daemon/gvfsbackendafc.c:442
 msgid "Invalid AFC location: must be in the form of afc://uuid:port-number"
-msgstr ""
+msgstr "Etibarsız AFC ünvanı: afc://uuid:port-nömrəsi şəklində olmalıdır"
 
 #: daemon/gvfsbackendafc.c:428
 #, c-format
 msgid "Apple Mobile Device"
-msgstr ""
+msgstr "Apple mobil cihazı"
 
 #: daemon/gvfsbackendafc.c:433
 #, c-format
 msgid "Apple Mobile Device, Jailbroken"
-msgstr ""
+msgstr "Apple mobil cihazı, jailbreak edilmiş"
 
 #: daemon/gvfsbackendafc.c:438
 #, c-format
 msgid "Documents on Apple Mobile Device"
-msgstr ""
+msgstr "Apple mobil cihazındakı sənədlər"
 
 #. translators:
 #. * This is the device name, with the service being browsed in brackets, eg.:
@@ -760,7 +579,7 @@ msgstr ""
 #: daemon/gvfsbackendafc.c:496
 #, c-format
 msgid "%s (jailbreak)"
-msgstr ""
+msgstr "%s (jailbreak)"
 
 #. translators:
 #. * This is "Documents on foo" where foo is the device name, eg.:
@@ -768,7 +587,7 @@ msgstr ""
 #: daemon/gvfsbackendafc.c:503 monitor/afc/afcvolume.c:176
 #, c-format
 msgid "Documents on %s"
-msgstr ""
+msgstr "%s cihazındakı sənədlər"
 
 #. translators:
 #. * %s is the device name. 'Try again' is the caption of the button
@@ -781,6 +600,10 @@ msgid ""
 "\n"
 "Enter the passcode on the device and click “Try again”."
 msgstr ""
+"Cihaz kilidlidir\n"
+"“%s” cihazı kilidlidir.\n"
+"\n"
+"Cihazda parol kodunu daxil edin və “Yenidən cəhd et” düyməsinə klikləyin."
 
 #. translators:
 #. * %s is the device name. 'Try again' is the caption of the button
@@ -794,36 +617,26 @@ msgid ""
 "\n"
 "Select “Trust” on the device and click “Try again”."
 msgstr ""
+"Etibar edilməyən cihaz\n"
+"“%s” cihazına hələ etibar edilmir.\n"
+"\n"
+"Cihazda “Etibar et” seçin və “Yenidən cəhd et” düyməsinə klikləyin."
 
-#: daemon/gvfsbackendafc.c:1053 daemon/gvfsbackendarchive.c:746
-#: daemon/gvfsbackendcomputer.c:667 daemon/gvfsbackendgoogle.c:3577
-#: daemon/gvfsbackendgphoto2.c:1548 daemon/gvfsbackendmtp.c:2391
-#: daemon/gvfsbackendnfs.c:363 daemon/gvfsbackendonedrive.c:1472
-#: daemon/gvfsbackendrecent.c:106 daemon/gvfsbackendsmb.c:733
-#: daemon/gvfsbackendtrash.c:360
+#: daemon/gvfsbackendafc.c:1053 daemon/gvfsbackendarchive.c:746 daemon/gvfsbackendcomputer.c:667 daemon/gvfsbackendgoogle.c:3577 daemon/gvfsbackendgphoto2.c:1549 daemon/gvfsbackendmtp.c:2391 daemon/gvfsbackendnfs.c:363 daemon/gvfsbackendonedrive.c:1472 daemon/gvfsbackendrecent.c:106 daemon/gvfsbackendsmb.c:733 daemon/gvfsbackendtrash.c:360
 msgid "Can’t open directory"
-msgstr "Kataloq açıla bilmir"
+msgstr "Kataloqu açmaq olmur"
 
-#: daemon/gvfsbackendafc.c:1273 daemon/gvfsbackendafc.c:2528
-#: daemon/gvfsbackendafp.c:1290 daemon/gvfsbackendafp.c:1379
-#: daemon/gvfsbackenddav.c:3713 daemon/gvfsbackendftp.c:1594
-#: daemon/gvfsbackendonedrive.c:1899 daemon/gvfsbackendsftp.c:3760
-#: daemon/gvfsbackendsftp.c:4047
+#: daemon/gvfsbackendafc.c:1273 daemon/gvfsbackendafc.c:2528 daemon/gvfsbackendafp.c:1290 daemon/gvfsbackendafp.c:1379 daemon/gvfsbackenddav.c:3716 daemon/gvfsbackendftp.c:1594 daemon/gvfsbackendonedrive.c:1899 daemon/gvfsbackendsftp.c:3760 daemon/gvfsbackendsftp.c:4047
 msgid "Backups not supported"
-msgstr ""
+msgstr "Ehtiyat nüsxələr dəstəklənmir"
 
-#: daemon/gvfsbackendafc.c:1435 daemon/gvfsbackendsmb.c:786
-#: daemon/gvfsbackendsmb.c:1272
+#: daemon/gvfsbackendafc.c:1435 daemon/gvfsbackendsmb.c:786 daemon/gvfsbackendsmb.c:1272
 msgid "Unsupported seek type"
-msgstr ""
+msgstr "Dəstəklənməyən mövqe dəyişmə növü"
 
-#: daemon/gvfsbackendafpbrowse.c:208 daemon/gvfsbackendcomputer.c:976
-#: daemon/gvfsbackendcomputer.c:1071 daemon/gvfsbackendcomputer.c:1177
-#: daemon/gvfsbackendcomputer.c:1267 daemon/gvfsbackendcomputer.c:1340
-#: daemon/gvfsbackendcomputer.c:1409 daemon/gvfsbackendsmbbrowse.c:950
-#: daemon/gvfsbackendsmbbrowse.c:996
+#: daemon/gvfsbackendafpbrowse.c:208 daemon/gvfsbackendcomputer.c:976 daemon/gvfsbackendcomputer.c:1071 daemon/gvfsbackendcomputer.c:1177 daemon/gvfsbackendcomputer.c:1267 daemon/gvfsbackendcomputer.c:1340 daemon/gvfsbackendcomputer.c:1409 daemon/gvfsbackendsmbbrowse.c:950 daemon/gvfsbackendsmbbrowse.c:996
 msgid "Not a mountable file"
-msgstr ""
+msgstr "Qoşula bilən fayl deyil"
 
 #. Translators: first %s is username and second serververname
 #. Translators: first %s is volumename and second servername
@@ -834,15 +647,11 @@ msgstr ""
 #. credentials during mount loop. Nautilus and other gio clients depend
 #. on correct mountspec, setting it to real (different) credentials would
 #. lead to G_IO_ERROR_NOT_MOUNTED errors
-#.
 #. Translators: This is "<sharename> on <servername>" and is used as name for an SMB share
-#: daemon/gvfsbackendafpbrowse.c:446 daemon/gvfsbackendafp.c:2067
-#: daemon/gvfsbackendftp.c:682 daemon/gvfsbackendnfs.c:297
-#: daemon/gvfsbackendsftp.c:2110 daemon/gvfsbackendsmb.c:489
-#: daemon/gvfsbackendsmb.c:1461
+#: daemon/gvfsbackendafpbrowse.c:446 daemon/gvfsbackendafp.c:2067 daemon/gvfsbackendftp.c:682 daemon/gvfsbackendnfs.c:297 daemon/gvfsbackendsftp.c:2110 daemon/gvfsbackendsmb.c:489 daemon/gvfsbackendsmb.c:1461
 #, c-format
 msgid "%s on %s"
-msgstr ""
+msgstr "%s (%s)"
 
 #. Translators: %s is the servername
 #: daemon/gvfsbackendafpbrowse.c:450
@@ -850,122 +659,103 @@ msgstr ""
 msgid "%s"
 msgstr "%s"
 
-#: daemon/gvfsbackendafpbrowse.c:483 daemon/gvfsbackendafp.c:2102
-#: daemon/gvfsbackendarchive.c:628 daemon/gvfsbackendftp.c:725
-#: daemon/gvfsbackendnfs.c:198 daemon/gvfsbackendsftp.c:2162
+#: daemon/gvfsbackendafpbrowse.c:483 daemon/gvfsbackendafp.c:2102 daemon/gvfsbackendarchive.c:628 daemon/gvfsbackendftp.c:725 daemon/gvfsbackendnfs.c:198 daemon/gvfsbackendsftp.c:2162
 msgid "No hostname specified"
 msgstr "Host adı göstərilməyib"
 
 #: daemon/gvfsbackendafpbrowse.c:568 daemon/gvfsbackendafp.c:2198
 msgid "Apple Filing Protocol Service"
-msgstr ""
+msgstr "Apple Filing Protocol xidməti"
 
-#: daemon/gvfsbackendafp.c:277 daemon/gvfsbackenddav.c:3801
-#: daemon/gvfsbackendftp.c:1700 daemon/gvfsbackendgoogle.c:1752
-#: daemon/gvfsbackendgoogle.c:2095 daemon/gvfsbackendgoogle.c:3141
+#: daemon/gvfsbackendafp.c:277 daemon/gvfsbackenddav.c:3804 daemon/gvfsbackendftp.c:1700 daemon/gvfsbackendgoogle.c:1752 daemon/gvfsbackendgoogle.c:2095 daemon/gvfsbackendgoogle.c:3141
 msgid "Can’t copy directory over directory"
-msgstr "Kataloq digər kataloqun üzərinə köçürülə bilməz"
+msgstr "Kataloqu başqa kataloqun üzərinə kopyalamaq olmaz"
 
-#: daemon/gvfsbackendafp.c:296 daemon/gvfsbackenddav.c:3836
-#: daemon/gvfsbackendftp.c:1723 daemon/gvfsbackendgoogle.c:1814
-#: daemon/gvfsbackendgoogle.c:3168 daemon/gvfsbackendgoogle.c:3216
-#: daemon/gvfsbackendmtp.c:1704 daemon/gvfsbackendmtp.c:1719
+#: daemon/gvfsbackendafp.c:296 daemon/gvfsbackenddav.c:3839 daemon/gvfsbackendftp.c:1723 daemon/gvfsbackendgoogle.c:1814 daemon/gvfsbackendgoogle.c:3168 daemon/gvfsbackendgoogle.c:3216 daemon/gvfsbackendmtp.c:1704 daemon/gvfsbackendmtp.c:1719
 msgid "Can’t recursively copy directory"
-msgstr ""
+msgstr "Kataloqu rekursiv kopyalamaq olmur"
 
-#: daemon/gvfsbackendafp.c:480 daemon/gvfsbackenddav.c:3614
-#: daemon/gvfsbackendgoogle.c:2209 daemon/gvfsbackendnfs.c:2603
-#: daemon/gvfsbackendsftp.c:5053 daemon/gvfsbackendsmb.c:2198
+#: daemon/gvfsbackendafp.c:480 daemon/gvfsbackenddav.c:3617 daemon/gvfsbackendgoogle.c:2209 daemon/gvfsbackendnfs.c:2603 daemon/gvfsbackendsftp.c:5053 daemon/gvfsbackendsmb.c:2198
 msgid "Can’t move directory over directory"
-msgstr "Kataloq digər kataloqun üzərinə daşına bilməz"
+msgstr "Kataloqu başqa kataloqun üzərinə köçürmək olmaz"
 
 #: daemon/gvfsbackendafp.c:1304
 #, c-format
 msgid "Unable to create temporary file (%s)"
-msgstr ""
+msgstr "Müvəqqəti fayl yaratmaq mümkün olmadı (%s)"
 
-#: daemon/gvfsbackendafp.c:1368 daemon/gvfsbackenddav.c:3023
-#: daemon/gvfsbackendnfs.c:1313 daemon/gvfsbackendsftp.c:4001
-#: daemon/gvfsbackendsmb.c:1144
+#: daemon/gvfsbackendafp.c:1368 daemon/gvfsbackenddav.c:3023 daemon/gvfsbackendnfs.c:1313 daemon/gvfsbackendsftp.c:4001 daemon/gvfsbackendsmb.c:1144
 msgid "The file was externally modified"
-msgstr "Fayl kənardan dəyişdirildi"
+msgstr "Fayl kənardan dəyişdirilib"
 
-#: daemon/gvfsbackendafp.c:1727 daemon/gvfsbackendftp.c:1310
-#: daemon/gvfsbackendsftp.c:5517
+#: daemon/gvfsbackendafp.c:1727 daemon/gvfsbackendftp.c:1310 daemon/gvfsbackendsftp.c:5517
 msgid "Invalid attribute type (uint32 expected)"
-msgstr ""
+msgstr "Etibarsız atribut növü (uint32 gözlənilirdi)"
 
 #. Translators: first %s is volumename, second username and third servername
 #: daemon/gvfsbackendafp.c:2062
 #, c-format
 msgid "%s for %s on %s"
-msgstr ""
+msgstr "%3$s üzərində %2$s üçün %1$s"
 
 #: daemon/gvfsbackendafp.c:2111
 msgid "No volume specified"
-msgstr "Həcm göstərilməyib"
+msgstr "Disk bölməsi göstərilməyib"
 
 #. Translators: This is the name of the root in a mounted archive file,
 #. e.g. "/ in archive.tar.gz" for a file with the name "archive.tar.gz"
 #: daemon/gvfsbackendarchive.c:350
 #, c-format
 msgid "/ in %s"
-msgstr ""
+msgstr "/ (%s)"
 
-#: daemon/gvfsbackendarchive.c:883 daemon/gvfsbackendcomputer.c:739
-#: daemon/gvfsbackenddnssd.c:475 daemon/gvfsbackendftp.c:355
-#: daemon/gvfsbackendgoogle.c:1204 daemon/gvfsbackendgoogle.c:2410
-#: daemon/gvfsbackendgoogle.c:2637 daemon/gvfsbackendnetwork.c:952
-#: daemon/gvfsbackendonedrive.c:695 daemon/gvfsbackendonedrive.c:897
-#: daemon/gvfsbackendonedrive.c:1033 daemon/gvfsbackendsftp.c:4540
-#: daemon/gvfsftpdircache.c:157
+#: daemon/gvfsbackendarchive.c:883 daemon/gvfsbackendcomputer.c:739 daemon/gvfsbackenddnssd.c:475 daemon/gvfsbackendftp.c:355 daemon/gvfsbackendgoogle.c:1204 daemon/gvfsbackendgoogle.c:2410 daemon/gvfsbackendgoogle.c:2637 daemon/gvfsbackendnetwork.c:952 daemon/gvfsbackendonedrive.c:695 daemon/gvfsbackendonedrive.c:897 daemon/gvfsbackendonedrive.c:1033 daemon/gvfsbackendsftp.c:4540 daemon/gvfsftpdircache.c:157
 #, c-format
 msgid "The file is not a directory"
 msgstr "Fayl kataloq deyil"
 
-#: daemon/gvfsbackend.c:907 daemon/gvfsjobunmount.c:197
-#: daemon/gvfsjobunmount.c:264
+#: daemon/gvfsbackend.c:907 daemon/gvfsjobunmount.c:197 daemon/gvfsjobunmount.c:264
 msgid "File system is busy"
 msgstr "Fayl sistemi məşğuldur"
 
 #: daemon/gvfsbackend.c:1041 monitor/udisks2/gvfsudisks2mount.c:751
 msgid "Unmount Anyway"
-msgstr "İstənilən halda ayır"
+msgstr "Yenə də ayır"
 
 #: daemon/gvfsbackend.c:1044 monitor/udisks2/gvfsudisks2mount.c:754
 msgid ""
 "Volume is busy\n"
 "One or more applications are keeping the volume busy."
 msgstr ""
+"Disk bölməsi məşğuldur\n"
+"Bir və ya bir neçə tətbiq disk bölməsini məşğul saxlayır."
 
-#: daemon/gvfsbackendcdda.c:306 daemon/gvfsbackendgphoto2.c:1289
-#: daemon/gvfsbackendmtp.c:921
+#: daemon/gvfsbackendcdda.c:306 daemon/gvfsbackendgphoto2.c:1290 daemon/gvfsbackendmtp.c:921
 msgid "Cannot create gudev client"
-msgstr ""
+msgstr "gudev müştərisini yaratmaq olmur"
 
 #: daemon/gvfsbackendcdda.c:320 daemon/gvfsbackendcdda.c:401
 msgid "No drive specified"
-msgstr "Sürücü göstərilməyib"
+msgstr "Disk göstərilməyib"
 
 #: daemon/gvfsbackendcdda.c:339
 #, c-format
 msgid "Cannot find drive %s"
-msgstr "%s sürücüsü tapıla bilmir"
+msgstr "%s diskini tapmaq olmur"
 
 #: daemon/gvfsbackendcdda.c:352
 #, c-format
 msgid "Drive %s does not contain audio files"
-msgstr ""
+msgstr "%s diskində səs faylı yoxdur"
 
 #. Translator: %s is the device the disc is inserted into. 'cdda' is the name
 #. name of the backend and shouldn't be translated.
 #: daemon/gvfsbackendcdda.c:362
 #, c-format
 msgid "cdda mount on %s"
-msgstr ""
+msgstr "%s üzərində cdda qoşulması"
 
-#: daemon/gvfsbackendcdda.c:363 daemon/gvfsbackendcdda.c:888
-#: monitor/udisks2/gvfsudisks2volume.c:393
+#: daemon/gvfsbackendcdda.c:363 daemon/gvfsbackendcdda.c:893 monitor/udisks2/gvfsudisks2volume.c:393
 #, c-format
 msgid "Audio Disc"
 msgstr "Səs diski"
@@ -974,38 +764,38 @@ msgstr "Səs diski"
 #, c-format
 msgid "File system is busy: %d open file"
 msgid_plural "File system is busy: %d open files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Fayl sistemi məşğuldur: %d açıq fayl"
+msgstr[1] "Fayl sistemi məşğuldur: %d açıq fayl"
 
 #: daemon/gvfsbackendcdda.c:623
 #, c-format
 msgid "No such file %s on drive %s"
-msgstr "%1$s sürücüsündə %2$s faylı yoxdur"
+msgstr "%2$s diskində %1$s faylı yoxdur"
 
 #. Translators: paranoia is the name of the cd audio reading library
-#: daemon/gvfsbackendcdda.c:732
+#: daemon/gvfsbackendcdda.c:737
 #, c-format
 msgid "Error from “paranoia” on drive %s"
-msgstr ""
+msgstr "%s diskində “paranoia” xətası"
 
-#: daemon/gvfsbackendcdda.c:795
+#: daemon/gvfsbackendcdda.c:800
 #, c-format
 msgid "Error seeking in stream on drive %s"
-msgstr ""
+msgstr "%s diskindəki axında mövqe dəyişərkən xəta"
 
-#: daemon/gvfsbackendcdda.c:917 daemon/gvfsbackendgphoto2.c:1556
+#: daemon/gvfsbackendcdda.c:922 daemon/gvfsbackendgphoto2.c:1557
 #, c-format
 msgid "No such file"
 msgstr "Belə fayl yoxdur"
 
-#: daemon/gvfsbackendcdda.c:931
+#: daemon/gvfsbackendcdda.c:936
 #, c-format
 msgid "The file does not exist or isn’t an audio track"
-msgstr ""
+msgstr "Fayl mövcud deyil və ya səs treki deyil"
 
-#: daemon/gvfsbackendcdda.c:1037
+#: daemon/gvfsbackendcdda.c:1042
 msgid "Audio CD File System Service"
-msgstr ""
+msgstr "Səs CD-si fayl sistemi xidməti"
 
 #: daemon/gvfsbackendcomputer.c:200 daemon/gvfsbackendcomputer.c:781
 msgid "Computer"
@@ -1017,7 +807,7 @@ msgstr "Fayl sistemi"
 
 #: daemon/gvfsbackendcomputer.c:671
 msgid "Can’t open mountable file"
-msgstr ""
+msgstr "Qoşula bilən faylı açmaq olmur"
 
 #: daemon/gvfsbackendcomputer.c:876
 #, c-format
@@ -1026,31 +816,31 @@ msgstr "Daxili xəta: %s"
 
 #: daemon/gvfsbackendcomputer.c:908 daemon/gvfsbackendcomputer.c:1026
 msgid "Can’t mount file"
-msgstr "Fayl birləşə bilmir"
+msgstr "Faylı qoşmaq olmur"
 
 #: daemon/gvfsbackendcomputer.c:919
 msgid "No medium in the drive"
-msgstr ""
+msgstr "Diskdə daşıyıcı yoxdur"
 
 #: daemon/gvfsbackendcomputer.c:1090
 msgid "Can’t unmount file"
-msgstr "Fayl ayrıla bilmir"
+msgstr "Faylı ayırmaq olmur"
 
 #: daemon/gvfsbackendcomputer.c:1220
 msgid "Can’t eject file"
-msgstr "Fayl çıxarıla bilmir"
+msgstr "Faylı çıxarmaq olmur"
 
 #: daemon/gvfsbackendcomputer.c:1287 daemon/gvfsbackendcomputer.c:1294
 msgid "Can’t start drive"
-msgstr "Sürücü başladıla bilmir"
+msgstr "Diski başlatmaq olmur"
 
 #: daemon/gvfsbackendcomputer.c:1360 daemon/gvfsbackendcomputer.c:1367
 msgid "Can’t stop drive"
-msgstr "Sürücü dayandırıla bilmir"
+msgstr "Diski dayandırmaq olmur"
 
 #: daemon/gvfsbackendcomputer.c:1424 daemon/gvfsbackendcomputer.c:1431
 msgid "Can’t poll file"
-msgstr ""
+msgstr "Faylı sorğulamaq olmur"
 
 #. Translators: This is the name of the WebDAV share constructed as
 #. "WebDAV as <username> on <hostname>:<port>"; the ":<port>" part is
@@ -1058,36 +848,33 @@ msgstr ""
 #: daemon/gvfsbackenddav.c:412
 #, c-format
 msgid "%s on %s%s"
-msgstr ""
+msgstr "%s (%s%s)"
 
 #: daemon/gvfsbackenddav.c:598 daemon/gvfsbackenddav.c:845
 msgid "Unexpected reply from server"
-msgstr ""
+msgstr "Serverdən gözlənilməz cavab"
 
-#: daemon/gvfsbackenddav.c:813 daemon/gvfsbackenddav.c:1583
-#: daemon/gvfsbackenddav.c:2192 daemon/gvfsbackenddav.c:2357
-#: daemon/gvfsbackendhttp.c:268 daemon/gvfshttpinputstream.c:273
+#: daemon/gvfsbackenddav.c:813 daemon/gvfsbackenddav.c:1583 daemon/gvfsbackenddav.c:2192 daemon/gvfsbackenddav.c:2357 daemon/gvfsbackendhttp.c:268 daemon/gvfshttpinputstream.c:273
 #, c-format
 msgid "HTTP Error: %s"
 msgstr "HTTP xətası: %s"
 
 #: daemon/gvfsbackenddav.c:828
 msgid "Could not parse response"
-msgstr ""
+msgstr "Cavabı təhlil etmək mümkün olmadı"
 
 #: daemon/gvfsbackenddav.c:837
 msgid "Empty response"
-msgstr ""
+msgstr "Boş cavab"
 
-#: daemon/gvfsbackenddav.c:1601 daemon/gvfsbackenddav.c:2558
-#: daemon/gvfsbackenddav.c:2653 daemon/gvfsbackenddav.c:2837
+#: daemon/gvfsbackenddav.c:1601 daemon/gvfsbackenddav.c:2558 daemon/gvfsbackenddav.c:2653 daemon/gvfsbackenddav.c:2837
 #, c-format
 msgid "Response invalid"
 msgstr "Cavab etibarsızdır"
 
 #: daemon/gvfsbackenddav.c:1822
 msgid "WebDAV share"
-msgstr ""
+msgstr "WebDAV paylaşması"
 
 #. Translators: %s is the name of the WebDAV share
 #. Translators: %s is a server name
@@ -1097,51 +884,43 @@ msgid ""
 "Authentication Required\n"
 "Enter password for “%s”:"
 msgstr ""
+"Kimlik doğrulaması tələb olunur\n"
+"“%s” üçün şifrəni daxil edin:"
 
 #: daemon/gvfsbackenddav.c:1828
 msgid ""
 "Authentication Required\n"
 "Enter proxy password:"
 msgstr ""
+"Kimlik doğrulaması tələb olunur\n"
+"Proksi şifrəsini daxil edin:"
 
 #: daemon/gvfsbackenddav.c:2200
 msgid "Could not find an enclosing directory"
-msgstr ""
+msgstr "Yerləşdiyi kataloqu tapmaq mümkün olmadı"
 
 #: daemon/gvfsbackenddav.c:2345
 msgid "Not a WebDAV enabled share"
-msgstr ""
+msgstr "WebDAV paylaşması deyil"
 
-#: daemon/gvfsbackenddav.c:2584 daemon/gvfsbackenddav.c:2697
-#: daemon/gvfsbackenddav.c:2784 daemon/gvfsbackenddav.c:2871
+#: daemon/gvfsbackenddav.c:2584 daemon/gvfsbackenddav.c:2697 daemon/gvfsbackenddav.c:2784 daemon/gvfsbackenddav.c:2871
 msgid "Could not create request"
-msgstr "Sorğu yaradıla bilmədi"
+msgstr "Sorğu yaratmaq mümkün olmadı"
 
-#: daemon/gvfsbackenddav.c:3057 daemon/gvfsbackendftp.c:1135
-#: daemon/gvfsbackendgoogle.c:3944 daemon/gvfsbackendnfs.c:1069
-#: daemon/gvfsbackendnfs.c:1092 daemon/gvfsbackendnfs.c:1118
-#: daemon/gvfsbackendnfs.c:1519 daemon/gvfsbackendsmb.c:1180
-#: daemon/gvfsbackendsmb.c:2226
+#: daemon/gvfsbackenddav.c:3057 daemon/gvfsbackendftp.c:1135 daemon/gvfsbackendgoogle.c:3944 daemon/gvfsbackendnfs.c:1069 daemon/gvfsbackendnfs.c:1092 daemon/gvfsbackendnfs.c:1118 daemon/gvfsbackendnfs.c:1519 daemon/gvfsbackendsmb.c:1180 daemon/gvfsbackendsmb.c:2226
 msgid "Backup file creation failed"
-msgstr ""
+msgstr "Ehtiyat nüsxə faylını yaratmaq mümkün olmadı"
 
-#: daemon/gvfsbackenddav.c:3274 daemon/gvfsbackendftp.c:857
-#: daemon/gvfsbackendgoogle.c:1097 daemon/gvfsbackendgphoto2.c:938
-#: daemon/gvfsbackendgphoto2.c:1869 daemon/gvfsbackendgphoto2.c:2588
-#: daemon/gvfsbackendonedrive.c:612 daemon/gvfsbackendrecent.c:90
-#: daemon/gvfsbackendrecent.c:273 daemon/gvfsbackendsftp.c:2257
-#: daemon/gvfsbackendsftp.c:3428 daemon/gvfsbackendsftp.c:3441
-#: daemon/gvfsbackendsftp.c:3461 daemon/gvfsbackendtrash.c:344
+#: daemon/gvfsbackenddav.c:3277 daemon/gvfsbackendftp.c:857 daemon/gvfsbackendgoogle.c:1097 daemon/gvfsbackendgphoto2.c:939 daemon/gvfsbackendgphoto2.c:1870 daemon/gvfsbackendgphoto2.c:2589 daemon/gvfsbackendonedrive.c:612 daemon/gvfsbackendrecent.c:90 daemon/gvfsbackendrecent.c:273 daemon/gvfsbackendsftp.c:2257 daemon/gvfsbackendsftp.c:3428 daemon/gvfsbackendsftp.c:3441 daemon/gvfsbackendsftp.c:3461 daemon/gvfsbackendtrash.c:344
 #, c-format
 msgid "No such file or directory"
 msgstr "Belə fayl və ya kataloq yoxdur"
 
-#: daemon/gvfsbackenddav.c:3619
+#: daemon/gvfsbackenddav.c:3622
 msgid "Can’t move over directory"
-msgstr ""
+msgstr "Kataloqun üzərinə köçürmək olmaz"
 
-#: daemon/gvfsbackenddav.c:3653 daemon/gvfsbackendsftp.c:2251
-#: daemon/gvfsbackendsftp.c:5233
+#: daemon/gvfsbackenddav.c:3656 daemon/gvfsbackendsftp.c:2251 daemon/gvfsbackendsftp.c:5233
 msgid "Target file exists"
 msgstr "Hədəf fayl mövcuddur"
 
@@ -1151,45 +930,40 @@ msgstr "Yerli şəbəkə"
 
 #: daemon/gvfsbackenddnssd.c:777 daemon/gvfsbackendnetwork.c:1069
 msgid "Can’t monitor file or directory."
-msgstr ""
+msgstr "Faylı və ya kataloqu izləmək olmur."
 
 #. TODO: Names, etc
 #: daemon/gvfsbackenddnssd.c:795
 msgid "Dns-SD"
-msgstr ""
+msgstr "Dns-SD"
 
-#: daemon/gvfsbackenddnssd.c:796 daemon/gvfsbackendnetwork.c:998
-#: daemon/gvfsbackendnetwork.c:1168 daemon/gvfsbackendnetwork.c:1169
+#: daemon/gvfsbackenddnssd.c:796 daemon/gvfsbackendnetwork.c:998 daemon/gvfsbackendnetwork.c:1168 daemon/gvfsbackendnetwork.c:1169
 msgid "Network"
-msgstr ""
+msgstr "Şəbəkə"
 
-#: daemon/gvfsbackendftp.c:561 daemon/gvfsbackendsftp.c:1221
-#: daemon/gvfsbackendsftp.c:1325 daemon/gvfsbackendsmbbrowse.c:850
-#: daemon/gvfsbackendsmb.c:598
+#: daemon/gvfsbackendftp.c:561 daemon/gvfsbackendsftp.c:1221 daemon/gvfsbackendsftp.c:1325 daemon/gvfsbackendsmbbrowse.c:850 daemon/gvfsbackendsmb.c:598
 msgid "Password dialog cancelled"
-msgstr ""
+msgstr "Şifrə dialoqundan imtina edildi"
 
 #: daemon/gvfsbackendftp.c:791
 msgid "Insufficient permissions"
-msgstr "Kifayət qədər icazə yoxdur"
+msgstr "İcazələr kifayət etmir"
 
-#: daemon/gvfsbackendftp.c:1334 daemon/gvfsbackendsftp.c:5538
-#: daemon/gvfsbackendsmb.c:1824
+#: daemon/gvfsbackendftp.c:1334 daemon/gvfsbackendsftp.c:5538 daemon/gvfsbackendsmb.c:1824
 msgid "Invalid attribute type (uint64 expected)"
-msgstr ""
+msgstr "Etibarsız atribut növü (uint64 gözlənilirdi)"
 
-#: daemon/gvfsbackendgoogle.c:1760 daemon/gvfsbackendgoogle.c:2103
-#: daemon/gvfsbackendgoogle.c:3149
+#: daemon/gvfsbackendgoogle.c:1760 daemon/gvfsbackendgoogle.c:2103 daemon/gvfsbackendgoogle.c:3149
 msgid "Can’t copy file over directory"
-msgstr ""
+msgstr "Faylı kataloqun üzərinə kopyalamaq olmaz"
 
 #: daemon/gvfsbackendgoogle.c:2217
 msgid "Can’t move file over directory"
-msgstr "Fayl və ya kataloq daşına bilmir"
+msgstr "Faylı kataloqun üzərinə köçürmək olmaz"
 
 #: daemon/gvfsbackendgoogle.c:2259
 msgid "Error moving file/folder"
-msgstr ""
+msgstr "Fayl/qovluq köçürülərkən xəta"
 
 #. Translators: This is the "Shared with me" folder on https://drive.google.com.
 #: daemon/gvfsbackendgoogle.c:2971 daemon/gvfsbackendonedrive.c:1264
@@ -1199,218 +973,208 @@ msgstr "Mənimlə paylaşılan"
 #. Translators: This is the "Shared drives" folder on https://drive.google.com.
 #: daemon/gvfsbackendgoogle.c:2987
 msgid "Shared drives"
-msgstr ""
+msgstr "Paylaşılan disklər"
 
-#: daemon/gvfsbackendgoogle.c:3021 daemon/gvfsbackendgoogle.c:3599
-#: daemon/gvfsbackendgphoto2.c:1589 daemon/gvfsbackendonedrive.c:1300
+#: daemon/gvfsbackendgoogle.c:3021 daemon/gvfsbackendgoogle.c:3599 daemon/gvfsbackendgphoto2.c:1590 daemon/gvfsbackendonedrive.c:1300
 msgid "Error getting data from file"
-msgstr "Fayldan məlumat əldə edilərkən xəta baş verdi"
+msgstr "Fayldan verilənlər alınarkən xəta"
 
-#: daemon/gvfsbackendgoogle.c:3158 daemon/gvfsbackendgoogle.c:3984
-#: daemon/gvfsbackendnfs.c:1298
+#: daemon/gvfsbackendgoogle.c:3158 daemon/gvfsbackendgoogle.c:3984 daemon/gvfsbackendnfs.c:1298
 msgid "Target file is not a regular file"
 msgstr "Hədəf fayl adi fayl deyil"
 
 #: daemon/gvfsbackendgoogle.c:3590
 msgid "File is not a regular file"
-msgstr ""
+msgstr "Fayl adi fayl deyil"
 
-#: daemon/gvfsbackendgoogle.c:3976 daemon/gvfsbackendmtp.c:2712
-#: daemon/gvfsbackendmtp.c:2826 daemon/gvfsbackendnfs.c:802
-#: daemon/gvfsbackendnfs.c:1288 daemon/gvfsbackendonedrive.c:1930
+#: daemon/gvfsbackendgoogle.c:3976 daemon/gvfsbackendmtp.c:2712 daemon/gvfsbackendmtp.c:2826 daemon/gvfsbackendnfs.c:802 daemon/gvfsbackendnfs.c:1288 daemon/gvfsbackendonedrive.c:1930
 msgid "Target file is a directory"
 msgstr "Hədəf fayl kataloqdur"
 
-#: daemon/gvfsbackendgoogle.c:4169 daemon/gvfsbackendgphoto2.c:2869
-#: daemon/gvfsbackendgphoto2.c:2960 daemon/gvfsbackendgphoto2.c:3074
+#: daemon/gvfsbackendgoogle.c:4169 daemon/gvfsbackendgphoto2.c:2870 daemon/gvfsbackendgphoto2.c:2961 daemon/gvfsbackendgphoto2.c:3075
 msgid "Error writing file"
-msgstr "Fayl yazılarkən xəta baş verdi"
+msgstr "Fayl yazılarkən xəta"
 
 #. Translator: %s represents a more specific error message and %d the specific error code
-#: daemon/gvfsbackendgphoto2.c:479
+#: daemon/gvfsbackendgphoto2.c:480
 #, c-format
 msgid "%s: %d: Directory or file exists"
-msgstr ""
+msgstr "%s: %d: kataloq və ya fayl mövcuddur"
 
 #. Translator: %s represents a more specific error message and %d the specific error code
-#: daemon/gvfsbackendgphoto2.c:486
+#: daemon/gvfsbackendgphoto2.c:487
 #, c-format
 msgid "%s: %d: No such file or directory"
-msgstr ""
+msgstr "%s: %d: belə fayl və ya kataloq yoxdur"
 
 #. Translator: %s represents a more specific error message and %d the specific error code
-#: daemon/gvfsbackendgphoto2.c:492
+#: daemon/gvfsbackendgphoto2.c:493
 #, c-format
 msgid "%s: %d: Invalid filename"
 msgstr "%s: %d: etibarsız fayl adı"
 
 #. Translator: %s represents a more specific error message and %d the specific error code
-#: daemon/gvfsbackendgphoto2.c:498
+#: daemon/gvfsbackendgphoto2.c:499
 #, c-format
 msgid "%s: %d: Not Supported"
-msgstr ""
+msgstr "%s: %d: dəstəklənmir"
 
 #. Translator: %s represents the device, e.g. usb:001,042
-#: daemon/gvfsbackendgphoto2.c:687
+#: daemon/gvfsbackendgphoto2.c:688
 #, c-format
 msgid "Digital Camera (%s)"
-msgstr ""
+msgstr "Rəqəmsal kamera (%s)"
 
-#: daemon/gvfsbackendgphoto2.c:1256 daemon/gvfsbackendmtp.c:892
+#: daemon/gvfsbackendgphoto2.c:1257 daemon/gvfsbackendmtp.c:892
 msgid "Couldn’t find matching udev device."
-msgstr ""
+msgstr "Uyğun udev cihazını tapmaq mümkün olmadı."
 
-#: daemon/gvfsbackendgphoto2.c:1319
+#: daemon/gvfsbackendgphoto2.c:1320
 msgid "Cannot create gphoto2 context"
-msgstr ""
+msgstr "gphoto2 kontekstini yaratmaq olmur"
 
-#: daemon/gvfsbackendgphoto2.c:1328
+#: daemon/gvfsbackendgphoto2.c:1329
 msgid "Error creating camera"
-msgstr ""
+msgstr "Kamera yaradılarkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:1340 daemon/gvfsbackendgphoto2.c:1349
+#: daemon/gvfsbackendgphoto2.c:1341 daemon/gvfsbackendgphoto2.c:1350
 msgid "Error loading device information"
-msgstr ""
+msgstr "Cihaz məlumatı yüklənərkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:1360
+#: daemon/gvfsbackendgphoto2.c:1361
 msgid "Error looking up device information"
-msgstr ""
+msgstr "Cihaz məlumatı axtarılarkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:1369
+#: daemon/gvfsbackendgphoto2.c:1370
 msgid "Error getting device information"
-msgstr ""
+msgstr "Cihaz məlumatı alınarkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:1383
+#: daemon/gvfsbackendgphoto2.c:1384
 msgid "Error setting up camera communications port"
-msgstr ""
+msgstr "Kameranın əlaqə portu qurularkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:1393
+#: daemon/gvfsbackendgphoto2.c:1394
 msgid "Error initializing camera"
-msgstr "Kamera başladılarkən xəta"
+msgstr "Kamera hazırlanarkən xəta"
 
 #. Translator: %s represents the device, e.g. usb:001,042. 'gphoto2' is the name of the
 #. backend and shouldn't be translated.
-#: daemon/gvfsbackendgphoto2.c:1404
+#: daemon/gvfsbackendgphoto2.c:1405
 #, c-format
 msgid "gphoto2 mount on %s"
-msgstr ""
+msgstr "%s üzərində gphoto2 qoşulması"
 
-#: daemon/gvfsbackendgphoto2.c:1502
+#: daemon/gvfsbackendgphoto2.c:1503
 msgid "No camera specified"
 msgstr "Kamera göstərilməyib"
 
-#: daemon/gvfsbackendgphoto2.c:1564 daemon/gvfsbackendgphoto2.c:3323
+#: daemon/gvfsbackendgphoto2.c:1565 daemon/gvfsbackendgphoto2.c:3324
 msgid "Error creating file object"
-msgstr ""
+msgstr "Fayl obyekti yaradılarkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:1579 daemon/gvfsbackendgphoto2.c:3354
+#: daemon/gvfsbackendgphoto2.c:1580 daemon/gvfsbackendgphoto2.c:3355
 msgid "Error getting file"
-msgstr "Fayl əldə edilərkən xəta"
+msgstr "Fayl alınarkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:1647 daemon/gvfsbackendmtp.c:2479
+#: daemon/gvfsbackendgphoto2.c:1648 daemon/gvfsbackendmtp.c:2479
 #, c-format
 msgid "Malformed icon identifier “%s”"
-msgstr ""
+msgstr "Yanlış formalı nişan identifikatoru “%s”"
 
-#: daemon/gvfsbackendgphoto2.c:1723 daemon/gvfsbackendgphoto2.c:2925
+#: daemon/gvfsbackendgphoto2.c:1724 daemon/gvfsbackendgphoto2.c:2926
 #, c-format
 msgid "Error seeking in stream on camera %s"
-msgstr ""
+msgstr "%s kamerasındakı axında mövqe dəyişərkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:1863 daemon/gvfsbackendsftp.c:3431
-#: daemon/gvfsbackendsmbbrowse.c:1273
+#: daemon/gvfsbackendgphoto2.c:1864 daemon/gvfsbackendsftp.c:3431 daemon/gvfsbackendsmbbrowse.c:1273
 msgid "Not a directory"
 msgstr "Kataloq deyil"
 
-#: daemon/gvfsbackendgphoto2.c:1896
+#: daemon/gvfsbackendgphoto2.c:1897
 msgid "Failed to get folder list"
-msgstr ""
+msgstr "Qovluq siyahısını almaq mümkün olmadı"
 
-#: daemon/gvfsbackendgphoto2.c:1961
+#: daemon/gvfsbackendgphoto2.c:1962
 msgid "Failed to get file list"
-msgstr "Fayl siyahısı əldə edilə bilmədi"
+msgstr "Fayl siyahısını almaq mümkün olmadı"
 
-#: daemon/gvfsbackendgphoto2.c:2250
+#: daemon/gvfsbackendgphoto2.c:2251
 msgid "Error creating directory"
-msgstr "Kataloq yaradılarkən xəta baş verdi"
+msgstr "Kataloq yaradılarkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:2463
+#: daemon/gvfsbackendgphoto2.c:2464
 msgid "Name already exists"
 msgstr "Ad artıq mövcuddur"
 
-#: daemon/gvfsbackendgphoto2.c:2474 daemon/gvfsbackendgphoto2.c:3166
+#: daemon/gvfsbackendgphoto2.c:2475 daemon/gvfsbackendgphoto2.c:3167
 msgid "New name too long"
 msgstr "Yeni ad həddən artıq uzundur"
 
-#: daemon/gvfsbackendgphoto2.c:2484 daemon/gvfsbackendgphoto2.c:3177
+#: daemon/gvfsbackendgphoto2.c:2485 daemon/gvfsbackendgphoto2.c:3178
 msgid "Error renaming directory"
-msgstr ""
+msgstr "Kataloqun adı dəyişdirilərkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:2497 daemon/gvfsbackendgphoto2.c:3190
+#: daemon/gvfsbackendgphoto2.c:2498 daemon/gvfsbackendgphoto2.c:3191
 msgid "Error renaming file"
-msgstr "Faylın adı dəyişdirilərkən xəta verdi"
+msgstr "Faylın adı dəyişdirilərkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:2561
+#: daemon/gvfsbackendgphoto2.c:2562
 #, c-format
 msgid "Directory “%s” is not empty"
-msgstr ""
+msgstr "“%s” kataloqu boş deyil"
 
-#: daemon/gvfsbackendgphoto2.c:2572
+#: daemon/gvfsbackendgphoto2.c:2573
 msgid "Error deleting directory"
-msgstr "Kataloq silinərkən xəta baş verdi"
+msgstr "Kataloq silinərkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:2598 daemon/gvfsbackendgphoto2.c:3375
+#: daemon/gvfsbackendgphoto2.c:2599 daemon/gvfsbackendgphoto2.c:3376
 msgid "Error deleting file"
-msgstr ""
+msgstr "Fayl silinərkən xəta"
 
-#: daemon/gvfsbackendgphoto2.c:2651
+#: daemon/gvfsbackendgphoto2.c:2652
 msgid "Can’t write to directory"
-msgstr ""
+msgstr "Kataloqa yazmaq olmur"
 
-#: daemon/gvfsbackendgphoto2.c:2662
+#: daemon/gvfsbackendgphoto2.c:2663
 msgid "File exists"
-msgstr ""
+msgstr "Fayl mövcuddur"
 
-#: daemon/gvfsbackendgphoto2.c:2698
+#: daemon/gvfsbackendgphoto2.c:2699
 msgid "Cannot allocate new file to append to"
-msgstr ""
+msgstr "Əlavə etmək üçün yeni fayl ayırmaq olmur"
 
-#: daemon/gvfsbackendgphoto2.c:2713
+#: daemon/gvfsbackendgphoto2.c:2714
 msgid "Cannot read file to append to"
-msgstr ""
+msgstr "Əlavə ediləcək faylı oxumaq olmur"
 
-#: daemon/gvfsbackendgphoto2.c:2724
+#: daemon/gvfsbackendgphoto2.c:2725
 msgid "Cannot get data of file to append to"
-msgstr ""
+msgstr "Əlavə ediləcək faylın verilənlərini almaq olmur"
 
-#: daemon/gvfsbackendgphoto2.c:3122
+#: daemon/gvfsbackendgphoto2.c:3123
 msgid "Not supported (not same directory)"
-msgstr ""
+msgstr "Dəstəklənmir (eyni kataloq deyil)"
 
-#: daemon/gvfsbackendgphoto2.c:3134
-msgid ""
-"Not supported (the source is a directory, the destination is a directory too)"
-msgstr ""
+#: daemon/gvfsbackendgphoto2.c:3135
+msgid "Not supported (the source is a directory, the destination is a directory too)"
+msgstr "Dəstəklənmir (mənbə kataloqdur, təyinat da kataloqdur)"
 
-#: daemon/gvfsbackendgphoto2.c:3142
-msgid ""
-"Not supported (the source is a directory, but the destination is an existing "
-"file)"
-msgstr ""
+#: daemon/gvfsbackendgphoto2.c:3143
+msgid "Not supported (the source is a directory, but the destination is an existing file)"
+msgstr "Dəstəklənmir (mənbə kataloqdur, təyinat isə mövcud fayldır)"
 
-#: daemon/gvfsbackendgphoto2.c:3154
-msgid ""
-"Not supported (the source is a file, but the destination is a directory)"
-msgstr ""
+#: daemon/gvfsbackendgphoto2.c:3155
+msgid "Not supported (the source is a file, but the destination is a directory)"
+msgstr "Dəstəklənmir (mənbə fayldır, təyinat isə kataloqdur)"
 
 #: daemon/gvfsbackendhttp.c:263
 #, c-format
 msgid "HTTP Client Error: %s"
-msgstr ""
+msgstr "HTTP müştəri xətası: %s"
 
 #: daemon/gvfsbackendlocaltest.c:866
 msgid "Directory notification not supported"
-msgstr ""
+msgstr "Kataloq bildirişi dəstəklənmir"
 
 #. Translators: This is shown as the name for MTP devices
 #. *              without StorageDescription.
@@ -1418,7 +1182,7 @@ msgstr ""
 #: daemon/gvfsbackendmtp.c:197
 #, c-format
 msgid "Storage (%X)"
-msgstr ""
+msgstr "Yaddaş sahəsi (%X)"
 
 #: daemon/gvfsbackendmtp.c:596
 msgid "Unknown error."
@@ -1431,38 +1195,36 @@ msgstr "libmtp xətası: %s"
 
 #: daemon/gvfsbackendmtp.c:913
 msgid "No device specified"
-msgstr "Qurğu göstərilməyib"
+msgstr "Cihaz göstərilməyib"
 
 #: daemon/gvfsbackendmtp.c:1059
 msgid "No MTP devices found"
-msgstr ""
+msgstr "MTP cihazı tapılmadı"
 
 #: daemon/gvfsbackendmtp.c:1064
 msgid "Unable to connect to MTP device"
-msgstr ""
+msgstr "MTP cihazına qoşulmaq mümkün olmadı"
 
 #: daemon/gvfsbackendmtp.c:1069
 msgid "Unable to allocate memory while detecting MTP devices"
-msgstr ""
+msgstr "MTP cihazları aşkarlanarkən yaddaş ayırmaq mümkün olmadı"
 
 #: daemon/gvfsbackendmtp.c:1075
 msgid "Generic libmtp error"
-msgstr ""
+msgstr "Ümumi libmtp xətası"
 
 #: daemon/gvfsbackendmtp.c:1088
 #, c-format
 msgid "Unable to open MTP device “%03u,%03u”"
-msgstr ""
+msgstr "“%03u,%03u” MTP cihazını açmaq mümkün olmadı"
 
 #: daemon/gvfsbackendmtp.c:1105
 msgid "Device not found"
-msgstr "Qurğu tapılmadı"
+msgstr "Cihaz tapılmadı"
 
-#: daemon/gvfsbackendmtp.c:1423 daemon/gvfsbackendmtp.c:1572
-#: daemon/gvfsbackendmtp.c:1624 daemon/gvfsbackendwsdd.c:263
-#: daemon/gvfsbackendwsdd.c:321
+#: daemon/gvfsbackendmtp.c:1423 daemon/gvfsbackendmtp.c:1572 daemon/gvfsbackendmtp.c:1624 daemon/gvfsbackendwsdd.c:263 daemon/gvfsbackendwsdd.c:321
 msgid "File not found"
-msgstr ""
+msgstr "Fayl tapılmadı"
 
 #: daemon/gvfsbackendmtp.c:1694
 msgid "Target is a directory"
@@ -1470,28 +1232,24 @@ msgstr "Hədəf kataloqdur"
 
 #: daemon/gvfsbackendmtp.c:1699
 msgid "Can’t merge directories"
-msgstr ""
+msgstr "Kataloqları birləşdirmək olmur"
 
 #: daemon/gvfsbackendmtp.c:1745
 msgid "Cannot make directory in this location"
-msgstr "Bu məkanda kataloq yaradıla bilmir"
+msgstr "Bu yerdə kataloq yaratmaq olmur"
 
-#: daemon/gvfsbackendmtp.c:1822 daemon/gvfsbackendmtp.c:2245
-#: daemon/gvfsbackendmtp.c:2308 daemon/gvfsbackendmtp.c:2374
-#: daemon/gvfsbackendmtp.c:2809 daemon/gvfsbackendmtp.c:3074
-#: daemon/gvfsbackendmtp.c:3241 daemon/gvfsbackendsmbbrowse.c:1018
+#: daemon/gvfsbackendmtp.c:1822 daemon/gvfsbackendmtp.c:2245 daemon/gvfsbackendmtp.c:2308 daemon/gvfsbackendmtp.c:2374 daemon/gvfsbackendmtp.c:2809 daemon/gvfsbackendmtp.c:3074 daemon/gvfsbackendmtp.c:3241 daemon/gvfsbackendsmbbrowse.c:1018
 msgid "Not a regular file"
-msgstr ""
+msgstr "Adi fayl deyil"
 
-#: daemon/gvfsbackendmtp.c:2117 daemon/gvfsbackendmtp.c:2660
-#: daemon/gvfsbackendmtp.c:3058 daemon/gvfsbackendmtp.c:3225
+#: daemon/gvfsbackendmtp.c:2117 daemon/gvfsbackendmtp.c:2660 daemon/gvfsbackendmtp.c:3058 daemon/gvfsbackendmtp.c:3225
 msgid "Cannot write to this location"
-msgstr ""
+msgstr "Bu yerə yazmaq olmur"
 
 #: daemon/gvfsbackendmtp.c:2461
 #, c-format
 msgid "No thumbnail for entity “%s”"
-msgstr ""
+msgstr "“%s” obyekti üçün miniatür yoxdur"
 
 #: daemon/gvfsbackendnetwork.c:240
 msgid "File Sharing"
@@ -1499,55 +1257,51 @@ msgstr "Fayl paylaşımı"
 
 #: daemon/gvfsbackendnetwork.c:245
 msgid "Remote Login"
-msgstr ""
+msgstr "Uzaqdan giriş"
 
 #: daemon/gvfsbackendnetwork.c:507 daemon/gvfsbackendsmbbrowse.c:721
 msgid "Windows Network"
-msgstr ""
+msgstr "Windows şəbəkəsi"
 
 #: daemon/gvfsbackendnetwork.c:633
 msgid "WSDD Network"
-msgstr ""
+msgstr "WSDD şəbəkəsi"
 
 #. Translators: this is the friendly name of the 'network://' backend that
 #. * shows computers in your local network.
 #: daemon/gvfsbackendnetwork.c:1263
 msgid "Network Location Monitor"
-msgstr ""
+msgstr "Şəbəkə yerləri izləyicisi"
 
 #: daemon/gvfsbackendnfs.c:249
 msgid "Mount point does not exist"
-msgstr ""
+msgstr "Qoşulma nöqtəsi mövcud deyil"
 
 #: daemon/gvfsbackendnfs.c:273
-msgid ""
-"Permission denied: Perhaps this host is disallowed or a privileged port is "
-"needed"
-msgstr ""
+msgid "Permission denied: Perhaps this host is disallowed or a privileged port is needed"
+msgstr "İcazə verilmədi: ola bilsin, bu hosta icazə verilmir və ya imtiyazlı port tələb olunur"
 
-#: daemon/gvfsbackendnfs.c:1184 daemon/gvfsbackendnfs.c:1207
-#: daemon/gvfsbackendnfs.c:1255 daemon/gvfsbackendsftp.c:3928
-#: daemon/gvfsbackendsftp.c:6098
+#: daemon/gvfsbackendnfs.c:1184 daemon/gvfsbackendnfs.c:1207 daemon/gvfsbackendnfs.c:1255 daemon/gvfsbackendsftp.c:3928 daemon/gvfsbackendsftp.c:6098
 msgid "Unable to create temporary file"
-msgstr ""
+msgstr "Müvəqqəti fayl yaratmaq mümkün olmadı"
 
 #: daemon/gvfsbackendnfs.c:2509
 msgid "Invalid attribute type"
-msgstr ""
+msgstr "Etibarsız atribut növü"
 
 #: daemon/gvfsbackendonedrive.c:1256
 msgid "My Files"
-msgstr ""
+msgstr "Fayllarım"
 
 #: daemon/gvfsbackendrecent.c:250
 msgid "The recent folder may not be deleted"
-msgstr ""
+msgstr "Son istifadə olunanlar qovluğunu silmək olmaz"
 
 #. Translators: this is the display name of the backend
 #. translators: This is the name of the backend
 #: daemon/gvfsbackendrecent.c:684 daemon/gvfsbackendrecent.c:789
 msgid "Recent"
-msgstr ""
+msgstr "Son istifadə olunanlar"
 
 #: daemon/gvfsbackendsftp.c:344 daemon/gvfsbackendsftp.c:736
 msgid "Connection failed"
@@ -1555,52 +1309,52 @@ msgstr "Bağlantı uğursuz oldu"
 
 #: daemon/gvfsbackendsftp.c:360
 msgid "Hostname not known"
-msgstr ""
+msgstr "Host adı məlum deyil"
 
 #: daemon/gvfsbackendsftp.c:367
 msgid "No route to host"
-msgstr ""
+msgstr "Hosta marşrut yoxdur"
 
 #: daemon/gvfsbackendsftp.c:375
 msgid "Connection refused by server"
-msgstr ""
+msgstr "Server bağlantını rədd etdi"
 
 #: daemon/gvfsbackendsftp.c:382
 msgid "Host key verification failed"
-msgstr ""
+msgstr "Host açarının yoxlanması uğursuz oldu"
 
 #: daemon/gvfsbackendsftp.c:389
 msgid "Too many authentication failures"
-msgstr ""
+msgstr "Həddən artıq uğursuz kimlik doğrulaması"
 
 #: daemon/gvfsbackendsftp.c:580
 msgid "Unable to spawn SSH program"
-msgstr ""
+msgstr "SSH proqramını işə salmaq mümkün olmadı"
 
 #: daemon/gvfsbackendsftp.c:596
 #, c-format
 msgid "Unable to spawn SSH program: %s"
-msgstr ""
+msgstr "SSH proqramını işə salmaq mümkün olmadı: %s"
 
 #: daemon/gvfsbackendsftp.c:698 daemon/gvfsbackendsftp.c:1088
 msgid "Timed out when logging in"
-msgstr ""
+msgstr "Daxil olarkən vaxt aşımı"
 
 #: daemon/gvfsbackendsftp.c:963
 msgid "Log In Anyway"
-msgstr ""
+msgstr "Yenə də daxil ol"
 
 #: daemon/gvfsbackendsftp.c:963
 msgid "Cancel Login"
-msgstr "Girişi ləğv et"
+msgstr "Girişdən imtina et"
 
 #: daemon/gvfsbackendsftp.c:978
 msgid "Login dialog cancelled"
-msgstr ""
+msgstr "Giriş dialoqundan imtina edildi"
 
 #: daemon/gvfsbackendsftp.c:997
 msgid "Can’t send host identity confirmation"
-msgstr ""
+msgstr "Host kimliyinin təsdiqini göndərmək olmur"
 
 #. Translators: the first %s is the username, the second the host name
 #: daemon/gvfsbackendsftp.c:1194
@@ -1609,6 +1363,8 @@ msgid ""
 "Authentication Required\n"
 "Enter passphrase for secure key for “%s” on “%s”:"
 msgstr ""
+"Kimlik doğrulaması tələb olunur\n"
+"“%2$s” üzərində “%1$s” istifadəçisinin təhlükəsiz açarı üçün parol ifadəsini daxil edin:"
 
 #. Translators: %s is the hostname
 #: daemon/gvfsbackendsftp.c:1201
@@ -1617,34 +1373,38 @@ msgid ""
 "Authentication Required\n"
 "Enter passphrase for secure key for “%s”:"
 msgstr ""
+"Kimlik doğrulaması tələb olunur\n"
+"“%s” istifadəçisinin təhlükəsiz açarı üçün parol ifadəsini daxil edin:"
 
 #: daemon/gvfsbackendsftp.c:1293 daemon/gvfsbackendsftp.c:1340
 msgid "Can’t send password"
-msgstr ""
+msgstr "Şifrəni göndərmək olmur"
 
 #. Translators: the first %s is the username, the second the host name
 #: daemon/gvfsbackendsftp.c:1308
 #, c-format
 msgid "Enter verification code for %s on %s"
-msgstr ""
+msgstr "“%2$s” üzərində %1$s üçün təsdiq kodunu daxil edin"
 
 #. Translators: %s is the hostname
 #: daemon/gvfsbackendsftp.c:1312
 #, c-format
 msgid "Enter verification code for %s"
-msgstr ""
+msgstr "%s üçün təsdiq kodunu daxil edin"
 
 #. Translators: the first %s is the hostname, the second the key fingerprint
 #: daemon/gvfsbackendsftp.c:1359
 #, c-format
 msgid ""
 "Identity Verification Failed\n"
-"Verifying the identity of “%s” failed, this happens when you log in to a "
-"computer the first time.\n"
+"Verifying the identity of “%s” failed, this happens when you log in to a computer the first time.\n"
 "\n"
-"The identity sent by the remote computer is “%s”. If you want to be "
-"absolutely sure it is safe to continue, contact the system administrator."
+"The identity sent by the remote computer is “%s”. If you want to be absolutely sure it is safe to continue, contact the system administrator."
 msgstr ""
+"Kimlik yoxlaması uğursuz oldu\n"
+"“%s” kompüterinin kimliyini yoxlamaq mümkün olmadı; bu, kompüterə ilk dəfə daxil olduqda baş verir.\n"
+"\n"
+"Uzaq kompüterin göndərdiyi kimlik: “%s”. Davam etməyin təhlükəsiz olduğuna tam əmin olmaq istəyirsinizsə, sistem administratoru ilə əlaqə saxlayın."
 
 #. Translators: the first %s is the hostname, the second is an ip address
 #: daemon/gvfsbackendsftp.c:1388
@@ -1652,19 +1412,21 @@ msgstr ""
 msgid ""
 "Identity Verification Failed\n"
 "The host key for “%s” differs from the key for the IP address “%s”\n"
-"If you want to be absolutely sure it is safe to continue, contact the system "
-"administrator."
+"If you want to be absolutely sure it is safe to continue, contact the system administrator."
 msgstr ""
+"Kimlik yoxlaması uğursuz oldu\n"
+"“%s” üçün host açarı “%s” IP ünvanının açarından fərqlənir\n"
+"Davam etməyin təhlükəsiz olduğuna tam əmin olmaq istəyirsinizsə, sistem administratoru ilə əlaqə saxlayın."
 
 #: daemon/gvfsbackendsftp.c:1480
 #, c-format
 msgid "The connection is closed (the underlying SSH process exited)"
-msgstr ""
+msgstr "Bağlantı bağlıdır (əsasdakı SSH prosesi sonlandı)"
 
 #: daemon/gvfsbackendsftp.c:1481
 #, c-format
 msgid "Internal error: Unknown Error"
-msgstr ""
+msgstr "Daxili xəta: naməlum xəta"
 
 #: daemon/gvfsbackendsftp.c:2010 daemon/gvfsbackendsftp.c:2037
 msgid "Protocol error"
@@ -1672,59 +1434,56 @@ msgstr "Protokol xətası"
 
 #: daemon/gvfsbackendsftp.c:2152
 msgid "Unable to find supported SSH command"
-msgstr ""
+msgstr "Dəstəklənən SSH əmrini tapmaq mümkün olmadı"
 
 #: daemon/gvfsbackendsftp.c:2259
 msgid "Unknown reason"
 msgstr "Naməlum səbəb"
 
-#: daemon/gvfsbackendsftp.c:2692 daemon/gvfsbackendsmb.c:1468
-#: daemon/gvfsdaemonutils.c:140
+#: daemon/gvfsbackendsftp.c:2692 daemon/gvfsbackendsmb.c:1468 daemon/gvfsdaemonutils.c:140
 msgid " (invalid encoding)"
-msgstr " (etibarsız kodlama)"
+msgstr " (etibarsız kodlaşdırma)"
 
 #. Translators: This is the name of the root of an SFTP share, like "/ on <hostname>"
 #: daemon/gvfsbackendsftp.c:2704 daemon/gvfsftpdircache.c:484
 #, c-format
 msgid "/ on %s"
-msgstr ""
+msgstr "/ (%s)"
 
 #: daemon/gvfsbackendsftp.c:2777
 msgid "Failure"
-msgstr ""
+msgstr "Uğursuzluq"
 
 #: daemon/gvfsbackendsftp.c:3197
 #, c-format
 msgid "Error creating backup file: %s"
-msgstr ""
+msgstr "Ehtiyat nüsxə faylı yaradılarkən xəta: %s"
 
 #: daemon/gvfsbackendsftp.c:5463
 msgid "Value out of range, sftp only supports 32bit timestamps"
-msgstr ""
+msgstr "Dəyər aralıqdan kənardır, sftp yalnız 32 bitlik vaxt nişanlarını dəstəkləyir"
 
-#: daemon/gvfsbackendsmbbrowse.c:669 daemon/gvfsbackendsmbbrowse.c:703
-#: daemon/gvfsbackendsmb.c:448 daemon/gvfsbackendsmb.c:475
-#: daemon/gvfsbackendsmb.c:679
+#: daemon/gvfsbackendsmbbrowse.c:669 daemon/gvfsbackendsmbbrowse.c:703 daemon/gvfsbackendsmb.c:448 daemon/gvfsbackendsmb.c:475 daemon/gvfsbackendsmb.c:679
 #, c-format
 msgid "Internal Error (%s)"
-msgstr ""
+msgstr "Daxili xəta (%s)"
 
 #. translators: Name for the location that lists the smb shares
 #. availible on a server (%s is the name of the server)
 #: daemon/gvfsbackendsmbbrowse.c:730
 #, c-format
 msgid "Windows shares on %s"
-msgstr ""
+msgstr "%s üzərindəki Windows paylaşmaları"
 
 #. translators: We tried to mount a windows (samba) share, but failed
 #: daemon/gvfsbackendsmbbrowse.c:855
 #, c-format
 msgid "Failed to retrieve share list from server: %s"
-msgstr ""
+msgstr "Paylaşmalar siyahısını serverdən almaq mümkün olmadı: %s"
 
 #: daemon/gvfsbackendsmbbrowse.c:1377
 msgid "Windows Network File System Service"
-msgstr ""
+msgstr "Windows şəbəkə fayl sistemi xidməti"
 
 #. Translators: First %s is a share name, second is a server name
 #: daemon/gvfsbackendsmb.c:265
@@ -1733,6 +1492,8 @@ msgid ""
 "Authentication Required\n"
 "Enter password for share “%s” on “%s”:"
 msgstr ""
+"Kimlik doğrulaması tələb olunur\n"
+"“%2$s” üzərindəki “%1$s” paylaşması üçün şifrəni daxil edin:"
 
 #. Translators: First %s is a share name, second is a server name
 #: daemon/gvfsbackendsmb.c:271
@@ -1741,21 +1502,23 @@ msgid ""
 "Authentication Required\n"
 "Enter user and password for share “%s” on “%s”:"
 msgstr ""
+"Kimlik doğrulaması tələb olunur\n"
+"“%2$s” üzərindəki “%1$s” paylaşması üçün istifadəçi adını və şifrəni daxil edin:"
 
 #. translators: We tried to mount a windows (samba) share, but failed
 #: daemon/gvfsbackendsmb.c:603
 #, c-format
 msgid "Failed to mount Windows share: %s"
-msgstr ""
+msgstr "Windows paylaşmasını qoşmaq mümkün olmadı: %s"
 
 #: daemon/gvfsbackendsmb.c:1397
 #, c-format
 msgid "Backup file creation failed: %s"
-msgstr "Yedək fayl yaradılması uğursuz oldu: %s"
+msgstr "Ehtiyat nüsxə faylını yaratmaq mümkün olmadı: %s"
 
 #: daemon/gvfsbackendsmb.c:2034
 msgid "Can’t rename file, filename already exists"
-msgstr ""
+msgstr "Faylın adını dəyişmək olmur, bu adda fayl artıq mövcuddur"
 
 #: daemon/gvfsbackendsmb.c:2086
 #, c-format
@@ -1765,34 +1528,34 @@ msgstr "Fayl silinərkən xəta: %s"
 #: daemon/gvfsbackendsmb.c:2173
 #, c-format
 msgid "Error moving file: %s"
-msgstr ""
+msgstr "Fayl köçürülərkən xəta: %s"
 
 #: daemon/gvfsbackendsmb.c:2246
 #, c-format
 msgid "Error removing target file: %s"
-msgstr ""
+msgstr "Hədəf fayl silinərkən xəta: %s"
 
 #: daemon/gvfsbackendsmb.c:2274
 msgid "Can’t recursively move directory"
-msgstr ""
+msgstr "Kataloqu rekursiv köçürmək olmur"
 
 #: daemon/gvfsbackendsmb.c:2333
 msgid "Windows Shares File System Service"
-msgstr ""
+msgstr "Windows paylaşmaları fayl sistemi xidməti"
 
 #: daemon/gvfsbackendtrash.c:517 daemon/gvfsbackendtrash.c:571
 msgid "The trash folder may not be deleted"
-msgstr ""
+msgstr "Zibil qutusu qovluğunu silmək olmaz"
 
 #: daemon/gvfsbackendtrash.c:534 daemon/gvfsbackendtrash.c:585
 msgid "Items in the trash may not be modified"
-msgstr ""
+msgstr "Zibil qutusundakı elementləri dəyişmək olmaz"
 
 #. Translators: this is the display name of the backend
 #. translators: This is the name of the backend
 #: daemon/gvfsbackendtrash.c:906 daemon/gvfsbackendtrash.c:1036
 msgid "Trash"
-msgstr "Zibil"
+msgstr "Zibil qutusu"
 
 #: daemon/gvfsbackendwsdd.c:328
 msgid "File is not a directory"
@@ -1800,7 +1563,7 @@ msgstr "Fayl kataloq deyil"
 
 #: daemon/gvfsbackendwsdd.c:380
 msgid "WS-Discovery Network"
-msgstr ""
+msgstr "WS-Discovery şəbəkəsi"
 
 #: daemon/gvfschannel.c:336
 msgid "Channel blocked"
@@ -1808,31 +1571,31 @@ msgstr "Kanal bloklandı"
 
 #: daemon/gvfsdaemonutils.c:251
 msgid "The signing certificate authority is not known."
-msgstr ""
+msgstr "İmzalayan sertifikat mərkəzi məlum deyil."
 
 #: daemon/gvfsdaemonutils.c:253
 msgid "The certificate does not match the identity of the site."
-msgstr ""
+msgstr "Sertifikat saytın kimliyinə uyğun gəlmir."
 
 #: daemon/gvfsdaemonutils.c:255
 msgid "The certificate’s activation time is in the future."
-msgstr ""
+msgstr "Sertifikatın qüvvəyə minmə vaxtı gələcəkdədir."
 
 #: daemon/gvfsdaemonutils.c:257
 msgid "The certificate has expired."
-msgstr ""
+msgstr "Sertifikatın vaxtı bitib."
 
 #: daemon/gvfsdaemonutils.c:259
 msgid "The certificate has been revoked."
-msgstr ""
+msgstr "Sertifikat ləğv edilib."
 
 #: daemon/gvfsdaemonutils.c:261
 msgid "The certificate’s algorithm is considered insecure."
-msgstr ""
+msgstr "Sertifikatın alqoritmi təhlükəli hesab olunur."
 
 #: daemon/gvfsdaemonutils.c:263
 msgid "Error occurred when validating the certificate."
-msgstr "Sertifikat təsdiqlənərkən xəta meydana gəldi."
+msgstr "Sertifikat yoxlanılarkən xəta baş verdi."
 
 #: daemon/gvfsdaemonutils.c:326
 msgid "Yes"
@@ -1853,53 +1616,56 @@ msgid ""
 "\n"
 "Are you really sure you would like to continue?"
 msgstr ""
+"Kimlik yoxlaması uğursuz oldu\n"
+"%s\n"
+"\n"
+"%s\n"
+"\n"
+"Davam etmək istədiyinizə həqiqətən əminsiniz?"
 
 #: daemon/gvfsftpconnection.c:211
 msgid "Unexpected end of stream"
-msgstr ""
+msgstr "Axının gözlənilməz sonu"
 
-#: daemon/gvfsftpconnection.c:227 daemon/gvfsftpconnection.c:240
-#: daemon/gvfsftptask.c:456 daemon/gvfsftptask.c:899
+#: daemon/gvfsftpconnection.c:227 daemon/gvfsftpconnection.c:240 daemon/gvfsftptask.c:456 daemon/gvfsftptask.c:918
 msgid "Invalid reply"
-msgstr ""
+msgstr "Etibarsız cavab"
 
 #: daemon/gvfsftpconnection.c:478
-msgid ""
-"Failed to create active FTP connection. Maybe your router does not support "
-"this?"
-msgstr ""
+msgid "Failed to create active FTP connection. Maybe your router does not support this?"
+msgstr "Aktiv FTP bağlantısı yaratmaq mümkün olmadı. Bəlkə, marşrutlaşdırıcınız bunu dəstəkləmir?"
 
 #: daemon/gvfsftpconnection.c:485 daemon/gvfsftpconnection.c:518
 msgid "Failed to create active FTP connection."
-msgstr ""
+msgstr "Aktiv FTP bağlantısı yaratmaq mümkün olmadı."
 
 #: daemon/gvfsftptask.c:297
 msgid "The FTP server is busy. Try again later"
-msgstr ""
+msgstr "FTP serveri məşğuldur. Sonra yenidən cəhd edin"
 
 #: daemon/gvfsftptask.c:303
 msgid "Backend currently unmounting"
-msgstr ""
+msgstr "Arxa uc hazırda ayrılır"
 
 #: daemon/gvfsftptask.c:400
 msgid "Accounts are unsupported"
-msgstr ""
+msgstr "Hesablar dəstəklənmir"
 
 #: daemon/gvfsftptask.c:408
 msgid "Cannot open data connection. Maybe your firewall prevents this?"
-msgstr ""
+msgstr "Verilən bağlantısını açmaq olmur. Bəlkə, təhlükəsizlik divarınız buna mane olur?"
 
 #: daemon/gvfsftptask.c:412
 msgid "Data connection closed"
-msgstr ""
+msgstr "Verilən bağlantısı bağlandı"
 
 #: daemon/gvfsftptask.c:419 daemon/gvfsftptask.c:423
 msgid "Operation failed"
-msgstr ""
+msgstr "Əməliyyat uğursuz oldu"
 
 #: daemon/gvfsftptask.c:428
 msgid "No space left on server"
-msgstr ""
+msgstr "Serverdə yer qalmayıb"
 
 #: daemon/gvfsftptask.c:440
 msgid "Unsupported network protocol"
@@ -1907,7 +1673,7 @@ msgstr "Dəstəklənməyən şəbəkə protokolu"
 
 #: daemon/gvfsftptask.c:448
 msgid "Page type unknown"
-msgstr "Səhifə növü bil"
+msgstr "Səhifə növü naməlumdur"
 
 #: daemon/gvfsftptask.c:452
 msgid "Invalid filename"
@@ -1915,28 +1681,24 @@ msgstr "Etibarsız fayl adı"
 
 #: daemon/gvfshttpinputstream.c:289
 msgid "Error seeking in stream"
-msgstr ""
+msgstr "Axında mövqe dəyişərkən xəta"
 
-#: daemon/gvfsjobcopy.c:147 daemon/gvfsjobdelete.c:126
-#: daemon/gvfsjobmakedirectory.c:126 daemon/gvfsjobmakesymlink.c:130
-#: daemon/gvfsjobmove.c:147 daemon/gvfsjobopenforwrite.c:250
-#: daemon/gvfsjobpush.c:152 daemon/gvfsjobsetattribute.c:152
-#: daemon/gvfsjobsetdisplayname.c:130 daemon/gvfsjobtrash.c:125
+#: daemon/gvfsjobcopy.c:147 daemon/gvfsjobdelete.c:126 daemon/gvfsjobmakedirectory.c:126 daemon/gvfsjobmakesymlink.c:130 daemon/gvfsjobmove.c:147 daemon/gvfsjobopenforwrite.c:250 daemon/gvfsjobpush.c:152 daemon/gvfsjobsetattribute.c:152 daemon/gvfsjobsetdisplayname.c:130 daemon/gvfsjobtrash.c:125
 msgid "Filesystem is read-only"
-msgstr ""
+msgstr "Fayl sistemi yalnız oxunandır"
 
 #: daemon/gvfsjobmakesymlink.c:111
 msgid "Symlinks not supported by backend"
-msgstr ""
+msgstr "Arxa uc simvolik keçidləri dəstəkləmir"
 
 #: daemon/gvfsjobsetattribute.c:99
 msgid "Invalid dbus message"
-msgstr ""
+msgstr "Etibarsız dbus mesajı"
 
 #: daemon/gvfsjobunmount.c:123
 #, c-format
 msgid "%s has been unmounted\n"
-msgstr ""
+msgstr "%s ayrıldı\n"
 
 #: daemon/gvfsjobunmount.c:141
 #, c-format
@@ -1945,260 +1707,233 @@ msgid ""
 "Please wait"
 msgstr ""
 "%s ayrılır\n"
-"Zəhmət olmasa, gözləyin"
+"Gözləyin"
 
-#: daemon/gvfswsddservice.c:237 daemon/gvfswsddservice.c:380
-#: daemon/gvfswsddservice.c:437
+#: daemon/gvfswsddservice.c:237 daemon/gvfswsddservice.c:380 daemon/gvfswsddservice.c:437
 #, c-format
 msgid "Communication with the underlying wsdd daemon failed."
-msgstr ""
+msgstr "Əsasdakı wsdd xidməti ilə əlaqə uğursuz oldu."
 
 #: daemon/gvfswsddservice.c:513
 #, c-format
 msgid "The underlying wsdd daemon exited unexpectedly."
-msgstr ""
+msgstr "Əsasdakı wsdd xidməti gözlənilmədən sonlandı."
 
 #: daemon/gvfswsddservice.c:612
 #, c-format
 msgid "Failed to spawn the underlying wsdd daemon."
-msgstr ""
+msgstr "Əsasdakı wsdd xidmətini işə salmaq mümkün olmadı."
 
 #: daemon/gvfswsddservice.c:643
 #, c-format
 msgid "Failed to establish connection with the underlying wsdd daemon."
-msgstr ""
+msgstr "Əsasdakı wsdd xidməti ilə bağlantı qurmaq mümkün olmadı."
 
-#: daemon/main.c:148 metadata/meta-daemon.c:459
+#: daemon/main.c:151 metadata/meta-daemon.c:459
 msgid "Replace old daemon."
-msgstr "Köhnə demonu əvəz et."
+msgstr "Köhnə xidməti əvəz et."
 
-#: daemon/main.c:149
+#: daemon/main.c:152
 msgid "Don’t start fuse."
-msgstr ""
+msgstr "fuse-u başlatma."
 
-#: daemon/main.c:150
+#: daemon/main.c:153
 msgid "Enable debug output."
-msgstr ""
+msgstr "Sazlama çıxışını aktivləşdir."
 
-#: daemon/main.c:151 metadata/meta-daemon.c:460
+#: daemon/main.c:154 metadata/meta-daemon.c:460
 msgid "Show program version."
 msgstr "Proqram versiyasını göstər."
 
-#: daemon/main.c:167
-msgid "GVFS Daemon"
-msgstr ""
-
 #: daemon/main.c:170
+msgid "GVFS Daemon"
+msgstr "GVFS xidməti"
+
+#: daemon/main.c:173
 msgid "Main daemon for GVFS"
-msgstr ""
+msgstr "GVFS-in əsas xidməti"
 
 #. Translators: the first %s is the application name,
 #. the second %s is the error message
-#: daemon/main.c:187 metadata/meta-daemon.c:486
+#: daemon/main.c:190 metadata/meta-daemon.c:486
 #, c-format
 msgid "%s: %s"
 msgstr "%s: %s"
 
-#: daemon/main.c:189 metadata/meta-daemon.c:488
+#: daemon/main.c:192 metadata/meta-daemon.c:488
 #, c-format
 msgid "Try “%s --help” for more information."
-msgstr ""
+msgstr "Daha çox məlumat üçün “%s --help” yazın."
 
 #: daemon/mount.c:783
 #, c-format
 msgid "Automount failed: %s"
-msgstr ""
+msgstr "Avtomatik qoşma uğursuz oldu: %s"
 
 #: daemon/mount.c:827 daemon/mount.c:903
 msgid "The specified location is not mounted"
-msgstr "Göstərilmiş məkan birləşdirilməyib"
+msgstr "Göstərilmiş yer qoşulmayıb"
 
 #: daemon/mount.c:832
 msgid "The specified location is not supported"
-msgstr "Göstərilmiş məkan dəstəklənmir"
+msgstr "Göstərilmiş yer dəstəklənmir"
 
 #: daemon/mount.c:1015
 msgid "Location is already mounted"
-msgstr ""
+msgstr "Yer artıq qoşulub"
 
 #: daemon/mount.c:1024
 msgid "Location is not mountable"
-msgstr ""
+msgstr "Yer qoşula bilən deyil"
 
 #: daemon/org.gnome.system.dns_sd.gschema.xml:5
 msgid "How to display local DNS-SD services"
-msgstr ""
+msgstr "Yerli DNS-SD xidmətlərinin göstərilmə üsulu"
 
 #: daemon/org.gnome.system.dns_sd.gschema.xml:6
-msgid ""
-"How DNS-SD services are displayed in the \"network:///\" location. Possible "
-"values are \"merged\", \"separate\" (the Local Network folder) and "
-"\"disabled\"."
-msgstr ""
+msgid "How DNS-SD services are displayed in the \"network:///\" location. Possible values are \"merged\", \"separate\" (the Local Network folder) and \"disabled\"."
+msgstr "DNS-SD xidmətlərinin \"network:///\" yerində necə göstərildiyi. Mümkün dəyərlər: \"merged\", \"separate\" (Yerli şəbəkə qovluğu) və \"disabled\"."
 
 #: daemon/org.gnome.system.dns_sd.gschema.xml:10
 msgid "Extra domains to look for DNS-SD services in"
-msgstr ""
+msgstr "DNS-SD xidmətlərinin axtarılacağı əlavə domenlər"
 
 #: daemon/org.gnome.system.dns_sd.gschema.xml:11
-msgid ""
-"Comma separated list of DNS-SD domains that should be visible in the "
-"\"network:///\" location."
-msgstr ""
+msgid "Comma separated list of DNS-SD domains that should be visible in the \"network:///\" location."
+msgstr "\"network:///\" yerində görünməli olan DNS-SD domenlərinin vergüllə ayrılmış siyahısı."
 
 #: daemon/org.gnome.system.smb.gschema.xml:5
 msgid "How to display SMB devices"
-msgstr ""
+msgstr "SMB cihazlarının göstərilmə üsulu"
 
 #: daemon/org.gnome.system.smb.gschema.xml:6
-msgid ""
-"How SMB devices are displayed in the \"network:///\" location. Possible "
-"values are \"merged\", \"separate\" (the Windows Network folder) and "
-"\"disabled\"."
-msgstr ""
+msgid "How SMB devices are displayed in the \"network:///\" location. Possible values are \"merged\", \"separate\" (the Windows Network folder) and \"disabled\"."
+msgstr "SMB cihazlarının \"network:///\" yerində necə göstərildiyi. Mümkün dəyərlər: \"merged\", \"separate\" (Windows şəbəkəsi qovluğu) və \"disabled\"."
 
 #: daemon/org.gnome.system.smb.gschema.xml:10
 msgid "SMB workgroup"
-msgstr ""
+msgstr "SMB işçi qrupu"
 
 #: daemon/org.gnome.system.smb.gschema.xml:11
-msgid ""
-"The Windows networking workgroup or domain that the user is part of. In "
-"order for a new workgroup to fully take effect the user may need to log out "
-"and log back in."
-msgstr ""
+msgid "The Windows networking workgroup or domain that the user is part of. In order for a new workgroup to fully take effect the user may need to log out and log back in."
+msgstr "İstifadəçinin daxil olduğu Windows şəbəkəsi işçi qrupu və ya domeni. Yeni işçi qrupunun tam qüvvəyə minməsi üçün istifadəçinin çıxış edib yenidən daxil olması lazım gələ bilər."
 
 #: daemon/org.gnome.system.wsdd.gschema.xml:5
 msgid "How to display WSDD devices"
-msgstr ""
+msgstr "WSDD cihazlarının göstərilmə üsulu"
 
 #: daemon/org.gnome.system.wsdd.gschema.xml:6
-msgid ""
-"How WSDD devices are displayed in the \"network:///\" location. Possible "
-"values are \"merged\", \"separate\" (the WSDD Network folder) and "
-"\"disabled\"."
-msgstr ""
+msgid "How WSDD devices are displayed in the \"network:///\" location. Possible values are \"merged\", \"separate\" (the WSDD Network folder) and \"disabled\"."
+msgstr "WSDD cihazlarının \"network:///\" yerində necə göstərildiyi. Mümkün dəyərlər: \"merged\", \"separate\" (WSDD şəbəkəsi qovluğu) və \"disabled\"."
 
-#: daemon/org.gtk.vfs.file-operations.policy.in.in:13
-#: daemon/org.gtk.vfs.file-operations.policy.in.in:25
+#: daemon/org.gtk.vfs.file-operations.policy.in.in:13 daemon/org.gtk.vfs.file-operations.policy.in.in:25
 msgid "Perform file operations"
-msgstr ""
+msgstr "Fayl əməliyyatlarını yerinə yetir"
 
 #: daemon/org.gtk.vfs.file-operations.policy.in.in:14
 msgid "Authentication is required to run gvfsd-admin daemon"
-msgstr ""
+msgstr "gvfsd-admin xidmətini işə salmaq üçün kimlik doğrulaması tələb olunur"
 
 #: daemon/org.gtk.vfs.file-operations.policy.in.in:26
 msgid "Authentication is required to perform file operations"
-msgstr ""
+msgstr "Fayl əməliyyatlarını yerinə yetirmək üçün kimlik doğrulaması tələb olunur"
 
-#: metadata/meta-daemon.c:249 metadata/meta-daemon.c:326
-#: metadata/meta-daemon.c:363
+#: metadata/meta-daemon.c:249 metadata/meta-daemon.c:326 metadata/meta-daemon.c:363
 #, c-format
 msgid "Can’t find metadata file %s"
-msgstr ""
+msgstr "%s metaməlumat faylını tapmaq olmur"
 
 #: metadata/meta-daemon.c:267 metadata/meta-daemon.c:279
 msgid "Unable to set metadata key"
-msgstr "Meta məlumat açarı təyin edilə bilmir"
+msgstr "Metaməlumat açarını təyin etmək mümkün olmadı"
 
 #: metadata/meta-daemon.c:289
 msgid "Unable to unset metadata key"
-msgstr ""
+msgstr "Metaməlumat açarının təyinini ləğv etmək mümkün olmadı"
 
 #: metadata/meta-daemon.c:336
 msgid "Unable to remove metadata keys"
-msgstr ""
+msgstr "Metaməlumat açarlarını silmək mümkün olmadı"
 
 #: metadata/meta-daemon.c:374
 msgid "Unable to move metadata keys"
-msgstr ""
+msgstr "Metaməlumat açarlarını köçürmək mümkün olmadı"
 
 #: metadata/meta-daemon.c:470
 msgid "GVFS Metadata Daemon"
-msgstr ""
+msgstr "GVFS metaməlumat xidməti"
 
 #: metadata/meta-daemon.c:473
 msgid "Metadata daemon for GVFS"
-msgstr ""
+msgstr "GVFS üçün metaməlumat xidməti"
 
 #: monitor/goa/goavolume.c:297 monitor/goa/goavolume.c:336
 #, c-format
 msgid "Failed to get org.gnome.OnlineAccounts.Files for %s"
-msgstr ""
+msgstr "%s üçün org.gnome.OnlineAccounts.Files almaq mümkün olmadı"
 
 #: monitor/goa/goavolume.c:367
 #, c-format
 msgid "Invalid credentials for %s"
-msgstr "Etibarsız %s giriş məlumatları"
+msgstr "%s üçün etibarsız giriş məlumatları"
 
 #: monitor/goa/goavolume.c:400
 #, c-format
 msgid "Unsupported authentication method for %s"
-msgstr ""
+msgstr "%s üçün dəstəklənməyən kimlik doğrulaması üsulu"
 
 #: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1039
 msgid "The given mount was not found"
-msgstr ""
+msgstr "Verilən qoşulma nöqtəsi tapılmadı"
 
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1047
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1286
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1393
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1500
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1607
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1710
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1047 monitor/proxy/gvfsproxyvolumemonitordaemon.c:1286 monitor/proxy/gvfsproxyvolumemonitordaemon.c:1393 monitor/proxy/gvfsproxyvolumemonitordaemon.c:1500 monitor/proxy/gvfsproxyvolumemonitordaemon.c:1607 monitor/proxy/gvfsproxyvolumemonitordaemon.c:1710
 msgid "An operation is already pending"
-msgstr ""
+msgstr "Əməliyyat artıq gözləmədədir"
 
 #: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1134
 msgid "No outstanding mount operation"
-msgstr ""
+msgstr "Gözləyən qoşma əməliyyatı yoxdur"
 
 #: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1278
 msgid "The given volume was not found"
-msgstr "Verilmiş həcm tapılmadı"
+msgstr "Verilən disk bölməsi tapılmadı"
 
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1385
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1492
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1599
-#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1702
+#: monitor/proxy/gvfsproxyvolumemonitordaemon.c:1385 monitor/proxy/gvfsproxyvolumemonitordaemon.c:1492 monitor/proxy/gvfsproxyvolumemonitordaemon.c:1599 monitor/proxy/gvfsproxyvolumemonitordaemon.c:1702
 msgid "The given drive was not found"
-msgstr ""
+msgstr "Verilən disk tapılmadı"
 
 #: monitor/udisks2/gvfsudisks2drive.c:290
 #, c-format
 msgid "Unnamed Drive (%s)"
-msgstr "Adsız sürücü (%s)"
+msgstr "Adsız disk (%s)"
 
 #: monitor/udisks2/gvfsudisks2drive.c:292
 msgid "Unnamed Drive"
-msgstr "Adsız sürücü"
+msgstr "Adsız disk"
 
 #: monitor/udisks2/gvfsudisks2drive.c:622
 #, c-format
 msgid "Failed to eject medium; one or more volumes on the medium are busy."
-msgstr ""
+msgstr "Daşıyıcını çıxarmaq mümkün olmadı; daşıyıcıdakı bir və ya bir neçə disk bölməsi məşğuldur."
 
 #: monitor/udisks2/gvfsudisks2mount.c:622
 msgid "One or more programs are preventing the unmount operation."
-msgstr ""
+msgstr "Bir və ya bir neçə proqram ayırma əməliyyatına mane olur."
 
 #. Note that the GUI (Shell, Files) currently use the term
 #. * "Eject" for both GDrive.stop() and GDrive.eject().
-#.
 #: monitor/udisks2/gvfsudisks2mount.c:747
 msgid "Eject Anyway"
-msgstr "İstənilən halda çıxar"
+msgstr "Yenə də çıxar"
 
-#: monitor/udisks2/gvfsudisks2mount.c:1145
-#: monitor/udisks2/gvfsudisks2volume.c:1774
+#: monitor/udisks2/gvfsudisks2mount.c:1145 monitor/udisks2/gvfsudisks2volume.c:1774
 msgid "Operation not supported by backend"
-msgstr ""
+msgstr "Arxa uc bu əməliyyatı dəstəkləmir"
 
 #: monitor/udisks2/gvfsudisks2utils.c:345
 #, c-format
 msgid "Timed out running command-line “%s”"
-msgstr ""
+msgstr "“%s” əmr sətri işə salınarkən vaxt aşımı"
 
 #: monitor/udisks2/gvfsudisks2utils.c:662
 #, c-format
@@ -2206,6 +1941,8 @@ msgid ""
 "Unmounting %s\n"
 "Disconnecting from filesystem."
 msgstr ""
+"%s ayrılır\n"
+"Fayl sistemi ilə bağlantı kəsilir."
 
 #: monitor/udisks2/gvfsudisks2utils.c:664
 #, c-format
@@ -2213,6 +1950,8 @@ msgid ""
 "Writing data to %s\n"
 "Device should not be unplugged."
 msgstr ""
+"%s üzərinə verilənlər yazılır\n"
+"Cihaz çıxarılmamalıdır."
 
 #: monitor/udisks2/gvfsudisks2utils.c:800
 #, c-format
@@ -2220,6 +1959,8 @@ msgid ""
 "%s unmounted\n"
 "Filesystem has been disconnected."
 msgstr ""
+"%s ayrıldı\n"
+"Fayl sistemi ilə bağlantı kəsildi."
 
 #: monitor/udisks2/gvfsudisks2utils.c:802
 #, c-format
@@ -2227,58 +1968,57 @@ msgid ""
 "%s can be safely unplugged\n"
 "Device can be removed."
 msgstr ""
+"%s təhlükəsiz çıxarıla bilər\n"
+"Cihazı çıxarmaq olar."
 
 #. Translators: This is used for possibly encrypted volumes.
 #. *              The first %s is the formatted size (e.g. "42.0 MB").
-#.
 #: monitor/udisks2/gvfsudisks2volume.c:304
 #, c-format
 msgid "%s Possibly Encrypted"
-msgstr ""
+msgstr "%s, yəqin ki, şifrələnib"
 
 #. Translators: This is used for encrypted volumes.
 #. *              The first %s is the formatted size (e.g. "42.0 MB").
-#.
 #: monitor/udisks2/gvfsudisks2volume.c:311
 #, c-format
 msgid "%s Encrypted"
-msgstr ""
+msgstr "%s, şifrələnib"
 
 #. Translators: This is used for volume with no filesystem label.
 #. *              The first %s is the formatted size (e.g. "42.0 MB").
-#.
 #: monitor/udisks2/gvfsudisks2volume.c:324
 #, c-format
 msgid "%s Volume"
-msgstr "%s həcm"
+msgstr "%s disk bölməsi"
 
 #. Translators: Name used for volume
 #: monitor/udisks2/gvfsudisks2volume.c:565
 msgid "Volume"
-msgstr "Həcm"
+msgstr "Disk bölməsi"
 
 #: monitor/udisks2/gvfsudisks2volume.c:1157
 #, c-format
 msgid "Error storing passphrase in keyring (%s)"
-msgstr ""
+msgstr "Parol ifadəsi açar dəstində saxlanılarkən xəta (%s)"
 
 #: monitor/udisks2/gvfsudisks2volume.c:1190
 #, c-format
 msgid "Error deleting invalid passphrase from keyring (%s)"
-msgstr ""
+msgstr "Etibarsız parol ifadəsi açar dəstindən silinərkən xəta (%s)"
 
 #: monitor/udisks2/gvfsudisks2volume.c:1252
 msgid "The unlocked device does not have a recognizable file system on it"
-msgstr ""
+msgstr "Kilidi açılmış cihazda tanınan fayl sistemi yoxdur"
 
 #: monitor/udisks2/gvfsudisks2volume.c:1280
 #, c-format
 msgid "Encryption passphrase for %s"
-msgstr ""
+msgstr "%s üçün şifrələmə parol ifadəsi"
 
 #: monitor/udisks2/gvfsudisks2volume.c:1489
 msgid "A passphrase is required to access the volume"
-msgstr ""
+msgstr "Disk bölməsinə giriş üçün parol ifadəsi tələb olunur"
 
 #. Translators: %s is the description of the volume that is being unlocked
 #: monitor/udisks2/gvfsudisks2volume.c:1504
@@ -2288,6 +2028,9 @@ msgid ""
 "A passphrase is needed to access encrypted data on “%s”.\n"
 "The volume might be a VeraCrypt volume as it contains random data."
 msgstr ""
+"Kimlik doğrulaması tələb olunur\n"
+"“%s” üzərindəki şifrələnmiş verilənlərə giriş üçün parol ifadəsi lazımdır.\n"
+"Disk bölməsində təsadüfi verilənlər olduğundan o, VeraCrypt bölməsi ola bilər."
 
 #. Translators: %s is the description of the volume that is being unlocked
 #: monitor/udisks2/gvfsudisks2volume.c:1510
@@ -2296,11 +2039,12 @@ msgid ""
 "Authentication Required\n"
 "A passphrase is needed to access encrypted data on “%s”."
 msgstr ""
+"Kimlik doğrulaması tələb olunur\n"
+"“%s” üzərindəki şifrələnmiş verilənlərə giriş üçün parol ifadəsi lazımdır."
 
 #. Translators: this is used to describe the drive the encrypted media
 #. * is on - the first %s is the name (such as 'WD 2500JB External'), the
 #. * second %s is the description ('250 GB Hard Disk').
-#.
 #: monitor/udisks2/gvfsudisks2volume.c:1690
 #, c-format
 msgid "%s (%s)"
@@ -2308,4 +2052,4 @@ msgstr "%s (%s)"
 
 #: monitor/udisks2/udisks2volumemonitordaemon.c:39
 msgid "GVfs UDisks2 Volume Monitor"
-msgstr ""
+msgstr "GVfs UDisks2 disk bölməsi izləyicisi"
