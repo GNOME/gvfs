@@ -994,9 +994,7 @@ msgstr "Aj tak odpojiť"
 msgid ""
 "Volume is busy\n"
 "One or more applications are keeping the volume busy."
-msgstr ""
-"Zväzok je zaneprázdnený\n"
-"Jedna alebo viac aplikácií udržujú zväzok obsadený."
+msgstr "Zväzok sa používa\nZväzok používa jedna alebo viacero aplikácií."
 
 #: daemon/gvfsbackendcdda.c:306 daemon/gvfsbackendgphoto2.c:1290
 #: daemon/gvfsbackendmtp.c:921
